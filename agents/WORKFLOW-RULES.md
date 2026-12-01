@@ -44,3 +44,8 @@ Before reviewing, read this file. In every review:
 2. Flag anything below the bar in section 1, any slop or AI tell from section 4, any brand or posting rule broken from section 5, and any claim its sources don't support.
 3. If the work relied on a single tool or skill where others clearly fit (for example a 3D object not built in Blender, or a design never brought into Figma), remind Claude.
 4. Remind, don't rewrite: suggest, and leave the decision to Claude.
+
+## Each brand gets its own world (Zayn)
+- Never dress a client or concept brand in May11Leven's house colours and fonts. Build its world from its product, place and audience, or follow the client's own guidelines when they have them.
+- Write the brand world before any layout: palette (with where it comes from), type pair, materials, photo style. Check it against the last six products in brand/learning/hero-ledger.md; if the palette or type pair matches, rework it.
+- House style (May11Leven colours, logo, voice) stays only on our own studio frames, such as the closing card.

@@ -160,3 +160,8 @@ Applied: today's PXDX move (values inside a sentence) and Awwwards rules 4 (the 
 - Writing: plain, no em dashes, no filler (by hand).
 - Jury (web-style score, for practice): Design 7.5, Usability 7.5, Creativity 6.5, Content 8.
 - Still missing: a real-world plate (the phone on a Nairobi surface next to a paper token), the Arabic and Swahili versions of the sentence, and a largest-text test. Next: the lock-screen reading, then the 20 s reel that opens on "about 15 days".
+
+## Same Day v1: every product in our house colours (Zayn's feedback)
+- What fell short: Same Day v1 used the same warm paper, Inter Tight, Plex Mono, dashed rules and grain as Term, After hours, Try to break it, the Field Study and the calculator. Six products, one look. That's our style, not each brand's.
+- Fix: every client or concept brand gets its own world, built from its product and place or from the client's own guidelines. Same Day v2: colour from the coffee ripeness chart (hill, leaf, unripe, turning, ripe, dried, mist), Bricolage Grotesque with DM Mono, real hillside photography, no paper texture, no dashed rules.
+- Rule: before building, write the brand world (palette with its source, type pair, materials, photo style) and compare it with the last six products in hero-ledger.md. If it shares the palette or the type pair, rework it. Our house style is only for May11Leven's own studio frames (the close card, the logo).
