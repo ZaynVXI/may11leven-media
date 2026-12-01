@@ -2,7 +2,13 @@
 
 **Series:** Built from points (service 01, brand identity). A reel builds a concept brand's mark from its anchor points and grid, then shows it on one real material. The carousel holds the construction sheets.
 
-**Status:** plan for Zayn. No layout, render or reel starts until he has seen it.
+**Status:** built. Plan approved by Zayn; v1 (house colours) retired after his feedback; v2 world approved; v3 applies the measured colour rule (brand/learning/colour-mentors.md).
+
+## Brand world (v3)
+- Palette (four colours): ground #EEF0EC (cool grey with a hint of leaf), near-black #13241A (green-tinted), mid grey #7D857E, accent ripe red #D7322B on the station dot only. Extra colour comes only from the hillside photo and the hessian.
+- Type: Bricolage Grotesque (condensed, heavy for headlines; regular for reading) and DM Mono for times and data. May11Leven's own fonts only on the closing card.
+- Materials: hessian sack, wooden stamp, concrete floor; a real hillside photograph.
+- Checked against the last six products: no shared palette or type pair.
 
 ## The concept brand
 - **Name (working):** Same Day. It's a concept for a coffee washing station in western Rwanda, labelled "concept" everywhere. It's not a real business. Before posting, check that the name doesn't clash with a real coffee brand.

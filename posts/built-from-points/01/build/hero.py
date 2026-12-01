@@ -82,4 +82,5 @@ blk.location=(.22,-.33,.112); blk.rotation_euler=(0,0,math.radians(-24))
 R.world_hdri("brown_photostudio_02", strength=.35, rot=40)
 R.sun(Vector((-.9,.32,.26)).normalized(), energy=5.0, angle=2.2, color=(1,.88,.72))
 R.camera((.05,-1.28,1.02),(0.02,.05,.06),lens=62,fstop=5.0,focus=(0,.06,.12))
+bpy.context.scene.camera.data.sensor_fit="HORIZONTAL"
 R.render(OUT,W,HH,SAMP)

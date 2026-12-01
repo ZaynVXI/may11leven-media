@@ -58,9 +58,9 @@ tag=f'''<div style="width:240px;height:350px;background:{HILL};border-radius:12p
 <div style="font:400 14px/1.7 DM;margin-top:10px;opacity:.85">LOT 26-031<br>FULLY WASHED<br>60 KG · GREEN</div></div>'''
 cup=f'''<div style="width:230px;height:290px;position:relative"><div style="position:absolute;left:-6px;right:-6px;top:-16px;height:16px;border-radius:6px 6px 2px 2px;background:{MIST}"></div><div style="position:absolute;inset:0;clip-path:polygon(4% 0,96% 0,88% 100%,12% 100%);background:linear-gradient(90deg,#0B160F 0%,{HILL} 40%,#1F3328 55%,#0B160F 100%);display:flex;flex-direction:column;align-items:center;justify-content:center">{mark(96,MIST,RIPE)}<div class="d" style="font-size:32px;color:{MIST};margin-top:10px">Same Day</div></div></div>'''
 icon=f'''<div style="width:180px;height:180px;border-radius:42px;background:{HILL};display:flex;align-items:center;justify-content:center">{mark(128,MIST,RIPE)}</div>'''
-cell=lambda c,bg,l,lc:f'<div style="position:relative;display:flex;align-items:center;justify-content:center;background:{bg};border-radius:22px">{c}<div class="lab" style="position:absolute;left:22px;top:20px;font-size:14px;color:{lc}">{l}</div></div>'
+cell=lambda c,bg,l,lc:f'<div style="position:relative;display:flex;align-items:center;justify-content:center;background:{bg};border-radius:0">{c}<div class="lab" style="position:absolute;left:22px;top:20px;font-size:14px;color:{lc}">{l}</div></div>'
 S.append(f'''<section class="s" id="s6" style="background:{MIST}">{HDR(HILL,'04 · The system')}
-<div style="position:absolute;left:64px;right:64px;top:140px;height:900px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px">
+<div style="position:absolute;left:64px;right:64px;top:140px;height:900px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:0">
 {cell(receipt,'#DCE0DB','Cherry receipt',LEAF)}{cell(tag,'#E6E9E4','Sack tag',LEAF)}{cell(cup,'#E6E9E4','Cup',LEAF)}{cell(icon,'#DCE0DB','App icon',LEAF)}</div>
 <div class="d" style="position:absolute;left:64px;top:1080px;font-size:104px;color:{HILL}">One mark, every hand-off.</div>
 <div class="r" style="position:absolute;left:64px;top:1190px;color:{LEAF}">Concept applications.</div></section>''')
