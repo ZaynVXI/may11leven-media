@@ -60,3 +60,6 @@ Style systems from real product sites. Notes: brand/learning/refero-styles.md. S
 
 ## Better Off Studio (betteroff.studio): MotiveOne site (Awwwards nominee)
 - `betteroff/`: key frames from Zayn's IG reels, mobile menu + typeahead search, desktop search panel. One 3D warehouse as the hero, services as glowing layers, proof cards with giant light numerals. Notes: `learning/betteroff.md`.
+
+## Gärde Design (gardedesign.com), Stockholm
+- Brand, type and digital studio; own foundry; Maurten brand, Fuel Planner product and bespoke type. Notes: `learning/garde-and-nels.md` (also covers the black training-app screens Zayn sent: label left, mono figure right, "planned" line under each value).
