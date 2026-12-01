@@ -6,6 +6,7 @@ One line per product hero. Before a new hero, read this list: the new one must u
 |---|---|---|---|---|
 | After hours (Kusi House) | Silhouette hand holding the phone | Lamu door arch of warm light | Back light, screen only lit | posts/after-hours/v2/s1-hero.mp4 |
 | Term | Phone lying top-down, tilted 6° | Folded maroon school jumper (uniform colour) | Soft window light, top left | concepts/term/v2/s1-hero.mp4 |
+| Same Day (Built from points 01) | Mark stamped in two inks on a hessian coffee sack, wooden stamp beside it | Hessian sack on a concrete floor (CC0 hessian_230, rough_wood, concrete_floor_02) | Low raking morning sun from the left | posts/built-from-points/01/s1.jpg |
 
 ## Still free
 - Device dead front-on on a flat colour stage with a soft contact shadow (camera-app study)
