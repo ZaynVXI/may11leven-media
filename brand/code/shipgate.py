@@ -63,11 +63,29 @@ def main():
             if not v or v.startswith('<') or 'TODO' in v: fails.append(f'JOB.md: {k} is empty'); continue
             if v.lower().startswith('skipped:'):
                 if len(v) < 20: fails.append(f'JOB.md: {k} skipped without a real reason')
-                if k in ('humanizer','stop_slop','design_sweep','moodboard','mentor_refs','preflight','skills_scan','design_workflow','human_touch'): fails.append(f'JOB.md: {k} can never be skipped')
+                if k in ('humanizer','stop_slop','design_sweep','moodboard','mentor_refs','preflight','skills_scan','design_workflow','human_touch','kickoff'): fails.append(f'JOB.md: {k} can never be skipped')
                 continue
             for pth in re.findall(r'`([^`]+)`', v):
                 if not pth.startswith('http') and not os.path.exists(os.path.join(R, pth)) and not os.path.exists(os.path.join(d, pth)):
                     fails.append(f'JOB.md: {k} points to missing file {pth}')
+    kick = os.path.join(d, 'KICKOFF.md')
+    if not os.path.exists(kick): fails.append('no KICKOFF.md: run python3 brand/code/kickoff.py <folder> <service> before any work')
+    else:
+        got = {}
+        for line in open(kick):
+            m = re.match(r'- (\w+): (.*)', line.strip())
+            if m: got[m.group(1)] = m.group(2).strip()
+        for k in ['problem','skills_picked','skills_left_out','tools_picked','refs_opened','notes_read','links_opened','research_findings','sweep_today']:
+            v = got.get(k, '')
+            if not v or v.startswith('<'): fails.append(f'KICKOFF.md: {k} is empty'); continue
+            if len(v) < 40: fails.append(f'KICKOFF.md: {k} is too thin')
+        paths = lambda k: [x for x in re.findall(r'`([^`]+)`', got.get(k,'')) if os.path.exists(os.path.join(R, x))]
+        urls = lambda k: re.findall(r'https?://\S+', got.get(k,''))
+        if len(paths('refs_opened')) < 3: fails.append('KICKOFF.md: refs_opened needs 3+ real reference files')
+        if len(paths('notes_read')) < 3: fails.append('KICKOFF.md: notes_read needs 3+ real learning notes')
+        if len(urls('links_opened')) < 2: fails.append('KICKOFF.md: links_opened needs 2+ URLs')
+        if len(urls('research_findings')) < 3: fails.append('KICKOFF.md: research_findings needs 3+ source URLs')
+        if len([x for x in re.split(r'[;,]', got.get('skills_picked','')) if x.strip()]) < 6: fails.append('KICKOFF.md: skills_picked needs 6+ skills')
     hum = os.path.join(d, 'HUMAN.md')
     if not os.path.exists(hum): fails.append('no HUMAN.md (copy brand/code/HUMAN_TEMPLATE.md): who it is for, the human trace, where the idea came from')
     else:

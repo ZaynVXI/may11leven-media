@@ -2,6 +2,7 @@
 Fill every line with evidence (a file path in this folder or the repo) or "skipped: <reason>". The ship gate fails on empty lines, TODO, or paths that don't exist.
 
 ## 1. Skills
+- kickoff: <path to this job's KICKOFF.md from brand/code/kickoff.py (never skipped)>
 - skills_scan: <list of skills picked from the full list, and why the obvious others were left out>
 - design_workflow: <path to INVENTORY.md>
 

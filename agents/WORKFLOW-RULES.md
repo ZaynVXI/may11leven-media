@@ -83,3 +83,13 @@ Applies to everything: posts, reels, sites, apps, decks, captions, comment repli
 - Words read like a person talking to one person: specific, uneven sentence length, no stock phrases. humanizer and stop-slop on every text.
 - Test: could another studio have posted this? If yes, it isn't done.
 - Enforced: every job folder has `HUMAN.md` (template `brand/code/HUMAN_TEMPLATE.md`, skill may11leven-human-touch). The ship gate fails a job without it, with a thin line in it, or with a "yes" to the any-studio test. It also blocks stock words (unlock, empower, crafted, curated, bespoke, leverage, stunning, innovative, passionate, world-class, transformative).
+
+## Kickoff before every project, never skipped (Zayn, 2 Dec)
+"Never skip any skill, or tool or resources like videos or images or links I've been sending… never skip research before any work."
+Applies to every service: branding, UI/UX, product design, AI products, automation, websites, 3D and packaging, social content. No size is too small.
+1. Run `python3 brand/code/kickoff.py <job folder> <service> [service ...]`. It scans every skill (repo registry, installed skills and plugins), every tool and app in `software/README.md`, every reference image and video frame sheet in `brand/refs/`, every learning note and every link saved from Zayn and the mentors. It writes `kickoff_scan.txt` (the full lists) and `KICKOFF.md` (the shortlist for that service plus research questions).
+2. Go through the lists and open what applies: the reference images and video sheets themselves, not just notes about them; the mentor and design-site links live, today.
+3. Do the research for the service and record the answers with sources.
+4. Fill `KICKOFF.md`: problem, 6+ skills picked with reasons, skills left out with reasons, tools picked, 3+ refs opened, 3+ notes read, 2+ links opened, findings with 3+ source URLs, and today's sweep.
+5. Only then: HUMAN.md, the design workflow, the build. The ship gate fails any job without a full KICKOFF.md.
+If Zayn sends a new video, image or link, save it into `brand/refs/` or a learning note the same day, so the next kickoff scan picks it up.
