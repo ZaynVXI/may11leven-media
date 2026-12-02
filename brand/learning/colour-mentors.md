@@ -51,13 +51,25 @@ Our own recent work, measured the same way:
 6. **Contrast comes from value, not hue.** Big black and white blocks, a single inverted row (Satto), a dark page with one light card (Holographik). Hierarchy without adding colours.
 7. **One mid grey does the quiet work.** Secondary text, rules and empty states sit in one grey (#929397 at .raw, #A8A7A4 at Nuevo, #B7BCC3 at Obys).
 
+## Lesson from Same Day (Zayn: "your use of color is kinda boring")
+Measured on 2 December against the mentors' graphic frames (not photos):
+
+| Frame | Saturated pixels | Main hue | Second hue |
+|---|---:|---:|---:|
+| PXDX colour set 03 (Night Ride) | 37% | 25% violet | 6% green |
+| Motto shelf-07 (Rare Breed) | 31% | 16% orange | 5% magenta |
+| Better Off key frames | 31% | 21% teal | 4% orange |
+| PXDX colour set 01 (Texas Sunset) | 19% | 19% orange | |
+| Nuevo grid | 11% | 7% orange | 2% red |
+| **Same Day s3, s5, s6** | **0.4–1%** | **under 1%** | |
+
+The old rule (85% neutral, colour under 8%, accent on one dot) made our graphic slides almost colourless. The mentors keep a quiet stage, but the colour on it is big and confident.
+
 ## Our colour rule for every brand (client, concept or our own)
-- **Choose four colours:**
-  1. A light ground (cool or neutral grey unless the brand's material says otherwise)
-  2. A near-black tinted toward the brand
-  3. One mid grey
-  4. One accent taken from the product or place
-- **Neutrals cover at least 85% of each frame;** saturated colour stays under 8% outside photographs. Check it with the measuring script in this note's method.
-- **The accent appears on one element per frame,** and means one thing (Same Day: the ripe-red station dot).
-- **Extra colour comes from real photographs and materials,** never from extra fills.
+- **A quiet stage, one loud hero.** Neutrals carry the frame, but one colour takes a real area: a full tile, a big disc, a whole object, a full-bleed slide. Aim for 15–35% of a graphic frame in the main hue (PXDX, Motto, Better Off), not a dot.
+- **Build a ramp, not a swatch.** Like PXDX's colour sets: pull the hue from the photo or material, then make 3–5 steps of it (deep, mid, light, tint, wash). Use the steps for fills, text on colour and backgrounds, so one hue does many jobs.
+- **Add one contrasting partner at 3–6%:** the opposite side of the wheel (violet with green, orange with blue or magenta, teal with orange). It's what makes the main hue sing.
+- **Vary colour across the carousel.** At least one slide is mostly colour (a full-bleed hero slide); the rest are quieter. Never seven slides of the same grey.
+- **Measure every frame:** saturated share, main hue share and second hue share. A graphic slide under 10% saturated needs a reason written down.
+- **Each brand still gets its own world.** The hue comes from the product or place (Same Day should have been ripe cherry red as a ramp, with leaf green as the partner), never from May11Leven's house colours.
 - **If the client has guidelines, theirs win.** Use this rule only to choose where their colours go.
