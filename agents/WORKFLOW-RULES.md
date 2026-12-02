@@ -103,3 +103,6 @@ edoardolunardi.dev joins the mentor list and the daily sweep, for web build craf
 
 ## Mentor added: Thierry Rolin (Zayn, 2 Dec)
 thierryrolin.com joins the mentor list and the daily sweep: one typeface, one red dot as the only interface colour, colour only from the subject's material. Notes: `brand/learning/thierry-rolin.md`, refs `brand/refs/thierry-rolin/`.
+
+## UI libraries added (Zayn, 2 Dec: "UI libraries you can always use for our work")
+React Bits, Animate UI, Skiper UI (free tier), affectUI (free tier) and the 21st.dev community join BoardUI, Bencho, Transitions.dev and Beautiful UI for every website, app and AI product. Licences and usage rules: `brand/learning/ui-libraries-2.md`. affectUI is the default base for AI agent interfaces.
