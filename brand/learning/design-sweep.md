@@ -13,6 +13,7 @@ Zayn: "It should be a daily study and always part of the workflow before you eve
 
 ## Where, in this order
 1. **PXDX** (Pixie and Dixie): their site, Dribbble, Pinterest and Instagram. Mentor list first.
+1b. **Axion Studio** (axionstudio.io, Instagram soni.axion): work, Lab notes and new product posts. Notes in `axion.md`.
 2. **Awwwards:** Sites of the Day and Nominees. Note the winners and what each does that the others don't.
 3. **Mobbin:** new apps and flows in the job's category (onboarding, payments, empty states).
 4. **Behance:** featured branding, packaging and UI case studies.
