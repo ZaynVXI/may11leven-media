@@ -17,6 +17,9 @@ Zayn's standing rules, in one place. Every agent (Claude, Codex, CodeRabbit) rea
   - A steal list.
   - Every job starts by loading the may11leven-design-workflow skill. Working from memory or notes alone is a fail, even for a "quick" post. (Lesson: Try to break it No. 01 v1, built without this gate, came out generic.)
 
+## 2b. Design-site sweep before every job and every day (Zayn)
+- Before any project, however small, and in the daily study: PXDX first, then Awwwards, Mobbin, Behance, Pinterest, Cosmos and Savee, then the other mentors. Write three lists (what's trending, why, what problems people are solving) and one line on what we take. Method and log: `brand/learning/design-sweep.md`. A job without a sweep line in its INVENTORY.md isn't ready to start.
+
 ## 3. Skills and tools: pick the right ones, never just one
 - **Every task, no matter how small** (a caption, a story, a reply, a fix): first go through the whole skill list and the whole tool list, then pick, then use. Never skip it. Zayn: "never skip going through your skill list before each task, no matter how small it is."
 - **Write it down.** Each job's notes (INVENTORY.md for design work, the commit or report for small tasks) start with a "Skills and tools" line: what was picked, and why the obvious others were left out.
