@@ -17,13 +17,13 @@ J = lambda *p: os.path.join(R, *p)
 ALWAYS_SKILLS = ["may11leven-design-workflow", "may11leven-human-touch", "may11leven-problem-first",
                  "may11leven-minimalism", "may11leven-color", "may11leven-typography", "may11leven-anti-slop",
                  "may11leven-preflight", "humanizer", "stop-slop", "design-challenge-framer", "desk-research-digest"]
-ALWAYS_NOTES = ["design-sweep.md", "openinghours.md", "colour-mentors.md", "photography-direction.md", "design-principles-human.md",
+ALWAYS_NOTES = ["thierry-rolin.md", "design-sweep.md", "openinghours.md", "colour-mentors.md", "photography-direction.md", "design-principles-human.md",
                 "steal-like-an-artist.md", "pxdx.md", "axion.md", "garde-and-nels.md", "motto.md", "lebedev.md"]
 
 SERVICES = {
     "branding": dict(kw=["brand", "logo", "identity", "typograph", "color", "colour", "font", "packag"],
                      notes=["branding.md", "logo-identity.md", "brand-platform.md", "fonts.md", "luxury-minimal.md", "handi-skh.md", "kalypso.md", "betteroff.md"],
-                     refs=["motto", "handi", "skh", "lebedev-", "holographik-", "nuevo-", "kalypso", "betteroff", "logo-gallery"],
+                     refs=["thierry-rolin", "motto", "handi", "skh", "lebedev-", "holographik-", "nuevo-", "kalypso", "betteroff", "logo-gallery"],
                      research=["Who the client's buyer is and the moment they meet the brand", "Three real competitors: what they look like and what they all repeat", "What the place, material or craft of the business looks like in real photos"]),
     "uiux": dict(kw=["ui", "ux", "interface", "accessib", "mobbin", "better-", "usability", "journey", "cuj", "layout", "interaction"],
                  notes=["uiux.md", "ui-details.md", "apps.md", "accessibility.md", "nngroup.md", "learnui.md", "design-systems.md", "memorisely.md"],
@@ -99,7 +99,7 @@ def main():
     snotes = sorted({n for s in services for n in SERVICES[s]["notes"]} | set(ALWAYS_NOTES))
     snotes = [n for n in snotes if os.path.exists(J("brand", "learning", n))]
     srefs = sorted({r for r in refs for s in services for p in SERVICES[s]["refs"] if p in r})
-    slinks = [u for u in links if any(k in u.lower() for k in ("pxdx", "axion", "garde", "awwwards", "mobbin", "behance", "savee", "cosmos", "pinterest", "motto", "lebedev", "betteroff", "kalyp", "openinghours", "edoardolunardi"))]
+    slinks = [u for u in links if any(k in u.lower() for k in ("pxdx", "axion", "garde", "awwwards", "mobbin", "behance", "savee", "cosmos", "pinterest", "motto", "lebedev", "betteroff", "kalyp", "openinghours", "edoardolunardi", "thierryrolin"))]
     research = [q for s in services for q in SERVICES[s]["research"]]
 
     out = [f"# Kickoff: {os.path.basename(os.path.abspath(job))}", "",

@@ -100,3 +100,6 @@ openinghours.studio joins the mentor list and the daily design-site sweep. Notes
 
 ## Mentor added: Edoardo Lunardi (Zayn, 2 Dec)
 edoardolunardi.dev joins the mentor list and the daily sweep, for web build craft and interaction detail. Notes: `brand/learning/edoardo-lunardi.md`.
+
+## Mentor added: Thierry Rolin (Zayn, 2 Dec)
+thierryrolin.com joins the mentor list and the daily sweep: one typeface, one red dot as the only interface colour, colour only from the subject's material. Notes: `brand/learning/thierry-rolin.md`, refs `brand/refs/thierry-rolin/`.
