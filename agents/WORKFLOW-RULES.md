@@ -17,6 +17,9 @@ Zayn's standing rules, in one place. Every agent (Claude, Codex, CodeRabbit) rea
   - A steal list.
   - Every job starts by loading the may11leven-design-workflow skill. Working from memory or notes alone is a fail, even for a "quick" post. (Lesson: Try to break it No. 01 v1, built without this gate, came out generic.)
 
+## 2a. Daily design study covers everything (Zayn)
+- Every daily study run follows `brand/learning/daily-curriculum.md`: the sweep, then one of ten disciplines in rotation (typography, layout, colour, UI details, UX flows, motion, accessibility and writing, identity systems, 3D and presentation, web craft). Measure or rebuild one thing, log the lesson, and update the matching skill the same day.
+
 ## 2b. Design-site sweep before every job and every day (Zayn)
 - Before any project, however small, and in the daily study: PXDX and Axion Studio first, then Awwwards, Mobbin, Behance, Pinterest, Cosmos and Savee, then the other mentors. Write three lists (what's trending, why, what problems people are solving) and one line on what we take. Method and log: `brand/learning/design-sweep.md`. A job without a sweep line in its INVENTORY.md isn't ready to start.
 
