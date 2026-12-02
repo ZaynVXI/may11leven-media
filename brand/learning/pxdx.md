@@ -78,3 +78,21 @@ After hours and Term v2 set the floor, not the target. Gaps against PXDX that th
 5. **Colour from a place, chosen first.** Write the product's colour set (4–6 swatches with names) before any screen, PXDX colour-set style.
 6. **Sound.** PXDX reels carry designed UI sound. Add soft clicks, ticks and a landing sound to the reel cut.
 7. **Daily check.** Each morning's PXDX study ends with one line in this file: "What would beat this?" The next project's brief quotes the best three.
+
+## NOA, Safe Integrated Home Intelligence (UI design exploration, visual direction 002)
+Refs: `brand/refs/pxdx-noa/` (face-free stills only; their slides use a model's face, which we never reuse). Site: pxdx.pl, "Interface design studio", UX, UI and 3D; contact studio@pxdx.pl.
+- **One shape is the whole brand.** A soft pebble becomes the logo, the glowing "presence" orb, the app icon, the big clock card on the home screen, the auth tile and the hardware object. A "form exploration" sheet of embossed pebbles with fake coordinates ("(S7789)", "<HERE>") shows the system being built.
+- **Colour is almost none, and it's still rich.** Graphic slides measure close to zero saturation. The warmth comes from light: a peach glow at the edge of a misty grey room, brushed metal, the pale wood inside the object, a dark moss island. Quiet colour can work when the materials and light carry it.
+- **A miniature world as the set:** a moss island with one small tree and a grass tuft on a pale floor, in fog. The object sits on it. Used again behind the logo and inside the product card.
+- **UI built from three parts:** a pill (light grey, fully round), a round neumorphic button, and a square tile with corner brackets (ID, PIN, TEST, wifi). The same parts make login, scanning, progress (56%, 80% connecting), errors (×), loading dots and success (✓).
+- **Typography:** wide grotesk in caps for everything, two tones in titles ("NOA" grey, "LIVING" white; "SAFE" grey, "AUTH" white). Tiny caps captions in the corner in two lines ("NOA. SAFE INTEGRATED HOME INTELLIGENCE").
+- **Moodboard as a slide:** linen, a landscape painted on cloth, pebbles on slate, pencil sketches of the pebble forms, the object in hands. The research is part of the post.
+- **Safety in the UI:** "Unusual activity detected. Movement detected while your home is in away mode." with a Check button. Calm, specific, no alarm red.
+- **Caption:** "NOA. Safe Integrated Home Intelligence / UI design exploration - Visual direction 002. Lots of curiosity, Pixie and Dixie." Name, what it is, which direction it is, a sign-off. Numbered visual directions show they explore several looks per product.
+
+### What we take
+- Find the one shape of each product and run it through logo, icon, hero card, object and auth.
+- When a product calls for quiet colour, carry it in light and materials (Blender: brushed metal, wood, moss, fog), and still measure the frame.
+- A miniature set (built in Blender, not generated) as the product's world.
+- Number our directions ("Visual direction 001, 002") and show the form exploration and the moodboard as slides.
+- Their renders look AI-assisted. Ours stay real: Blender, licensed photos, GIMP.
