@@ -50,6 +50,21 @@ def main():
         for i, im in enumerate(ims): C.paste(im, (i*280+5, 5))
         for i, im in enumerate(ms): C.paste(im, (i*280+5, 355))
         C.save(os.path.join(d, 'mentor_side_by_side.jpg'), quality=85)
+    job = os.path.join(d, 'JOB.md')
+    if not os.path.exists(job): fails.append('no JOB.md (copy brand/code/JOB_TEMPLATE.md and fill every line)')
+    else:
+        for line in open(job):
+            m = re.match(r'- (\w+): (.*)', line.strip())
+            if not m or m.group(1) == 'shipgate': continue
+            k, v = m.group(1), m.group(2).strip()
+            if not v or v.startswith('<') or 'TODO' in v: fails.append(f'JOB.md: {k} is empty'); continue
+            if v.lower().startswith('skipped:'):
+                if len(v) < 20: fails.append(f'JOB.md: {k} skipped without a real reason')
+                if k in ('humanizer','stop_slop','design_sweep','moodboard','mentor_refs','preflight','skills_scan','design_workflow'): fails.append(f'JOB.md: {k} can never be skipped')
+                continue
+            for pth in re.findall(r'`([^`]+)`', v):
+                if not pth.startswith('http') and not os.path.exists(os.path.join(R, pth)) and not os.path.exists(os.path.join(d, pth)):
+                    fails.append(f'JOB.md: {k} points to missing file {pth}')
     print('SHIP GATE:', 'PASS' if not fails else 'FAIL')
     for x in fails: print(' -', x)
     print('Now open mentor_side_by_side.jpg and look: does ours sit next to theirs without looking louder, flatter or more generic?')
