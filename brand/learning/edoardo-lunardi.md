@@ -29,5 +29,9 @@ He sells "The Content Architecture", a Sanity and Next.js starter built from six
 3. Keep a Lab, separate from case studies, for experiments.
 4. Treat content structure (the CMS) as part of the craft, so clients can edit without breaking the design.
 
-## Gaps
-The site's work, showreel and lab sections load with JavaScript and couldn't be read from here, so the visuals aren't studied yet. Open it in the browser on the next sweep, or use screenshots or recordings if Zayn sends them.
+## Seen in the browser
+Refs (cropped so no faces show): `brand/refs/edoardo-lunardi/desktop-windows.jpg`, `brand/refs/edoardo-lunardi/work-gallery-strip.jpg`.
+- The site is a desktop: draggable windows (About, Featured article, Work gallery), file icons for each section, and a top bar with a mail icon, a sound toggle, search, "Available" and the live clock "[VIE]".
+- Behind everything sits a black field of animated halftone dots, the same print-dot idea as his Hearst experiment.
+- Mono type for the interface; the work shows as a strip of thumbnails in its own window.
+- We take: one metaphor can organise a whole site (here, a desktop) if every part obeys it. Louis Raillé's CCTV site does the same, louder.

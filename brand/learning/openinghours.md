@@ -28,5 +28,9 @@ Added to the mentor list on Zayn's say-so. Exploratory design and technology stu
 3. Concepts as working products (Opera Neon), which matches the PXDX "product in motion" rule.
 4. Say what we believe about people and AI in one line, as they do.
 
-## Gaps
-The case-study pages couldn't be fetched from this workspace; only the home page text was read. The visuals (type, colour, motion) aren't studied yet. Open them in the browser on the next sweep, or use screenshots or videos if Zayn sends them.
+## Seen in the browser
+Ref: `brand/refs/openinghours/home-work-tile.jpg`.
+- A white page with one plain sans. The headline "Together, we craft brands and digital products worth loving." types itself in.
+- The work runs as large video tiles (16 videos on the home page) showing real product UI on muted, desaturated grounds. Colour comes from the work itself, not the frame.
+- A Research section lists experiments by code and technology: "R—940 [GLSL]", "R—214 [OKLCH]", "R—389 [VF woff2]", "R—624 [LiDAR GLSL]". It works like Edoardo Lunardi's Lab and Thierry Rolin's Archive: a place for experiments, kept apart from client work.
+- We take: a Research or Lab section on our own site, with each experiment labelled by the technology it tests.
