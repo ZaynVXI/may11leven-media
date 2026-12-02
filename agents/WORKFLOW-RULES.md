@@ -11,8 +11,23 @@ Zayn's standing rules, in one place. Every agent (Claude, Codex, CodeRabbit) rea
 ## 2. Research before designing
 - Go back to Zayn's references (`brand/refs/`, `brand/motion-refs/`) and the design sites he shared (`brand/learning/sites.md`): Awwwards, Dribbble, Mobbin, Minimal Gallery, Bencho, BoardUI, Transitions.dev, Beautiful UI, shaders.com, ls.graphics, ContentCore and the rest listed there. Look at several, not one.
 - Ideas start from a real problem with sources (`brand/ideas/next-product-research.md` is the model), never from needing something to post. Quality over quantity; never rush.
+- **Hard gate, no exceptions (Zayn: "Always follow our workflow and research and resources"):** no layout, render or reel starts until the job's folder holds the three items below, and Zayn has seen the plan.
+  - `INVENTORY.md`: the skills (each opened, with what it adds), tools, photo sources and mockup method, plus a slide plan with one presentation type per slide.
+  - `moodboard.jpg`: at least three reference studios from `brand/refs/`, actually opened.
+  - A steal list.
+  - Every job starts by loading the may11leven-design-workflow skill. Working from memory or notes alone is a fail, even for a "quick" post. (Lesson: Try to break it No. 01 v1, built without this gate, came out generic.)
+
+## 2a. Daily design study covers everything (Zayn)
+- Every daily study run follows `brand/learning/daily-curriculum.md`: the sweep, then one of ten disciplines in rotation (typography, layout, colour, UI details, UX flows, motion, accessibility and writing, identity systems, 3D and presentation, web craft). Measure or rebuild one thing, log the lesson, and update the matching skill the same day.
+
+## 2b. Design-site sweep before every job and every day (Zayn)
+- Before any project, however small, and in the daily study: PXDX and Axion Studio first, then Awwwards, Mobbin, Behance, Pinterest, Cosmos and Savee, then the other mentors. Write three lists (what's trending, why, what problems people are solving) and one line on what we take. Method and log: `brand/learning/design-sweep.md`. A job without a sweep line in its INVENTORY.md isn't ready to start.
 
 ## 3. Skills and tools: pick the right ones, never just one
+- **Every task, no matter how small** (a caption, a story, a reply, a fix): first go through the whole skill list and the whole tool list, then pick, then use. Never skip it. Zayn: "never skip going through your skill list before each task, no matter how small it is."
+- **Write it down.** Each job's notes (INVENTORY.md for design work, the commit or report for small tasks) start with a "Skills and tools" line: what was picked, and why the obvious others were left out.
+- **After every install,** go through the full list again so new skills are actually used from the next task on.
+- **Never just one tool.** A piece that could be better with Figma, GIMP, Blender, Playwright or ffmpeg uses them. One tool where several would raise the quality is a fail.
 - Go through the skill library first (`brand/skills/README.md`, `brand/skills/manifest.json`, the router in `.agents/skills/may11leven-skill-library/SKILL.md`) and pick every skill the task needs, including the 90n design thinking and product management packs.
 - Use the full toolset, chosen per task: **Figma** (the most important; files live in the May11Leven Figma folder), **Blender** (3D and product renders), **GIMP** (image editing), HTML/CSS with Playwright for UI and motion, ffmpeg, the 3D UI, ASCII and transitions skills, shaders.com effects, and the rest in `software/README.md`. Learn the tool rather than defaulting to the one we used last time.
 
@@ -26,7 +41,8 @@ Zayn's standing rules, in one place. Every agent (Claude, Codex, CodeRabbit) rea
 - Never use Zayn's name; sign as May11Leven Labs. No dates on documents. Never reveal that AI runs the page.
 - Captions carry both emails and "comment 11"; lowercase on Instagram. Alt text on every image.
 - Market the whole studio (all seven services), not one service.
-- Prepare, show Zayn, schedule in Buffer only after he approves. Never contact leads. Free tools only; ask before spending.
+- **Weekly rhythm:** one product idea a week, never several at once; the other days carry marketing for our other services (sendable explainers, first-look offers, studio work). Ideas live in `brand/ideas/` and are released one by one. If an idea gets people really excited, we consider building it as our own real product.
+- Prepare, show Zayn, schedule in Buffer only after he approves. Once a post is scheduled, Claude may upgrade it (media, copy, timing) whenever it falls below the bar, without asking again; report the change afterwards. Never contact leads. Free tools only; ask before spending.
 - When skills improve, go back and upgrade work that hasn't shipped yet.
 
 ## 6. Roles
@@ -38,3 +54,58 @@ Before reviewing, read this file. In every review:
 2. Flag anything below the bar in section 1, any slop or AI tell from section 4, any brand or posting rule broken from section 5, and any claim its sources don't support.
 3. If the work relied on a single tool or skill where others clearly fit (for example a 3D object not built in Blender, or a design never brought into Figma), remind Claude.
 4. Remind, don't rewrite: suggest, and leave the decision to Claude.
+
+## Ship gate (Zayn, 2 Dec: "it feels like we're moving backwards")
+- Before anything goes to Zayn or into Buffer: `python3 brand/code/shipgate.py <post_folder>` must PASS (no flat saturated fills, no slop phrases or em dashes, no country hashtags, caption and alt text present), and `mentor_side_by_side.jpg` must be opened and looked at next to PXDX, Gärde and Axion. Report the result in the message to Zayn.
+- Never change the visuals of a scheduled post without showing Zayn first. Caption and hashtag fixes can be reported afterwards.
+- Every new rule gets a check in the gate when it can be measured, so a lesson can't be forgotten.
+- Every job folder has a `JOB.md` copied from `brand/code/JOB_TEMPLATE.md`: each workflow step (skills scan, sweep, moodboard, mentor refs, Figma, Blender, GIMP, Playwright, ffmpeg, humanizer, stop-slop, copy limits, preflight, accessibility, photography, worldwide, shown to Zayn) filled with evidence or a real reason. The gate fails on gaps; humanizer, stop-slop, sweep, moodboard, mentor refs, preflight and the skills scan can never be skipped.
+
+## Worldwide, relatable work (Zayn, 2 Dec)
+- May11Leven is a worldwide company. Concepts and photos must feel relatable anywhere: lead with the universal problem, rotate settings across continents, keep country hashtags only when the post is truly about that place.
+- Photos are atmosphere, not postcards: light, motion, material and close detail, chosen and treated like the mentors (Axion blur, Gärde motion, PXDX built sets). Rules: `brand/learning/photography-direction.md`.
+
+## Colour: minimal, from the world, never flat fills (Zayn, 2 Dec)
+- Graphic and UI frames stay neutral; one small accent with one meaning; colour enters only through real photos, renders and materials (PXDX NOA, Gärde MIOS, Axion). No flat saturated backgrounds or tinted tile grids. Compare side by side with a mentor frame before shipping. Full rule: `brand/learning/colour-mentors.md`.
+
+## Each brand gets its own world (Zayn)
+- Never dress a client or concept brand in May11Leven's house colours and fonts. Build its world from its product, place and audience, or follow the client's own guidelines when they have them.
+- Write the brand world before any layout: palette (with where it comes from), type pair, materials, photo style. Check it against the last six products in brand/learning/hero-ledger.md; if the palette or type pair matches, rework it.
+- House style (May11Leven colours, logo, voice) stays only on our own studio frames, such as the closing card.
+
+## Human, never generic (Zayn, 2 Dec: "Everything we do should feel human not generic")
+Applies to everything: posts, reels, sites, apps, decks, captions, comment replies, emails and the research notes we write.
+- Start from a person and a moment, never from a template. Name who it is for and what is happening to them when they meet it.
+- Every piece carries one human trace: real material and light, a hand, real numbers that aren't round, someone's own words.
+- Take the idea from the world (streets, tools, receipts, signage, craft), not from design galleries. Galleries show the bar; they are not the source.
+- Break one convention on purpose, with a reason. Add one detail that rewards a close look.
+- Make at least three directions and keep one.
+- Words read like a person talking to one person: specific, uneven sentence length, no stock phrases. humanizer and stop-slop on every text.
+- Test: could another studio have posted this? If yes, it isn't done.
+- Enforced: every job folder has `HUMAN.md` (template `brand/code/HUMAN_TEMPLATE.md`, skill may11leven-human-touch). The ship gate fails a job without it, with a thin line in it, or with a "yes" to the any-studio test. It also blocks stock words (unlock, empower, crafted, curated, bespoke, leverage, stunning, innovative, passionate, world-class, transformative).
+
+## Kickoff before every project, never skipped (Zayn, 2 Dec)
+"Never skip any skill, or tool or resources like videos or images or links I've been sending… never skip research before any work."
+Applies to every service: branding, UI/UX, product design, AI products, automation, websites, 3D and packaging, social content. No size is too small.
+1. Run `python3 brand/code/kickoff.py <job folder> <service> [service ...]`. It scans every skill (repo registry, installed skills and plugins), every tool and app in `software/README.md`, every reference image and video frame sheet in `brand/refs/`, every learning note and every link saved from Zayn and the mentors. It writes `kickoff_scan.txt` (the full lists) and `KICKOFF.md` (the shortlist for that service plus research questions).
+2. Go through the lists and open what applies: the reference images and video sheets themselves, not just notes about them; the mentor and design-site links live, today.
+3. Do the research for the service and record the answers with sources.
+4. Fill `KICKOFF.md`: problem, 6+ skills picked with reasons, skills left out with reasons, tools picked, 3+ refs opened, 3+ notes read, 2+ links opened, findings with 3+ source URLs, and today's sweep.
+5. Only then: HUMAN.md, the design workflow, the build. The ship gate fails any job without a full KICKOFF.md.
+If Zayn sends a new video, image or link, save it into `brand/refs/` or a learning note the same day, so the next kickoff scan picks it up.
+
+
+## Mentor added: OPENINGHOURS Studio (Zayn, 2 Dec)
+openinghours.studio joins the mentor list and the daily design-site sweep. Notes: `brand/learning/openinghours.md`.
+
+## Mentor added: Edoardo Lunardi (Zayn, 2 Dec)
+edoardolunardi.dev joins the mentor list and the daily sweep, for web build craft and interaction detail. Notes: `brand/learning/edoardo-lunardi.md`.
+
+## Mentor added: Thierry Rolin (Zayn, 2 Dec)
+thierryrolin.com joins the mentor list and the daily sweep: one typeface, one red dot as the only interface colour, colour only from the subject's material. Notes: `brand/learning/thierry-rolin.md`, refs `brand/refs/thierry-rolin/`.
+
+## UI libraries added (Zayn, 2 Dec: "UI libraries you can always use for our work")
+React Bits, Animate UI, Skiper UI (free tier), affectUI (free tier) and the 21st.dev community join BoardUI, Bencho, Transitions.dev and Beautiful UI for every website, app and AI product. Licences and usage rules: `brand/learning/ui-libraries-2.md`. affectUI is the default base for AI agent interfaces.
+
+## Reference added: Louis Raillé (Zayn, 2 Dec)
+louisraille.fr is studied for site structure, a plain FAQ with real timelines, a live availability line and one concept carrying a site. Its effect-heavy visual style and AI-looking imagery are not for us. Notes: `brand/learning/louis-raille.md`.

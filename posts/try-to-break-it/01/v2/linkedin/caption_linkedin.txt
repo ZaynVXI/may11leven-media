@@ -1,0 +1,20 @@
+A hotel chatbot will be asked for a free night. The question is what happens next.
+
+In 2023 a user got a car dealer's chatbot to "agree" to sell a new SUV for $1. In 2024 a tribunal made Air Canada pay out after its chatbot promised a refund the real policy didn't allow. The business owns every word its bot says.
+
+So we designed our concept night desk for a small hotel in Lamu to be attacked. Try to break it, No. 01. Inside:
+→ The owner's cousin who wants a free night
+→ A payment screenshot with no payment behind it
+→ The trace that shows where every number came from
+→ What it says when the booking system is down
+→ Five questions to ask any AI vendor before it talks to your guests
+
+The rule behind all of it: the model writes the replies, but it decides nothing that costs money. Prices come from the rate table, rooms from the booking system, and a booking is real only when the payment provider confirms it. When it isn't sure, it hands over to a person.
+
+This is concept work, not a client. Kusi House is invented, and the cases in the document are public: American Bar Association (Air Canada), AI Incident Database #622 (the $1 SUV), The Register (DPD).
+
+We're May11Leven Labs, a design and technology studio. We build brands, websites, apps, AI automation and AI agents.
+
+Planning an AI assistant for your hotel or business? Message us here or email hello@may11levenlabs.com. We'll try to break it before your guests do.
+
+#AIAgents #Hospitality #AISafety

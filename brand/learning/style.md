@@ -154,3 +154,123 @@ Queued for the Instagram grid, in order: After hours carousel (dark night photo)
 - Dark/light: dark, dark, loud, light, dark, light, light. Balanced enough once the After hours pair is split.
 - Gap: about a week with nothing on Instagram between the After hours reel and What we do.
 - Status: every Metricool item is still a draft, so none will auto-publish until it's approved there. Two LinkedIn drafts whose slots were this morning have passed without going out.
+
+## Artemii Lebedev: the question card and the Krutoyar label (rotation)
+Sources: our refs lebedev-01 to 07 (the "Designer's Inner Voice" carousel), lebedev-08 to 17 (studio and client sites in scenes), and artlebedev.com/krutoyar (whiskey brand platform, identity and label, released 20.08.2025, "made in 66 days").
+### Colour (measured from lebedev-02, 2061x2576)
+- Ground #F1F1F1, hairline grid #C9C9C9, card #010101, type white. Cover (lebedev-01): the same grey ground with one photographic swirl of green glass behind a light card. Product scenes (lebedev-15): near-black #040000 with a sage #9BA79D surface. Colour enters only through a photo or a material, never as a UI fill.
+### Typography
+- One neo-grotesk, regular weight, about 4% of the card width for the question, set in two lines top-left; the answer sits below the middle after a "→", at about half that size. Small numerals in the corners (issue and volume). Sentence case throughout.
+### Grid and ideas
+- The card fills about 46% of the frame width (3:4) and sits on a visible hairline grid whose lines pass the card's corners; small crosses mark the intersections. One question per slide, one answer per question, the same position every slide, so a swipe reads like turning pages.
+- Krutoyar: the platform comes from a real place (Krutoyar island and its stone labyrinth, walked by sailors before going to sea) and makes it a ritual at the table. Two independent marks: a wordmark whose T reads as a ship's bow with anchor-hook serifs, and an emblem built as a fingerprint labyrinth hiding K and Я. Both have their own short animation. Note: some recent Lebedev marks start from their generative designer (Ironov) and are finished by people; we take the thinking, and our own marks are always drawn by us.
+### How they present it on Instagram
+- A carousel of identical cards on the grid, the cover the only slide with an image. Sites are shown on devices placed in a real material scene (keyboard, steel bar, sage cushion), never on flat colour.
+### Try this week
+- A "question card" carousel for our own page: one real question a founder in our markets asks ("Do I need a website if I sell on WhatsApp?"), the answer after an arrow, same position every slide, our hairline grid visible. Only the cover gets an image, a real material from the client's place.
+
+## Feed check (Thu, Buffer "My organization" + Metricool 7782767, read only)
+Next Instagram feed tiles in order: After hours carousel (Buffer, 20 Nov), After hours reel (Buffer, 23 Nov), Term carousel (Buffer, 25 Nov), then Metricool drafts: What we do carousel (1 Dec), Kora Dental reel (3 Dec), ata carousel (5 Dec), type and mark study carousel (8 Dec 10:00), night-shift type reel (8 Dec 10:00). Stories left out.
+- Flag: two After hours tiles back to back (20 and 23 Nov), same product and same cover world. Breaks service rotation; move Term to 23 Nov or put a non-automation tile between them.
+- Flag: Kora Dental (3 Dec) opens on "this booking came in at 21:47", the same time and premise as After hours. Three of eight tiles are about "after hours" (After hours x2, Kora) plus the night-shift reel makes four. Change Kora's hook time and lead with the clinic, or swap it for a web or social tile.
+- Flag: the type study carousel and the night-shift reel are both set for 8 Dec at 10:00 in Metricool (both drafts). One needs another slot.
+- Rotation: 05/06 automation and agents appear in four of eight tiles; 02 web and 07 social have no tile of their own (only inside What we do).
+- Covers and dark/light balance: Buffer covers are dark (After hours silhouette, Term dark slide); Metricool draft covers were not opened from here, so balance per row wasn't checked.
+
+## Satto: Zeroframe and the one-weight studio site (rotation)
+Source: zeroframe.framer.website (Satto's Framer template, updated Sep 2026; framer.com/marketplace/templates/zeroframe) measured from the page's own CSS, plus our refs satto-reel-b91bada9 and satto-reel-6bea36ce.
+- **Colour (measured):** #FFFFFF and #000000 carry almost everything (481 and 152 uses), near-black #0F0F0F for dark sections, a grey ladder #E6E6E6 / #BFBFBF / #999999 / #7A7A7A / #616161 for idle and meta text. No accent; the work's photos are the colour.
+- **Type:** Apfel Grotezk at one weight (500 is the only weight in the CSS) for everything, Spline Sans Mono for labels. Scale 12 / 14 / 16 / 32 / 48 / 64 / 114 px. Mono labels at 12 px tracked +0.04em; display at -0.01em. Nav in lowercase (index, works, about, contact).
+- **Grid and structure:** index-first: a works list of name, field and year (Altaure, Skincare & Wellness, 2025). Stats as zero-padded three-digit counters (012 clients, 010 honors, 016 works). Values as single words. Twelve pages (index, home, works, project, studio, journal, article, careers, archive, contact, 404, privacy).
+- **Ideas:** one weight and one grey ladder make the hierarchy; the counters turn a boast into a reading. A detail lesson the other way: the live page has the typo "clietns" beside "012". At this level of restraint one typo is the loudest thing on the page.
+- **How they present on Instagram:** (b91bada9) a vertical dot-matrix numeral runs the full height of the frame while the site screens cut underneath it, so the type holds still and the pages change. (6bea36ce) a big serif line fixed top and bottom ("Built for designers, studios... Framer templates minimal") with one window in the middle cutting between three templates: a dark product hero, an architecture photo strip, a stats page.
+- **Try this week:** set a page in one weight with a five-step grey ladder, and give the stats as zero-padded counters. Then read every word aloud once for typos before export.
+
+## Feed check (Wed, Buffer "My organization", read only)
+Metricool blog 7782767 answered 403 "Access denied" today, so the check is from Buffer only. Instagram feed posts queued: Term carousel (1 Dec), Term reel (3 Dec), Try to break it carousel (8 Dec), Try to break it reel (10 Dec). Stories, LinkedIn and Facebook not counted.
+- Only 4 feed tiles are queued, not 9, and they are two products twice. Each carousel is followed by its own reel, so the grid shows Term, Term, Break, Break: two pairs of near-matching covers and only two services (apps, AI agents) across four tiles.
+- Dark/light: Term is light (maroon jumper on pale), Break is dark (night counter), so the row balances, but the two dark Break tiles sit side by side.
+- Loud tiles: none flagged; both covers have one focal point.
+- To check by eye: the Term reel cover is taken at 25.2 s and the Break reel cover at 1.0 s; confirm both frames are clean, still covers and not mid-transition.
+- Suggest: put one tile from another service (brand identity, packaging or web, e.g. the Field Study or a Miwa-style web piece once it's a real post) between each product's carousel and reel.
+
+## WOB Studio: the services list as the reel (rotation)
+Refs (ours, newest online work not reachable today: wob.studio refused the fetch, so this is a close read of what Zayn saved): brand/refs/wob-41d52a73.jpg (their grid), wob-reel-2d32051d-frames.jpg, wob-reel-cd59233d-frames.jpg. Boutique studio, "for brands with soul", work for Carbon Uniforms, Cowgirl Ranch, Kas di Kos, a racquet club and others.
+### Colour (measured from our refs)
+Butter cream #FFF6CF (grid tiles) and #FCF4CF (reel ground), near-black #181818 for the booking tile, a wall of warm plaster #D8D0BD with window-shadow #BAB1A2 in the reel. The work brings its own colour (Carbon green, Cowgirl tan, a royal blue); the studio's frame stays cream and black.
+### Typography
+A light neo-grotesk in caps for posters ("OUR SERVICES", "NOW BOOKING SEPTEMBER/OCTOBER") with a small italic serif for asides in curly brackets ("{fill out our enquiry form, link in bio}"); a tracked mono-spaced caption row in the corners (@WOB.STUDIO / WWW.WOB.STUDIO top, BOUTIQUE STUDIO / FOR BRANDS WITH SOUL bottom). The reel list uses a small sans with superscript numerals (01 Brand Strategy ... 10 Creative Partnerships).
+### Grid and ideas
+Every text tile has the same four-corner frame, so the grid reads as one system even when the middles change. Product tiles are real still life (a fig with earrings inside, a cigarette case on a print, uniform swatches pinned to a wall). The services reel builds the list one line at a time (01 to 10), then project cards fan in over the list, one per service, and leave; the end card types "WOB ST" then "WOB STUDIO". The other reel holds a sunlit wall with a window shadow as the constant and drops brand collages in and out of it, then ends "WOB x YOUR BRAND?".
+### How they present it on Instagram
+Text tiles and object tiles alternate; the text tiles sell (services, booking window, client love), the object tiles prove taste. Booking is announced as a season ("Now booking September/October"), a calm way to say there's a queue.
+### Try this week
+Build our services reel the WOB way but ours: the seven services appear as a numbered list, one line per beat, and each line gets one real piece of our work fanned over it for half a second (01 brand: a mark; 03 apps: Term; 06 agents: the audit slip). End on the 11 mark. Keep our corner frame (handle top left, the two emails bottom) on every text tile.
+
+## Feed check (Thu, Buffer "My organization", read only; Metricool 7782767 returned 403 "Access denied to blog")
+Next grid tiles queued: Term carousel (1 Dec, light, 03 apps), Term reel (3 Dec, light, 03 apps), Try to break it carousel (8 Dec, dark walnut, 06 agents), Try to break it reel (10 Dec, dark, 06 agents). Stories on 27 Nov and 1 Dec don't touch the grid.
+- Covers: clean, one focal point each (phone on jumper; printer and slip). Pass.
+- Dark/light: two light then two dark. Rows of three will put both Terms next to each other and the two After hours tiles next to each other. Flag: interleave (Term, Break, Term reel, Break reel) or put a 01 brand or 02 web tile between them.
+- Loud tiles: none loud. Pass.
+- Service rotation: only 03 and 06 in the next four. Flag: nothing queued for 01 brand, 02 web, 04 packaging and 3D, 05 automation or 07 social. Candidates already built: Miwa (02 web, practice) or today's coach seat picker (03 apps) are practice only; a 01 or 04 piece is the real gap.
+- Only 4 grid tiles are queued, not 9; 7 of 10 Buffer scheduled slots are used.
+
+## Qclay: the newest ten shots, and the app icon as the cover (rotation)
+Refs: brand/refs/qclay/15.jpg, 16.jpg (the glass app-icon cover), 17-aura-glass.jpg, and their newest ten shot titles from dribbble.com/qclay/shots (read today through a summary; the shot pages and images did not load, so nothing new was saved). Earlier notes: brand/learning/qclay.md.
+### What they posted lately
+Newest first: Fitness App UI Design, Logistics AI Platform, AI Platform, Perq AI Assistant, Health Activity App UI, Mobile App, Mobile App, Crypto Platform UI, Mobile App, NightShift AI Platform. Six of ten are AI or platform concepts, three are titled only "Mobile App", and NightShift is still being posted from new angles.
+### Colour (measured from our refs, 5-colour quantise)
+- App-icon cover (16.jpg): lavender haze #C1BCFA, indigo #5143A7, night navy #021025 and #10143F. One hue family, light at the top and night at the bottom, with the icon at the seam.
+- Speed-test set (15.jpg): #C0BEEF, #5658AF, #212349, #08091C, the same family again.
+- Aura money app (17): graphite #211F22 with mist greys #C8CFD0, #D7DDDD and sage #8D9685.
+### Typography
+A neutral neo-grotesk in two weights at most; one huge numeral per frame, small grey labels, mono for IDs and status pills (see qclay.md). The icon cover has no type at all.
+### Grid and presentation
+The carousel opens on the product's app icon alone: one rounded glass square, centred, on a blurred colour field taken from the product's palette, with a few points of grain. Slide 2 onwards shows fragments of screens. The cover is the brand before it is the UI.
+### How they present it on Instagram and Dribbble
+Volume and repetition: one build, several posts, generic titles ("Mobile App"), and the offer line at the end of every caption. The work sells; the titles don't.
+### Try this week
+Open the next product carousel on its app icon, but ours: drawn from the product's own primitive (Mita's icon is the meter's LCD window in its green, Term's is the red tick on ruled paper), shot as a real object on a real surface, not glass on a gradient. And never title a post "Mobile App": the title is the promise (8 words or fewer).
+
+## Feed check (Fri, Buffer "My organization", read only; Metricool 7782767 still returns 403 "Access denied to blog")
+Grid tiles queued (Vienna time): Term carousel Tue 1 Dec 10:00 am (03 apps), Term reel Thu 3 Dec 10:00 am (03 apps), Try to break it carousel Tue 8 Dec 10:00 am (06 agents), Try to break it reel Thu 10 Dec 10:00 am (06 agents). Stories and Facebook copies left out of the grid count.
+- **Covers, checked by eye today (yesterday's open item):** the Break reel cover at 1.0 s is clean (one chat bubble over the rooftop, one focal point). Pass. The Term reel cover at 25.2 s is the dark end card (ticks, "A calmer January.", the services line, "Comment 11" and the logo): a text-heavy call to action, not a cover. **Flag:** set the cover offset to a frame of the register or the phone on the jumper.
+- **Dark/light:** with that end card as the cover, the top row (Break reel, Break carousel, Term reel) is three dark tiles in a row. **Flag.** Fixing the Term cover to a light frame also fixes the balance.
+- **Loud tiles:** none loud. Pass.
+- **Service rotation:** still only 03 and 06, each pair side by side. **Flag** (same as yesterday): nothing queued for 01, 02, 04, 05 or 07. Only 4 of the next 9 tiles exist.
+- Nothing was changed in Buffer; these are notes for Zayn.
+
+## Kalypso: the case page as a list of decisions (rotation)
+Read live from the workspace: kalyp.so, kalyp.so/work/ and kalyp.so/72pt/ (page text and computed styles; screenshot of the 72pt page saved as `brand/refs/kalypso-72pt.jpg`). His Instagram is not reachable from here.
+
+### What's new since our last note
+- **72pt now has its own case page.** "Escape the same five fonts." An app for iPhone and Mac: test fonts in your own words on the phone, install the keepers on the Mac in one tap. 700+ typefaces, 4,000+ fonts, 77 variable, 362 credited foundries and designers, 68% from independent foundries. Pay once, no account to browse, zero third-party SDKs. Status: launching soon.
+- **Rebuilding methodrecycling.com:** Method's multi-market storefront, designed and built by him alone, live in Australia, New Zealand and the UK.
+- **Method AI:** point your camera at the rubbish and it tells you the right bin; he reports bin contamination cut by 19 percent.
+- **Tools:** a QR code generator with ten style presets that is also an MCP server, and TalkHuman MCP, which flags AI-writing tells.
+
+### Colour (computed from the page)
+- Ground oklch(0.147 0.004 49), about #0C0A09, a warm near-black, not #000.
+- Text oklch(0.985 0.001 106), about #FAFAF9; secondary text oklch(0.709 0.01 56), about #A8A29E (warm grey, the Tailwind stone scale).
+- One accent: the breadcrumb "72PT" in a burnt orange (#A82804 sampled on the anti-aliased glyph; the true value is brighter). The device in the hero is the same orange, so the accent comes from the product shot.
+
+### Typography
+- One family: Space Grotesk. H1 36 px Bold, tracking -0.9 px (-0.025 em), line height 40 px. Body 15 px / 22.5 px Regular. Labels and secondary lines 13 px Medium in the warm grey. Three sizes do the whole page.
+
+### Grid and ideas
+- A single narrow column (about 580 px) centred in a dark page, with a dock of four round icons fixed bottom right (home, about, work, email). Nothing else on screen.
+- Case page order: status line ("Personal project, in progress"), name, one-line promise, one paragraph, one device shot, the problem in plain words ("Most design is set in the same handful of fonts"), "How it works" in two steps, "Some decisions" (three, each a bold line plus two sentences), then a "Details" list of seven label and value pairs (Platforms, Catalog, Designers, Licensing, Pricing, Privacy, Status).
+- The decisions are written as choices with a reason ("Curated, not comprehensive." / "Judge type in your own words." / "A tool you own."). That is the most useful part: it shows judgement, not process.
+
+### How he presents work on Instagram
+- Not reachable from here; our earlier note (kalypso.md) still stands: devices shot as objects on a warm seamless, spec text set on the screen, curation carousels.
+
+### Try this week
+- Every practice note and case study gets a "Some decisions" block: three choices, each one bold line and two sentences of why, then a "Details" list of label and value pairs. Sebule's page uses the same order for its spec (Frame, Fabric, Legs, Made in, Delivery).
+
+## Feed check (Wed, Buffer "My organization", read only; Metricool not pulled, it returned 403 on the last two runs)
+Instagram queue, next tiles in order: Term reel (Thu, 03 apps), Same Day carousel (Fri, 01 brand), Try to break it carousel (Tue, 06 agents), Try to break it reel (Thu, 06 agents), Same Day reel (Sat, 01 brand). Only five tiles are queued, so the next nine can't be checked in full.
+- Clean covers and one focal point: yes on all five (a reel cover, the stamped sack, the receipt printer, the chat, the mark).
+- Dark/light balance: the two Try to break it tiles (Dec 8 and Dec 10) are both night scenes and sit next to each other in the grid. Flag.
+- Service rotation: 06 twice in a row and the same concept twice, then 01 twice across the run. 02 web, 04 packaging and 3D, 05 automation and 07 social have no tile in the queue. Flag.
+- Suggestion for Zayn (not done, needs his approval): put a light web or 3D tile between Dec 8 and Dec 10, for example Ikiyaga (web) or, once it reaches 4/5 on every score, Sebule (web and 3D).

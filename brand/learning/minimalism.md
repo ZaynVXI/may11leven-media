@@ -22,10 +22,31 @@ One principle per study session. Each one is a rule we can check on a frame, not
    - Check: can the frame be explained by one sentence that is also visible on it? If the layout needs a second paragraph to fill space, the grid is wrong, not the copy.
    - Ours: a lodge homepage where the three things a late guest needs (shuttle · check-in · price) sit as numbered columns across the fold, before any photo.
 
-6. **One label replaces a paragraph.** On the .raw homepage every project tile carries two small white chips in its top-left corner, "Branding" and "Web Design", and nothing else explains the work. The viewer knows what was bought before they read a word, so the image can stay quiet.
+6. **Make "no" as easy as "yes".** Minimal isn't one big button and a faint escape link. Safaricom's Hakikisha used to cancel a wrong payment only if you dialled 1 within 15 seconds; many people didn't understand it. The redesign put the recipient's name first and asked a plain Yes or No, and daily reversal requests fell from about 12,000 to 4,000 (techcabal.com). Two equal choices are calmer than one loud one, because nobody has to hunt for the way out.
+   - Check: is the safe choice the same size and as easy to reach as the main one? If the user needs to read small print to back out, the screen is busy, however empty it looks.
+   - Ours: the Tuma name check (practice) sets "Not them" and "Yes, send" as two equal halves of one track; the name is the largest type on the card, the amount second.
+
+7. **Say the shared fact once.** Every fresh juice at Smoothie DJS on Lower State House Road costs KES 250 (Uber Eats listing). Our first Miwa draft printed "350 ml" and "KES 250" on all seven rows: fourteen repeats of two facts. The headline now says "Every glass KES 250" once, and the rows spend that space on the one thing that differs, the time each juice was pressed.
+   - Check: scan a column. If every cell holds the same value, lift it into a heading and give the column to what changes.
+   - Ours: Miwa (practice), rows read name, ingredients, pressed time; price and size live in the headline and the lede.
+
+8. **Draw the thing instead of describing it.** PXDX's tennis app replaces a court list with the club's floor plan (dribbble.com/shots/24603734); the Kenya Railways FAQ says the coach and seat number only arrive in the confirmation after you pay (metickets.krc.co.ke/faqs.php, item 10). A dropdown plus "auto-assigned" rows is four controls that say nothing; one drawing of the coach answers "where will we sit?" before anyone asks.
+   - Check: if a choice has a shape in the real world (seats, rooms, plots, shelves), is that shape on the screen? If the user has to imagine it, add the drawing and remove the list.
+   - Ours: the coach seat picker (practice): one coach outline, 64 seats, four in the accent, no dropdowns.
+
+9. **Do the sum for them.** A prepaid meter shows units left (12.4 kWh); the question in the user's head is "when will the lights go off?" Our first Mita widget draft printed 12.4 twice, in a big tile and in the sentence, and still left the division to the reader. The final widget says "about 4 days of power at your usual 3.1 kWh a day", and the number lives only in its own tile. Webflow calls the same idea "front-loading essentials without hiding complexity" (webflow.com/blog/web-design-trends-2026). Minimal isn't fewer numbers; it's no arithmetic left for the user.
+   - Check: for each number on screen, ask what the user does with it next. If the answer is a calculation, show the result in words and keep the raw number once.
+   - Ours: Mita widgets (practice): the sentence carries days and the deadline, the green tile carries kWh, the token tile carries what KES 1,000 bought.
+
+10. **One label replaces a paragraph.** On the .raw homepage every project tile carries two small white chips in its top-left corner, "Branding" and "Web Design", and nothing else explains the work. The viewer knows what was bought before they read a word, so the image can stay quiet.
    - Check: cover the caption. Can someone still tell which service this piece sells? If not, add one chip; never add a sentence.
    - Ours: two Plex Mono chips on every carousel cover and case study tile ([ web ] [ 3d ]), always top left, always the same size, Bone on photo or Ink on Bone. They replace the "what we did" paragraph.
 
-7. **Let the material carry the luxury.** On Motto's shelf, the Patch:Work (1) Logo Archive cover is grey kraft board with five centred lines of gold foil and eight tiny crop ticks. There is no image, no second colour and no layout trick; the board and the foil are the whole brand. When a frame needs to feel expensive, change the material or the finish before adding anything.
+11. **Let the material carry the luxury.** On Motto's shelf, the Patch:Work (1) Logo Archive cover is grey kraft board with five centred lines of gold foil and eight tiny crop ticks. There is no image, no second colour and no layout trick; the board and the foil are the whole brand. When a frame needs to feel expensive, change the material or the finish before adding anything.
    - Check: could you describe the frame in two words, one material and one finish ("kraft, foil")? If you need a third, something is decoration.
    - Ours: Brand Clinic 01 as a Blender still: recycled grey board, the title and the numeral in one foil (copper, not gold, so it's ours), crop ticks at the edges, shot flat on Bone with a soft key light. No accent, no labels on the cover; the chips move to slide 2.
+
+12. **Three sizes are enough.** Kalypso's 72pt case page runs on one family (Space Grotesk) and three sizes: 36 px for the name, 15 px for reading, 13 px for labels. The page still has a clear order because position and tone do the rest: the warm grey (#A8A29E) holds the labels back, the near-white carries the reading.
+   - Check: list every font size on the page. If there are more than three (four with a display numeral), merge the closest two.
+   - Ours: Sebule's product page uses 44 px for the name, 16 px for sentences and 12 px mono for every measurement; the big "4 cm" answer reuses the 44 px step instead of adding a fourth size.
+
