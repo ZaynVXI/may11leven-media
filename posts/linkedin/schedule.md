@@ -13,5 +13,5 @@ LinkedIn style: sentence case, insight first (the first two lines show before "s
 | Date | Post | Format | Status |
 |---|---|---|---|
 | Thu 3 Dec 10:00 AM | Try to break it No. 01: a hotel AI that can't be talked into a free night | document, 8 pages | scheduled (Buffer 6b0efd58719fab415f5f43bb) |
-| Thu 10 Dec 10:00 AM | Term: what a money app should do when something goes wrong | document | to build, needs approval |
-| Thu 17 Dec 10:00 AM | Built from points No. 01 (Same Day) | document | after the Instagram post, needs approval |
+| Fri 11 Dec 10:00 AM | Term: built for the bad day (moved from Thu 10: Instagram reel that day) | document, 8 pages | scheduled (Buffer 6b0ff8adcff421dcd0228c20) |
+| Thu 17 Dec 10:00 AM | Built from points No. 01 (Same Day) | document | to build, needs approval |
