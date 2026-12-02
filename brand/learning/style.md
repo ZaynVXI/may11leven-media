@@ -239,3 +239,38 @@ Grid tiles queued (Vienna time): Term carousel Tue 1 Dec 10:00 am (03 apps), Ter
 - **Loud tiles:** none loud. Pass.
 - **Service rotation:** still only 03 and 06, each pair side by side. **Flag** (same as yesterday): nothing queued for 01, 02, 04, 05 or 07. Only 4 of the next 9 tiles exist.
 - Nothing was changed in Buffer; these are notes for Zayn.
+
+## Kalypso: the case page as a list of decisions (rotation)
+Read live from the workspace: kalyp.so, kalyp.so/work/ and kalyp.so/72pt/ (page text and computed styles; screenshot of the 72pt page saved as `brand/refs/kalypso-72pt.jpg`). His Instagram is not reachable from here.
+
+### What's new since our last note
+- **72pt now has its own case page.** "Escape the same five fonts." An app for iPhone and Mac: test fonts in your own words on the phone, install the keepers on the Mac in one tap. 700+ typefaces, 4,000+ fonts, 77 variable, 362 credited foundries and designers, 68% from independent foundries. Pay once, no account to browse, zero third-party SDKs. Status: launching soon.
+- **Rebuilding methodrecycling.com:** Method's multi-market storefront, designed and built by him alone, live in Australia, New Zealand and the UK.
+- **Method AI:** point your camera at the rubbish and it tells you the right bin; he reports bin contamination cut by 19 percent.
+- **Tools:** a QR code generator with ten style presets that is also an MCP server, and TalkHuman MCP, which flags AI-writing tells.
+
+### Colour (computed from the page)
+- Ground oklch(0.147 0.004 49), about #0C0A09, a warm near-black, not #000.
+- Text oklch(0.985 0.001 106), about #FAFAF9; secondary text oklch(0.709 0.01 56), about #A8A29E (warm grey, the Tailwind stone scale).
+- One accent: the breadcrumb "72PT" in a burnt orange (#A82804 sampled on the anti-aliased glyph; the true value is brighter). The device in the hero is the same orange, so the accent comes from the product shot.
+
+### Typography
+- One family: Space Grotesk. H1 36 px Bold, tracking -0.9 px (-0.025 em), line height 40 px. Body 15 px / 22.5 px Regular. Labels and secondary lines 13 px Medium in the warm grey. Three sizes do the whole page.
+
+### Grid and ideas
+- A single narrow column (about 580 px) centred in a dark page, with a dock of four round icons fixed bottom right (home, about, work, email). Nothing else on screen.
+- Case page order: status line ("Personal project, in progress"), name, one-line promise, one paragraph, one device shot, the problem in plain words ("Most design is set in the same handful of fonts"), "How it works" in two steps, "Some decisions" (three, each a bold line plus two sentences), then a "Details" list of seven label and value pairs (Platforms, Catalog, Designers, Licensing, Pricing, Privacy, Status).
+- The decisions are written as choices with a reason ("Curated, not comprehensive." / "Judge type in your own words." / "A tool you own."). That is the most useful part: it shows judgement, not process.
+
+### How he presents work on Instagram
+- Not reachable from here; our earlier note (kalypso.md) still stands: devices shot as objects on a warm seamless, spec text set on the screen, curation carousels.
+
+### Try this week
+- Every practice note and case study gets a "Some decisions" block: three choices, each one bold line and two sentences of why, then a "Details" list of label and value pairs. Sebule's page uses the same order for its spec (Frame, Fabric, Legs, Made in, Delivery).
+
+## Feed check (Wed, Buffer "My organization", read only; Metricool not pulled, it returned 403 on the last two runs)
+Instagram queue, next tiles in order: Term reel (Thu, 03 apps), Same Day carousel (Fri, 01 brand), Try to break it carousel (Tue, 06 agents), Try to break it reel (Thu, 06 agents), Same Day reel (Sat, 01 brand). Only five tiles are queued, so the next nine can't be checked in full.
+- Clean covers and one focal point: yes on all five (a reel cover, the stamped sack, the receipt printer, the chat, the mark).
+- Dark/light balance: the two Try to break it tiles (Dec 8 and Dec 10) are both night scenes and sit next to each other in the grid. Flag.
+- Service rotation: 06 twice in a row and the same concept twice, then 01 twice across the run. 02 web, 04 packaging and 3D, 05 automation and 07 social have no tile in the queue. Flag.
+- Suggestion for Zayn (not done, needs his approval): put a light web or 3D tile between Dec 8 and Dec 10, for example Ikiyaga (web) or, once it reaches 4/5 on every score, Sebule (web and 3D).

@@ -92,3 +92,5 @@ Refs: `brand/refs/pxdx-rosie/`, loops in `brand/motion-refs/reference-4/5-rosie-
 - **Add to the skill (PXDX NOAL):** required notices (cookies, age, allergens, delivery area) go inside the hero as a small band or toast in the product's voice, with "no" the same size as "yes" and nothing hidden under it. Never a sticky bar across the bottom.
 
 - **Add to the skill (PXDX tennis courts):** when a product asks the user to choose a place (seat, room, court, desk, plot), draw the place as the picker with its real legend, and say the answer in one numeral and one line ("4 seats, together"). The money rule (deposit, cancel fee) sits on the price line, not in small print at the bottom.
+
+- **Add to the skill (PXDX LAQ):** any product with a physical size shows that size on the product itself, in mono, before the price, and answers the question behind it (does it fit, does it carry, does it last) as a sum with its margin: "goes through on its back, 2 cm to spare". Never a dimensions table at the bottom of the page, never sizes rounded to 0.1 m.

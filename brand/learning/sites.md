@@ -130,3 +130,10 @@ Rule: a mockup only *presents* our work. The screens, packaging and type are alw
 - **apple.com/newsroom, Apple Design Awards** (yearly winners by category, with one line on why each won; the Inclusivity and Visuals categories are the ones to read for app work).
 - **async.com/blog** (practical short-form video editing guides with dated, specific tips; read "How to edit Instagram Reels: 17 tips", Aug 2026).
 - Blocked today: godly.website, land-book.com, siteinspire.com, minimal.gallery, designspells.com, dribbble.com profile and popular pages (all refused from the workspace).
+
+## Added (Wed)
+- **theblackdial.com** (a product photographer's index: 112 images in one grid, three filters, a ruler. Reference for catalogue and portfolio indexes).
+- **furnitureconnect.com** (furniture catalogue software; read for the problem: missing dimensions and supplier PDFs, and for how AI search changes product pages).
+- **kalyp.so/72pt/** (a case page written as "Some decisions" plus a "Details" list; the model for our case notes).
+- **rebrand.gallery** (rebrand summaries with credits, year, intro film chapters and free shots; reachable from the workspace when wearemotto.com and behance.net are not).
+- Reachable today from the workspace: minimal.gallery and godly.website (both in a browser), dribbble.com/PXDX profile, kalyp.so. Blocked: siteinspire.com (bot checkpoint, left alone), land-book.com, behance.net, wearemotto.com, tympanus.net.

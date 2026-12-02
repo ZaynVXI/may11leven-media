@@ -45,3 +45,8 @@ One principle per study session. Each one is a rule we can check on a frame, not
 11. **Let the material carry the luxury.** On Motto's shelf, the Patch:Work (1) Logo Archive cover is grey kraft board with five centred lines of gold foil and eight tiny crop ticks. There is no image, no second colour and no layout trick; the board and the foil are the whole brand. When a frame needs to feel expensive, change the material or the finish before adding anything.
    - Check: could you describe the frame in two words, one material and one finish ("kraft, foil")? If you need a third, something is decoration.
    - Ours: Brand Clinic 01 as a Blender still: recycled grey board, the title and the numeral in one foil (copper, not gold, so it's ours), crop ticks at the edges, shot flat on Bone with a soft key light. No accent, no labels on the cover; the chips move to slide 2.
+
+12. **Three sizes are enough.** Kalypso's 72pt case page runs on one family (Space Grotesk) and three sizes: 36 px for the name, 15 px for reading, 13 px for labels. The page still has a clear order because position and tone do the rest: the warm grey (#A8A29E) holds the labels back, the near-white carries the reading.
+   - Check: list every font size on the page. If there are more than three (four with a display numeral), merge the closest two.
+   - Ours: Sebule's product page uses 44 px for the name, 16 px for sentences and 12 px mono for every measurement; the big "4 cm" answer reuses the 44 px step instead of adding a fourth size.
+

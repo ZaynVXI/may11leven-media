@@ -101,3 +101,17 @@ Refs: `brand/refs/pxdx-noa/` (face-free stills only; their slides use a model's 
 - Marketplace redesign for a voxel tactical RPG (gaming, 2023, completed). Goals: a new marketplace UI direction and better UX, 3D visualisations that grow the game's world, and motion for brand storytelling.
 - Page structure: project index, then a gallery of twelve images, a metadata block (product type, industry, year, stage), one paragraph, the "operating range" (analysis and research, UX, wireframing, UX writing, web marketplace, 3D, animation), three numbered goals, related work, then "Say hello".
 - What we take for our case studies: lead with images and let them carry the story; one compact metadata block; list the scope as a range of disciplines, which shows every service at once; three numbered goals instead of long prose. Their page reports no results; ours should add one real outcome or test when we have one.
+
+## LAQ furniture e-commerce: the size lives on the object
+Refs: `brand/refs/pxdx-laq/01-laq.jpg` (dribbble.com/shots/24568195, "LAQ Furniture ecommerce design"; image from the profile page on cdn.dribbble.com). Nothing newer than SAMUR.AI on dribbble.com/PXDX today (profile read from the workspace; the shot page itself answers with an empty challenge page, which we don't get round), so this is a deep read of a saved shot we had only listed. We have not read their caption for it.
+- **Product idea and problem:** buying furniture online without knowing if it fits your room. The shop places the piece in a scan of your own room ("THIS ROOM IS IN YOUR SCANS · Change") before you buy.
+- **Structure (one frame):** three tabs as one pill (LAQ, MONOLITH, MIST, which read as collections), a tool rail on the left (move, scale, 3D, delete), the product card in the centre, a vertical strip of four alternatives on the right, and a bottom bar with the colour swatch, the room line and "ADD OBJECT".
+- **UI details (checked against ui-details.md):**
+  - The measurement is a chip on the card, "84 X 57 X 63" with a cube icon, right under the name. The size is the second thing you read, before the price (there is no price on this frame).
+  - Viewfinder corner ticks frame the object and a perspective floor grid sits under it: the card says "this is a measured object in space", not "this is a photo".
+  - Name in a light wide serif ("SPOON") and category in small caps top right ("ARMCHAIR"): two levels of type, nothing else.
+  - Glass cards over a real room, so detail 9 holds (glass only where something real sits behind it). Nested radii follow outer minus padding on the tool rail (detail 1). The colour swatch is a plain disc in its own tile, the label lives inside the bar (detail 6).
+  - Weak spot: every label is caps at one size and the "Change" link is the only lower-case word, so it reads as an afterthought.
+- **Motion:** not shown (a still). The tool rail implies drag, scale and rotate on the 3D object.
+- **Caption and workflow:** not available from here. The room and the products look AI-generated; we learn the structure only.
+- **The one move we transform:** put the real size on the product, where the eye already is, and turn it into an answer. PXDX shows three numbers; we draw the piece at true scale inside the buyer's own door and say how many centimetres are left. Built as Sebule (brand/practice/wed-sebule-*.jpg).

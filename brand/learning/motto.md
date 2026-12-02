@@ -54,3 +54,15 @@ Read before brand strategy, naming or identity work. Steal the thinking, never t
 - Why it works: the icons aren't decoration, they are the product's process drawn as a cycle, so the identity explains the business before the copy does. The name says what the company sells (knowledge from its own farms).
 - Skip: the page lists deliverables (Positioning Statement, Voice Pillars) without showing them; a bullet list of nouns proves nothing.
 - Our move: **draw the client's process as the symbol set.** For any service business in our markets, list the 3 to 5 steps the customer actually goes through (a Kigali tailor: measure, cut, fit, collect) and make each step a mark in one drawing system, used for wayfinding, receipts and app tabs. And on our case pages, keep Motto's order, but show the artefact under each heading instead of a list of nouns.
+
+## Docker: the mascot rebuilt from the product's own unit (2026 identity)
+Source: rebrand.gallery/rebrand/docker (credits Motto, Software, 2026; we read its summary and saved three free shots). wearemotto.com blocks the workspace, so we have not read Motto's own case study. Refs: `brand/refs/motto/docker/01-03.jpg`.
+- **What they did:** Docker makes the tools developers use to build, ship and run software in containers. As AI agents began acting on their own, Docker needed to show it was no longer only about containers and could keep that autonomy safe. Motto evolved Moby, the much-loved whale, and built the brand around trust across the supply chain, the runtime and the wider ecosystem (rebrand.gallery summary). The intro film runs "The whale and its containers", "Agents and the blue whale", "New whale symbol", "Run on trust".
+- **Why it works:**
+  - **Idea:** the old Moby carried containers on its back. The new whale's body is one container: a rounded rectangle, with the spout cut out of it as a quarter arc and a tail as two leaves. The product's unit and the mascot are now the same shape, so the equity stays and the story moves on.
+  - **Type:** a lowercase geometric "docker" lockup set close to the symbol, the same weight as the symbol's stroke.
+  - **Colour:** two hues only: a blue-violet field (#6172FE, sampled from the lockup shot) and near-black ink, on a warm off-white (#F4F1EC, sampled). The symbol shot is one flat black shape on that off-white; the hero shot puts it in a soft blue blur.
+  - **Layout and presentation:** each shot is one thing centred in a lot of space: the symbol alone, the lockup alone, the gradient whale alone. No mockup clutter.
+  - **Materials:** none needed. A flat symbol, a blur, a field.
+- **The move we transform:** build the mark from the product's own unit, the thing customers buy or count (a container for Docker; for us a booking slip, a meter token, a seat, a door). For Sebule's identity: the "S" drawn from a door outline, the same outline the fit checker uses, so the brand and the tool are one shape.
+
