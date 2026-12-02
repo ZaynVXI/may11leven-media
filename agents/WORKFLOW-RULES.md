@@ -97,3 +97,6 @@ If Zayn sends a new video, image or link, save it into `brand/refs/` or a learni
 
 ## Mentor added: OPENINGHOURS Studio (Zayn, 2 Dec)
 openinghours.studio joins the mentor list and the daily design-site sweep. Notes: `brand/learning/openinghours.md`.
+
+## Mentor added: Edoardo Lunardi (Zayn, 2 Dec)
+edoardolunardi.dev joins the mentor list and the daily sweep, for web build craft and interaction detail. Notes: `brand/learning/edoardo-lunardi.md`.
