@@ -39,12 +39,14 @@ Zayn: "Don't just learn colors, learn everything. You have all the sites to lear
 ### Typography
 ### Layout and grid
 ### Colour and light
+- 2026-12-02: Gärde MIOS: UI pure greyscale; meaning by fill, outline and grey; all colour from a motion-blurred photo of the subject (speed = training). Colour as atmosphere.
 - 2026-12-02: Mentors give one colour a real area (15–35%); ours was under 1%. Ramps plus a partner hue. Quiet palettes work only when light and material tint every pixel (PXDX NOA). See colour-mentors.md.
 ### UI components and details
 - 2026-12-02: PXDX NOA builds every auth state from three parts (pill, round button, bracket tile). Axion Settle: neutral cards on a blurred photo, one accent with one meaning, dot-matrix numbers.
 ### UX patterns and flows
 - 2026-12-02: Axion Settle shows the agent's guardrails as UI (confidence checks, "asks you above $X", quiet hours). PXDX NOA: calm, specific security alert with a Check button.
 ### Motion and interaction
+- 2026-12-02: Gärde MIOS: the data is the motion. Logged vs target circles pull apart with a liquid neck as the ratio drops and rejoin at 1:1; the same pair is the login and the logo.
 - 2026-12-02: PXDX: one physical idea per widget, shared timing, named motion style per product, fixes go into the style. Axion: ~10 s single-interaction loops, cursor-led, magnifier on the key click.
 ### Accessibility and writing
 ### Brand identity systems

@@ -61,3 +61,17 @@ The source isn't stated, so we study the craft only. The background photo shows 
 - He sells his own process, which fits our marketing rule (market the studio itself).
 - His topics match our gaps: making AI-built apps feel designed, research from real shipped screens (we use Mobbin web browsing for free), and a CLAUDE.md that the AI actually follows.
 - Once the PDFs arrive, add the concrete steps here and fold any lessons into may11leven-design-workflow and may11leven-advisor-strategy.
+
+## MIOS training platform (Gärde), studied again: colour and motion
+Refs: `brand/refs/garde-mios/` (the slide with the blurred athlete's face stays out of the repo).
+- **The UI has no colour at all.** Pure near-black panels, off-white shapes, three greys, mono numerals (a font with slashed zeros). Planned is a white fill, completed is an outline, missed is grey. Meaning lives in fill vs stroke vs grey, never in hue.
+- **All the colour comes from the photo, and the photo is the subject.** Behind the UI: a motion-blurred cyclist on a forest road (green and grey), a blurred runner (skin peach and steel blue). Speed blur says "training" before you read a word, and it keeps the colour soft. Measured: 26% of the frame tinted, but no hue above 8%, mean saturation 0.18. Colour as atmosphere, not as paint.
+- **One idea drawn as one shape.** "Plan vs. done" is two circles: the filled circle (logged) and the outline (target). As the ratio drops, the filled circle shrinks and pulls away from the outline with a liquid, gooey neck, then snaps back to one circle at 1:1. The login screen uses the same pair: LOG IN and SIGN UP as two circles joined by a stretched thread, and the logo mark is that pair with liquid blobs.
+- **Motion is the data.** The reel shows the progress ratio counting (1:1, 0.95:1 ... 0.81:1, then 1:1) while the shape tells you the same thing. Calm, liquid, metaball-like.
+- **Copy:** plain and kind ("You are slightly behind plan before your next session."), labels in mono caps (PLANNED 210 MIN, COMPLETED 200 MIN, GOAL 100%).
+
+### What we take
+- For data products: a colourless UI on top of a photo whose blur or light *is* the product's subject. The photo carries the colour; the UI carries the meaning through fill, stroke and grey.
+- Turn the product's core comparison into one shape that moves (the gap between planned and done, saved and due, booked and free), and reuse that shape in the logo and the login.
+- Liquid joins (metaballs) between shapes for "connected", built in code or Figma, not generated.
+- Applies to our colour rule: the photo's hue can be the "loud hero" even when the UI is pure greyscale.
