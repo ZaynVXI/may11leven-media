@@ -96,3 +96,8 @@ Refs: `brand/refs/pxdx-noa/` (face-free stills only; their slides use a model's 
 - A miniature set (built in Blender, not generated) as the product's world.
 - Number our directions ("Visual direction 001, 002") and show the form exploration and the moodboard as slides.
 - Their renders look AI-assisted. Ours stay real: Blender, licensed photos, GIMP.
+
+## Voxies case study (pxdx.pl/works/voxies)
+- Marketplace redesign for a voxel tactical RPG (gaming, 2023, completed). Goals: a new marketplace UI direction and better UX, 3D visualisations that grow the game's world, and motion for brand storytelling.
+- Page structure: project index, then a gallery of twelve images, a metadata block (product type, industry, year, stage), one paragraph, the "operating range" (analysis and research, UX, wireframing, UX writing, web marketplace, 3D, animation), three numbered goals, related work, then "Say hello".
+- What we take for our case studies: lead with images and let them carry the story; one compact metadata block; list the scope as a range of disciplines, which shows every service at once; three numbered goals instead of long prose. Their page reports no results; ours should add one real outcome or test when we have one.
