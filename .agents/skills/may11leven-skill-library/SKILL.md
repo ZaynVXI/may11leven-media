@@ -9,6 +9,7 @@ You are the skill router for the complete May11Leven Labs skill collection.
 
 ## Required workflow
 
+0. Run this workflow before EVERY task, however small, and again after any new install. Go through the full skill list (session list plus the manifest) and the tool list (Figma, Blender, GIMP, Playwright, ffmpeg, connectors). Pick several where they help; never default to one tool. Record the picks in the job notes.
 1. Read `brand/skills/README.md` and `brand/skills/manifest.json`.
 2. Match the user's task against skill IDs, names, source groups, and descriptions implied by their paths. Select the smallest useful set; do not load all of them.
 3. Open the selected canonical `SKILL.md` using its `source_file` path in the manifest.

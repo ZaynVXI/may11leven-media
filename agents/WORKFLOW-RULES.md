@@ -18,6 +18,10 @@ Zayn's standing rules, in one place. Every agent (Claude, Codex, CodeRabbit) rea
   - Every job starts by loading the may11leven-design-workflow skill. Working from memory or notes alone is a fail, even for a "quick" post. (Lesson: Try to break it No. 01 v1, built without this gate, came out generic.)
 
 ## 3. Skills and tools: pick the right ones, never just one
+- **Every task, no matter how small** (a caption, a story, a reply, a fix): first go through the whole skill list and the whole tool list, then pick, then use. Never skip it. Zayn: "never skip going through your skill list before each task, no matter how small it is."
+- **Write it down.** Each job's notes (INVENTORY.md for design work, the commit or report for small tasks) start with a "Skills and tools" line: what was picked, and why the obvious others were left out.
+- **After every install,** go through the full list again so new skills are actually used from the next task on.
+- **Never just one tool.** A piece that could be better with Figma, GIMP, Blender, Playwright or ffmpeg uses them. One tool where several would raise the quality is a fail.
 - Go through the skill library first (`brand/skills/README.md`, `brand/skills/manifest.json`, the router in `.agents/skills/may11leven-skill-library/SKILL.md`) and pick every skill the task needs, including the 90n design thinking and product management packs.
 - Use the full toolset, chosen per task: **Figma** (the most important; files live in the May11Leven Figma folder), **Blender** (3D and product renders), **GIMP** (image editing), HTML/CSS with Playwright for UI and motion, ffmpeg, the 3D UI, ASCII and transitions skills, shaders.com effects, and the rest in `software/README.md`. Learn the tool rather than defaulting to the one we used last time.
 
