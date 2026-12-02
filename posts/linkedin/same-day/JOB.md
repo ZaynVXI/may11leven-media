@@ -32,4 +32,4 @@ Fill every line with evidence (a file path in this folder or the repo) or "skipp
 - worldwide: leads with an idea any business can use (a logo built from one fact); Rwanda is the setting with sources, not a hashtag; tags #BrandIdentity #LogoDesign #Coffee
 
 ## 6. Zayn
-- shown_to_zayn: plan approved 2 Dec ('Yeah'); finished document waiting for his OK before Buffer
+- shown_to_zayn: plan approved ('Yeah'); finished document approved ('Yeah') and scheduled in Buffer for Thu Dec 17, 10:00 AM (post 6b1029b0077725ee8b8b99d5)
