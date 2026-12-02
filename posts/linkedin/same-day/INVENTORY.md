@@ -11,7 +11,7 @@ LinkedIn readers are brand managers and founders. The Instagram carousel tells t
 4. Every point is a farm (v3 page, laid as a printed sheet on the hessian).
 5. One road down the hill (same treatment).
 6. The road becomes the S (same treatment).
-7. New: construction. Stroke width = dot size, station clear space = one stroke, 16 px test. Measured like Axion's Orbelo sheet, on the pale v3 ground.
+7. New: construction. Real measurements of the approved mark on its 12-unit grid: stroke 1.38 units, four bends on one 1.52-unit radius, station dot 1.72 units set clear of the road, plus a 16 px test. (The plan's 'dot = one stroke' was checked and is not true of the approved mark; we measure what exists rather than change a scheduled mark.) Measured like Axion's Orbelo sheet, on the pale v3 ground.
 8. One mark, every hand-off: receipt, sack tag, cup, app (v3).
 9. Close: "What does your logo know about your business?" Message us here.
 

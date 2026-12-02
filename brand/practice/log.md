@@ -190,3 +190,9 @@ Matching reference: pxdx-laq/01-laq.jpg.
 - Made may11leven-human-touch a required step: every job folder now has HUMAN.md (person and moment, human trace, idea source, rule broken, delight, the one thing remembered, any-studio test, directions dropped).
 - Ship gate fails a job with no HUMAN.md, a thin line, or a "yes" to the any-studio test; stock words (unlock, empower, crafted, curated, bespoke, leverage, stunning, innovative, passionate, world-class, transformative) now blocked.
 - Term LinkedIn retro-filled honestly and passes. Weakest lines: delight and rule broken are small; next jobs should push both further.
+
+## Same Day LinkedIn document (first job through the kickoff)
+- Kickoff scan, human note and plan shown and approved before layout. Research changed the story: the 3-to-4-hours vs 7-hours trial is a sharper fact than "same day".
+- Caught myself: the plan claimed the station dot is one stroke wide. I measured the mark and it isn't (1.72 vs 1.38), so the construction page shows the real numbers instead of changing a scheduled mark. Lesson: measure before writing a claim into a plan.
+- Pages 4 to 6 rebuilt as printed sheets on the hessian in Blender; they now sit with Axion and PXDX in the side-by-side. Page 3 (the label) is still the flattest page.
+- Figma master made: "Built from points 01 · Same Day" with a mark component and the construction as vectors.

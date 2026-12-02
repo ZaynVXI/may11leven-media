@@ -3,33 +3,33 @@ Fill every line with evidence (a file path in this folder or the repo) or "skipp
 
 ## 1. Skills
 - kickoff: `posts/linkedin/same-day/KICKOFF.md`
-- skills_scan: <list of skills picked from the full list, and why the obvious others were left out>
+- skills_scan: Full kickoff scan (1,123 skills) in `posts/linkedin/same-day/kickoff_scan.txt`; picks and leave-outs in `posts/linkedin/same-day/KICKOFF.md`
 - design_workflow: `posts/linkedin/same-day/INVENTORY.md`
 
 ## 2. Research
-- design_sweep: <path to sweep notes or design-sweep.md entry>
-- moodboard: <path to moodboard image built from opened refs>
-- mentor_refs: <paths of at least three mentor files opened>
+- design_sweep: PXDX home today (UI details lead), Awwwards home (nothing readable), Opening Hours added as mentor: `brand/learning/openinghours.md`; sweep line in `posts/linkedin/same-day/KICKOFF.md`
+- moodboard: `posts/linkedin/same-day/moodboard.jpg` (Axion construction and jacket, Holographik points, HANDI, PXDX NOA, our v3)
+- mentor_refs: `brand/refs/axion/orbelo-logo-construction.jpg`, `brand/refs/axion/orbelo-jacket.jpg`, `brand/refs/holographik-03.jpg`, `brand/refs/handi/handi-guidelines-scroll.jpg`, `brand/refs/pxdx-noa/noa-form-exploration.jpg`, `brand/refs/logo-gallery-reel-sheet.jpg`
 
 ## 3. Tools
-- figma: <Figma file link or skipped: reason>
-- blender: <.blend or render path, or skipped: reason>
-- gimp: <finishing log or output path, or skipped: reason>
-- playwright: <screens rendered (path) or skipped: reason>
-- ffmpeg: <video path or skipped: reason>
+- figma: https://www.figma.com/design/Qk1nZ0MrEeVSfADZ87Jby8 (mark component with spec, construction frame as vectors, size test from instances, brand fonts)
+- blender: `posts/linkedin/same-day/build/sheets.py` renders pages 4 to 6 as printed sheets on the cover's hessian in low side sun (`posts/linkedin/same-day/build/r_d3.png`)
+- gimp: pages 4 to 6 finished with levels, curve, grain and unsharp via `brand/tools/gimp/gimp.py` (`posts/linkedin/same-day/p4.jpg`)
+- playwright: `posts/linkedin/same-day/build/li.py` renders all pages at 2x; diagrams for print via `posts/linkedin/same-day/build/diagrams.py`
+- ffmpeg: skipped: a LinkedIn document is still pages; nothing moves, and the reel already ships Dec 12
 
 ## 4. Writing
-- humanizer: <path to humanizer pass notes (before and after)>
-- stop_slop: <path to stop-slop score and edits>
+- humanizer: `posts/linkedin/same-day/humanizer_notes.md` (before: `posts/linkedin/same-day/caption_before_humanizer.txt`)
+- stop_slop: `posts/linkedin/same-day/humanizer_notes.md` (42/50)
 - human_touch: `posts/linkedin/same-day/HUMAN.md`
-- copy_limits: <labels ≤3 words, headlines ≤8, lines ≤15: checked yes/no and fixes>
+- copy_limits: yes; headlines ≤8 words, labels ≤3, card lines ≤15; checked page by page
 
 ## 5. Checks
 - shipgate: <run automatically>
-- preflight: <path to preflight notes (100% zoom, crops, typos, alt text)>
-- accessibility: <contrast numbers or audit path>
-- photography_direction: <how photos follow photography-direction.md>
-- worldwide: <how the post reads for anyone, anywhere>
+- preflight: `posts/linkedin/same-day/sheet.jpg` checked at 100%: fixed station dot missing on p3, orphan word on p2, R labels colliding on p7, size row touching grid; mark measured before claiming
+- accessibility: headlines 14.1:1, text over hessian 16.3:1, small labels darkened to 5.6:1, subtitles 3.3:1 at 30px (large text); alt text in `posts/linkedin/same-day/alt.txt`
+- photography_direction: one Unsplash photo (Roberto Rentería, hands and cherry, no faces) as atmosphere; the rest is our own render set
+- worldwide: leads with an idea any business can use (a logo built from one fact); Rwanda is the setting with sources, not a hashtag; tags #BrandIdentity #LogoDesign #Coffee
 
 ## 6. Zayn
-- shown_to_zayn: <date and what he said>
+- shown_to_zayn: plan approved 2 Dec ('Yeah'); finished document waiting for his OK before Buffer

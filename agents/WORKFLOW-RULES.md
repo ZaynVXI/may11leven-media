@@ -93,3 +93,7 @@ Applies to every service: branding, UI/UX, product design, AI products, automati
 4. Fill `KICKOFF.md`: problem, 6+ skills picked with reasons, skills left out with reasons, tools picked, 3+ refs opened, 3+ notes read, 2+ links opened, findings with 3+ source URLs, and today's sweep.
 5. Only then: HUMAN.md, the design workflow, the build. The ship gate fails any job without a full KICKOFF.md.
 If Zayn sends a new video, image or link, save it into `brand/refs/` or a learning note the same day, so the next kickoff scan picks it up.
+
+
+## Mentor added: OPENINGHOURS Studio (Zayn, 2 Dec)
+openinghours.studio joins the mentor list and the daily design-site sweep. Notes: `brand/learning/openinghours.md`.

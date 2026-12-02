@@ -17,7 +17,7 @@ J = lambda *p: os.path.join(R, *p)
 ALWAYS_SKILLS = ["may11leven-design-workflow", "may11leven-human-touch", "may11leven-problem-first",
                  "may11leven-minimalism", "may11leven-color", "may11leven-typography", "may11leven-anti-slop",
                  "may11leven-preflight", "humanizer", "stop-slop", "design-challenge-framer", "desk-research-digest"]
-ALWAYS_NOTES = ["design-sweep.md", "colour-mentors.md", "photography-direction.md", "design-principles-human.md",
+ALWAYS_NOTES = ["design-sweep.md", "openinghours.md", "colour-mentors.md", "photography-direction.md", "design-principles-human.md",
                 "steal-like-an-artist.md", "pxdx.md", "axion.md", "garde-and-nels.md", "motto.md", "lebedev.md"]
 
 SERVICES = {
@@ -99,7 +99,7 @@ def main():
     snotes = sorted({n for s in services for n in SERVICES[s]["notes"]} | set(ALWAYS_NOTES))
     snotes = [n for n in snotes if os.path.exists(J("brand", "learning", n))]
     srefs = sorted({r for r in refs for s in services for p in SERVICES[s]["refs"] if p in r})
-    slinks = [u for u in links if any(k in u.lower() for k in ("pxdx", "axion", "garde", "awwwards", "mobbin", "behance", "savee", "cosmos", "pinterest", "motto", "lebedev", "betteroff", "kalyp"))]
+    slinks = [u for u in links if any(k in u.lower() for k in ("pxdx", "axion", "garde", "awwwards", "mobbin", "behance", "savee", "cosmos", "pinterest", "motto", "lebedev", "betteroff", "kalyp", "openinghours"))]
     research = [q for s in services for q in SERVICES[s]["research"]]
 
     out = [f"# Kickoff: {os.path.basename(os.path.abspath(job))}", "",
