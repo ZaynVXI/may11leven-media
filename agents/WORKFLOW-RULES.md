@@ -55,6 +55,10 @@ Before reviewing, read this file. In every review:
 3. If the work relied on a single tool or skill where others clearly fit (for example a 3D object not built in Blender, or a design never brought into Figma), remind Claude.
 4. Remind, don't rewrite: suggest, and leave the decision to Claude.
 
+## Worldwide, relatable work (Zayn, 2 Dec)
+- May11Leven is a worldwide company. Concepts and photos must feel relatable anywhere: lead with the universal problem, rotate settings across continents, keep country hashtags only when the post is truly about that place.
+- Photos are atmosphere, not postcards: light, motion, material and close detail, chosen and treated like the mentors (Axion blur, Gärde motion, PXDX built sets). Rules: `brand/learning/photography-direction.md`.
+
 ## Colour: minimal, from the world, never flat fills (Zayn, 2 Dec)
 - Graphic and UI frames stay neutral; one small accent with one meaning; colour enters only through real photos, renders and materials (PXDX NOA, Gärde MIOS, Axion). No flat saturated backgrounds or tinted tile grids. Compare side by side with a mentor frame before shipping. Full rule: `brand/learning/colour-mentors.md`.
 
