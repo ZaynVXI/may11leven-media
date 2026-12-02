@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_from_commit": "9eb5240a96124290b951265bec1e8dbf18597560",
-  "skill_count": 611,
+  "skill_count": 650,
   "installed_targets": [
     ".claude/skills",
     ".agents/skills"
@@ -41,7 +41,7 @@
     ],
     [
       "emil-skills",
-      2
+      20
     ],
     [
       "everything-claude-code",
@@ -58,6 +58,10 @@
     [
       "gimp-reference-levybytes",
       1
+    ],
+    [
+      "gsap-skills",
+      8
     ],
     [
       "hallmark",
@@ -120,6 +124,10 @@
       2
     ],
     [
+      "threejs-skills",
+      13
+    ],
+    [
       "ui-skills",
       4
     ],
@@ -129,6 +137,861 @@
     ]
   ],
   "skills": [
+    {
+      "id": "90n-skills/assumption-mapper",
+      "group": "90n-skills",
+      "skill_name": "assumption-mapper",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/assumption-mapper",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/assumption-mapper/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/concept-card-writer",
+      "group": "90n-skills",
+      "skill_name": "concept-card-writer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/concept-card-writer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/concept-card-writer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/design-challenge-framer",
+      "group": "90n-skills",
+      "skill_name": "design-challenge-framer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/design-challenge-framer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/design-challenge-framer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/desk-research-digest",
+      "group": "90n-skills",
+      "skill_name": "desk-research-digest",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/desk-research-digest",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/desk-research-digest/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/dfv-checker",
+      "group": "90n-skills",
+      "skill_name": "dfv-checker",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/dfv-checker",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/dfv-checker/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/diary-study-designer",
+      "group": "90n-skills",
+      "skill_name": "diary-study-designer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/diary-study-designer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/diary-study-designer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/empathy-map-builder",
+      "group": "90n-skills",
+      "skill_name": "empathy-map-builder",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/empathy-map-builder",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/empathy-map-builder/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/five-whys-runner",
+      "group": "90n-skills",
+      "skill_name": "five-whys-runner",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/five-whys-runner",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/five-whys-runner/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/hmw-generator",
+      "group": "90n-skills",
+      "skill_name": "hmw-generator",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/hmw-generator",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/hmw-generator/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/idea-expander",
+      "group": "90n-skills",
+      "skill_name": "idea-expander",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/idea-expander",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/idea-expander/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/insight-playback-builder",
+      "group": "90n-skills",
+      "skill_name": "insight-playback-builder",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/insight-playback-builder",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/insight-playback-builder/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/insight-writer",
+      "group": "90n-skills",
+      "skill_name": "insight-writer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/insight-writer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/insight-writer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/interview-debriefer",
+      "group": "90n-skills",
+      "skill_name": "interview-debriefer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/interview-debriefer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/interview-debriefer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/interview-guide-designer",
+      "group": "90n-skills",
+      "skill_name": "interview-guide-designer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/interview-guide-designer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/interview-guide-designer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/journey-builder",
+      "group": "90n-skills",
+      "skill_name": "journey-builder",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/journey-builder",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/journey-builder/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/jtbd-writer",
+      "group": "90n-skills",
+      "skill_name": "jtbd-writer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/jtbd-writer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/jtbd-writer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/observation-plan-builder",
+      "group": "90n-skills",
+      "skill_name": "observation-plan-builder",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/observation-plan-builder",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/observation-plan-builder/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/participant-screener-builder",
+      "group": "90n-skills",
+      "skill_name": "participant-screener-builder",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/participant-screener-builder",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/participant-screener-builder/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/persona-designer",
+      "group": "90n-skills",
+      "skill_name": "persona-designer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/persona-designer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/persona-designer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-build-opportunity-tree",
+      "group": "90n-skills",
+      "skill_name": "pmg-build-opportunity-tree",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-opportunity-tree",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-opportunity-tree/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-build-personas",
+      "group": "90n-skills",
+      "skill_name": "pmg-build-personas",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-personas",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-personas/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-build-product-roadmap",
+      "group": "90n-skills",
+      "skill_name": "pmg-build-product-roadmap",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-product-roadmap",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-product-roadmap/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-build-story-map",
+      "group": "90n-skills",
+      "skill_name": "pmg-build-story-map",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-story-map",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-story-map/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-cost-the-delay",
+      "group": "90n-skills",
+      "skill_name": "pmg-cost-the-delay",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-cost-the-delay",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-cost-the-delay/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-cut-scope-with-moscow",
+      "group": "90n-skills",
+      "skill_name": "pmg-cut-scope-with-moscow",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-cut-scope-with-moscow",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-cut-scope-with-moscow/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-design-the-experiment",
+      "group": "90n-skills",
+      "skill_name": "pmg-design-the-experiment",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-design-the-experiment",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-design-the-experiment/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-fill-lean-canvas",
+      "group": "90n-skills",
+      "skill_name": "pmg-fill-lean-canvas",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-fill-lean-canvas",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-fill-lean-canvas/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-fill-value-proposition-canvas",
+      "group": "90n-skills",
+      "skill_name": "pmg-fill-value-proposition-canvas",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-fill-value-proposition-canvas",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-fill-value-proposition-canvas/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-keep-decision-log",
+      "group": "90n-skills",
+      "skill_name": "pmg-keep-decision-log",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-keep-decision-log",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-keep-decision-log/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-make-business-case",
+      "group": "90n-skills",
+      "skill_name": "pmg-make-business-case",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-make-business-case",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-make-business-case/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-map-customer-journey",
+      "group": "90n-skills",
+      "skill_name": "pmg-map-customer-journey",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-customer-journey",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-customer-journey/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-map-jobs-to-be-done",
+      "group": "90n-skills",
+      "skill_name": "pmg-map-jobs-to-be-done",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-jobs-to-be-done",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-jobs-to-be-done/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-map-the-impact",
+      "group": "90n-skills",
+      "skill_name": "pmg-map-the-impact",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-the-impact",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-the-impact/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-pick-north-star-metric",
+      "group": "90n-skills",
+      "skill_name": "pmg-pick-north-star-metric",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-pick-north-star-metric",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-pick-north-star-metric/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-plan-go-to-market",
+      "group": "90n-skills",
+      "skill_name": "pmg-plan-go-to-market",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-go-to-market",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-go-to-market/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-plan-the-quarter",
+      "group": "90n-skills",
+      "skill_name": "pmg-plan-the-quarter",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-the-quarter",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-the-quarter/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-plan-the-sprint",
+      "group": "90n-skills",
+      "skill_name": "pmg-plan-the-sprint",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-the-sprint",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-the-sprint/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-prepare-interview-guide",
+      "group": "90n-skills",
+      "skill_name": "pmg-prepare-interview-guide",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-prepare-interview-guide",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-prepare-interview-guide/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-rank-with-wsjf",
+      "group": "90n-skills",
+      "skill_name": "pmg-rank-with-wsjf",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-rank-with-wsjf",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-rank-with-wsjf/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-run-post-launch-review",
+      "group": "90n-skills",
+      "skill_name": "pmg-run-post-launch-review",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-post-launch-review",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-post-launch-review/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-run-pre-mortem",
+      "group": "90n-skills",
+      "skill_name": "pmg-run-pre-mortem",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-pre-mortem",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-pre-mortem/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-run-sprint-review",
+      "group": "90n-skills",
+      "skill_name": "pmg-run-sprint-review",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-sprint-review",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-sprint-review/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-run-the-retro",
+      "group": "90n-skills",
+      "skill_name": "pmg-run-the-retro",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-the-retro",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-the-retro/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-score-with-ice",
+      "group": "90n-skills",
+      "skill_name": "pmg-score-with-ice",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-score-with-ice",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-score-with-ice/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-score-with-rice",
+      "group": "90n-skills",
+      "skill_name": "pmg-score-with-rice",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-score-with-rice",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-score-with-rice/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-set-success-metrics",
+      "group": "90n-skills",
+      "skill_name": "pmg-set-success-metrics",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-set-success-metrics",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-set-success-metrics/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-set-up-daci-decision",
+      "group": "90n-skills",
+      "skill_name": "pmg-set-up-daci-decision",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-set-up-daci-decision",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-set-up-daci-decision/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-size-the-market",
+      "group": "90n-skills",
+      "skill_name": "pmg-size-the-market",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-size-the-market",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-size-the-market/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-spec-the-ai-feature",
+      "group": "90n-skills",
+      "skill_name": "pmg-spec-the-ai-feature",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-spec-the-ai-feature",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-spec-the-ai-feature/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-synthesise-interviews",
+      "group": "90n-skills",
+      "skill_name": "pmg-synthesise-interviews",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-synthesise-interviews",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-synthesise-interviews/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-triage-feature-requests",
+      "group": "90n-skills",
+      "skill_name": "pmg-triage-feature-requests",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-triage-feature-requests",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-triage-feature-requests/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-competitive-analysis",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-competitive-analysis",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-competitive-analysis",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-competitive-analysis/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-one-pager",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-one-pager",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-one-pager",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-one-pager/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-pr-faq",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-pr-faq",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-pr-faq",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-pr-faq/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-product-strategy",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-product-strategy",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-product-strategy",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-product-strategy/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-product-vision",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-product-vision",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-product-vision",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-product-vision/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-prototype-brief",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-prototype-brief",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-prototype-brief",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-prototype-brief/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-release-notes",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-release-notes",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-release-notes",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-release-notes/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-the-prd",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-the-prd",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-the-prd",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-the-prd/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-user-stories",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-user-stories",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-user-stories",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-user-stories/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/pmg-write-weekly-update",
+      "group": "90n-skills",
+      "skill_name": "pmg-write-weekly-update",
+      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-weekly-update",
+      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-weekly-update/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/problem-statement-writer",
+      "group": "90n-skills",
+      "skill_name": "problem-statement-writer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/problem-statement-writer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/problem-statement-writer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/prototype-planner",
+      "group": "90n-skills",
+      "skill_name": "prototype-planner",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/prototype-planner",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/prototype-planner/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/recommendation-writer",
+      "group": "90n-skills",
+      "skill_name": "recommendation-writer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/recommendation-writer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/recommendation-writer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/research-kickoff-brief",
+      "group": "90n-skills",
+      "skill_name": "research-kickoff-brief",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/research-kickoff-brief",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/research-kickoff-brief/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/riskiest-assumption-finder",
+      "group": "90n-skills",
+      "skill_name": "riskiest-assumption-finder",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/riskiest-assumption-finder",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/riskiest-assumption-finder/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/role-play-designer",
+      "group": "90n-skills",
+      "skill_name": "role-play-designer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/role-play-designer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/role-play-designer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/stakeholder-mapper",
+      "group": "90n-skills",
+      "skill_name": "stakeholder-mapper",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/stakeholder-mapper",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/stakeholder-mapper/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/storyboard-writer",
+      "group": "90n-skills",
+      "skill_name": "storyboard-writer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/storyboard-writer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/storyboard-writer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/survey-analyzer",
+      "group": "90n-skills",
+      "skill_name": "survey-analyzer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/survey-analyzer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/survey-analyzer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/survey-designer",
+      "group": "90n-skills",
+      "skill_name": "survey-designer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/survey-designer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/survey-designer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/test-debrief-synthesizer",
+      "group": "90n-skills",
+      "skill_name": "test-debrief-synthesizer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/test-debrief-synthesizer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/test-debrief-synthesizer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/test-script-designer",
+      "group": "90n-skills",
+      "skill_name": "test-script-designer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/test-script-designer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/test-script-designer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/transcript-synthesizer",
+      "group": "90n-skills",
+      "skill_name": "transcript-synthesizer",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/transcript-synthesizer",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/transcript-synthesizer/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "90n-skills/value-impact-matrix",
+      "group": "90n-skills",
+      "skill_name": "value-impact-matrix",
+      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/value-impact-matrix",
+      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/value-impact-matrix/SKILL.md",
+      "license_file": "brand/tools/90n-skills/LICENSE.md",
+      "license_status": "free internal use, no resale"
+    },
+    {
+      "id": "anatomy",
+      "group": "anatomy",
+      "skill_name": "anatomy",
+      "source_dir": "brand/tools/anatomy",
+      "source_file": "brand/tools/anatomy/SKILL.md",
+      "license_file": "brand/tools/anatomy/LICENSE",
+      "license_status": "MIT"
+    },
+    {
+      "id": "anthropic-skills-academy-guide",
+      "group": "anthropic-skills",
+      "skill_name": "academy-guide",
+      "source_dir": "brand/tools/anthropic-skills/academy-guide",
+      "source_file": "brand/tools/anthropic-skills/academy-guide/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/academy-guide/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-algorithmic-art",
+      "group": "anthropic-skills",
+      "skill_name": "algorithmic-art",
+      "source_dir": "brand/tools/anthropic-skills/algorithmic-art",
+      "source_file": "brand/tools/anthropic-skills/algorithmic-art/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/algorithmic-art/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-brand-guidelines",
+      "group": "anthropic-skills",
+      "skill_name": "brand-guidelines",
+      "source_dir": "brand/tools/anthropic-skills/brand-guidelines",
+      "source_file": "brand/tools/anthropic-skills/brand-guidelines/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/brand-guidelines/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-canvas-design",
+      "group": "anthropic-skills",
+      "skill_name": "canvas-design",
+      "source_dir": "brand/tools/anthropic-skills/canvas-design",
+      "source_file": "brand/tools/anthropic-skills/canvas-design/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/canvas-design/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-claude-api",
+      "group": "anthropic-skills",
+      "skill_name": "claude-api",
+      "source_dir": "brand/tools/anthropic-skills/claude-api",
+      "source_file": "brand/tools/anthropic-skills/claude-api/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/claude-api/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-discernment-nudge",
+      "group": "anthropic-skills",
+      "skill_name": "discernment-nudge",
+      "source_dir": "brand/tools/anthropic-skills/discernment-nudge",
+      "source_file": "brand/tools/anthropic-skills/discernment-nudge/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/discernment-nudge/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-doc-coauthoring",
+      "group": "anthropic-skills",
+      "skill_name": "doc-coauthoring",
+      "source_dir": "brand/tools/anthropic-skills/doc-coauthoring",
+      "source_file": "brand/tools/anthropic-skills/doc-coauthoring/SKILL.md",
+      "license_file": null,
+      "license_status": "no-license-file"
+    },
+    {
+      "id": "anthropic-skills-docx",
+      "group": "anthropic-skills",
+      "skill_name": "docx",
+      "source_dir": "brand/tools/anthropic-skills/docx",
+      "source_file": "brand/tools/anthropic-skills/docx/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/docx/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-frontend-design",
+      "group": "anthropic-skills",
+      "skill_name": "frontend-design",
+      "source_dir": "brand/tools/anthropic-skills/frontend-design",
+      "source_file": "brand/tools/anthropic-skills/frontend-design/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/frontend-design/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-internal-comms",
+      "group": "anthropic-skills",
+      "skill_name": "internal-comms",
+      "source_dir": "brand/tools/anthropic-skills/internal-comms",
+      "source_file": "brand/tools/anthropic-skills/internal-comms/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/internal-comms/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-mcp-builder",
+      "group": "anthropic-skills",
+      "skill_name": "mcp-builder",
+      "source_dir": "brand/tools/anthropic-skills/mcp-builder",
+      "source_file": "brand/tools/anthropic-skills/mcp-builder/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/mcp-builder/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-pdf",
+      "group": "anthropic-skills",
+      "skill_name": "pdf",
+      "source_dir": "brand/tools/anthropic-skills/pdf",
+      "source_file": "brand/tools/anthropic-skills/pdf/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/pdf/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-pptx",
+      "group": "anthropic-skills",
+      "skill_name": "pptx",
+      "source_dir": "brand/tools/anthropic-skills/pptx",
+      "source_file": "brand/tools/anthropic-skills/pptx/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/pptx/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-skill-creator",
+      "group": "anthropic-skills",
+      "skill_name": "skill-creator",
+      "source_dir": "brand/tools/anthropic-skills/skill-creator",
+      "source_file": "brand/tools/anthropic-skills/skill-creator/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/skill-creator/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-slack-gif-creator",
+      "group": "anthropic-skills",
+      "skill_name": "slack-gif-creator",
+      "source_dir": "brand/tools/anthropic-skills/slack-gif-creator",
+      "source_file": "brand/tools/anthropic-skills/slack-gif-creator/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/slack-gif-creator/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-theme-factory",
+      "group": "anthropic-skills",
+      "skill_name": "theme-factory",
+      "source_dir": "brand/tools/anthropic-skills/theme-factory",
+      "source_file": "brand/tools/anthropic-skills/theme-factory/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/theme-factory/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-web-artifacts-builder",
+      "group": "anthropic-skills",
+      "skill_name": "web-artifacts-builder",
+      "source_dir": "brand/tools/anthropic-skills/web-artifacts-builder",
+      "source_file": "brand/tools/anthropic-skills/web-artifacts-builder/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/web-artifacts-builder/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-webapp-testing",
+      "group": "anthropic-skills",
+      "skill_name": "webapp-testing",
+      "source_dir": "brand/tools/anthropic-skills/webapp-testing",
+      "source_file": "brand/tools/anthropic-skills/webapp-testing/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/webapp-testing/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "anthropic-skills-xlsx",
+      "group": "anthropic-skills",
+      "skill_name": "xlsx",
+      "source_dir": "brand/tools/anthropic-skills/xlsx",
+      "source_file": "brand/tools/anthropic-skills/xlsx/SKILL.md",
+      "license_file": "brand/tools/anthropic-skills/xlsx/LICENSE.txt",
+      "license_status": "license-file-present-review"
+    },
     {
       "id": "blender-skills-analog-found-footage-horror",
       "group": "blender-skills",
@@ -1309,13 +2172,85 @@
       "license_status": "license-file-present-review"
     },
     {
+      "id": "emil-skills-animate",
+      "group": "emil-skills",
+      "skill_name": "animate",
+      "source_dir": "brand/tools/emil-skills/animate",
+      "source_file": "brand/tools/emil-skills/animate/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-animate-expo",
+      "group": "emil-skills",
+      "skill_name": "animate-expo",
+      "source_dir": "brand/tools/emil-skills/animate-expo",
+      "source_file": "brand/tools/emil-skills/animate-expo/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-animation-performance",
+      "group": "emil-skills",
+      "skill_name": "animation-performance",
+      "source_dir": "brand/tools/emil-skills/animation-performance",
+      "source_file": "brand/tools/emil-skills/animation-performance/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-animation-vocabulary",
+      "group": "emil-skills",
+      "skill_name": "animation-vocabulary",
+      "source_dir": "brand/tools/emil-skills/animation-vocabulary",
+      "source_file": "brand/tools/emil-skills/animation-vocabulary/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
       "id": "emil-skills-apple-design",
       "group": "emil-skills",
       "skill_name": "apple-design",
       "source_dir": "brand/tools/emil-skills/apple-design",
       "source_file": "brand/tools/emil-skills/apple-design/SKILL.md",
       "license_file": "brand/tools/emil-skills/LICENSE",
-      "license_status": "license-file-present-review"
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-ask-emil",
+      "group": "emil-skills",
+      "skill_name": "ask-emil",
+      "source_dir": "brand/tools/emil-skills/ask-emil",
+      "source_file": "brand/tools/emil-skills/ask-emil/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-ask-sonner",
+      "group": "emil-skills",
+      "skill_name": "ask-sonner",
+      "source_dir": "brand/tools/emil-skills/ask-sonner",
+      "source_file": "brand/tools/emil-skills/ask-sonner/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-break-ui",
+      "group": "emil-skills",
+      "skill_name": "break-ui",
+      "source_dir": "brand/tools/emil-skills/break-ui",
+      "source_file": "brand/tools/emil-skills/break-ui/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-choreograph",
+      "group": "emil-skills",
+      "skill_name": "choreograph",
+      "source_dir": "brand/tools/emil-skills/choreograph",
+      "source_file": "brand/tools/emil-skills/choreograph/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
     },
     {
       "id": "emil-skills-emil-design-eng",
@@ -1324,7 +2259,97 @@
       "source_dir": "brand/tools/emil-skills/emil-design-eng",
       "source_file": "brand/tools/emil-skills/emil-design-eng/SKILL.md",
       "license_file": "brand/tools/emil-skills/LICENSE",
-      "license_status": "license-file-present-review"
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-find-animation-opportunities",
+      "group": "emil-skills",
+      "skill_name": "find-animation-opportunities",
+      "source_dir": "brand/tools/emil-skills/find-animation-opportunities",
+      "source_file": "brand/tools/emil-skills/find-animation-opportunities/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-gestures",
+      "group": "emil-skills",
+      "skill_name": "gestures",
+      "source_dir": "brand/tools/emil-skills/gestures",
+      "source_file": "brand/tools/emil-skills/gestures/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-improve-animations",
+      "group": "emil-skills",
+      "skill_name": "improve-animations",
+      "source_dir": "brand/tools/emil-skills/improve-animations",
+      "source_file": "brand/tools/emil-skills/improve-animations/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-learn-taste",
+      "group": "emil-skills",
+      "skill_name": "learn-taste",
+      "source_dir": "brand/tools/emil-skills/learn-taste",
+      "source_file": "brand/tools/emil-skills/learn-taste/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-mobile-native",
+      "group": "emil-skills",
+      "skill_name": "mobile-native",
+      "source_dir": "brand/tools/emil-skills/mobile-native",
+      "source_file": "brand/tools/emil-skills/mobile-native/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-pick-ui-library",
+      "group": "emil-skills",
+      "skill_name": "pick-ui-library",
+      "source_dir": "brand/tools/emil-skills/pick-ui-library",
+      "source_file": "brand/tools/emil-skills/pick-ui-library/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-prototype",
+      "group": "emil-skills",
+      "skill_name": "prototype",
+      "source_dir": "brand/tools/emil-skills/prototype",
+      "source_file": "brand/tools/emil-skills/prototype/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-remove-animations",
+      "group": "emil-skills",
+      "skill_name": "remove-animations",
+      "source_dir": "brand/tools/emil-skills/remove-animations",
+      "source_file": "brand/tools/emil-skills/remove-animations/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-review-animations",
+      "group": "emil-skills",
+      "skill_name": "review-animations",
+      "source_dir": "brand/tools/emil-skills/review-animations",
+      "source_file": "brand/tools/emil-skills/review-animations/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "emil-skills-write-swift",
+      "group": "emil-skills",
+      "skill_name": "write-swift",
+      "source_dir": "brand/tools/emil-skills/write-swift",
+      "source_file": "brand/tools/emil-skills/write-swift/SKILL.md",
+      "license_file": "brand/tools/emil-skills/LICENSE",
+      "license_status": "mit"
     },
     {
       "id": "everything-claude-code-accessibility",
@@ -4153,229 +5178,13 @@
       "license_status": "license-file-present-review"
     },
     {
-      "id": "gimp-reference-levybytes",
-      "group": "gimp-reference-levybytes",
-      "skill_name": "gimp-reference-levybytes",
-      "source_dir": "brand/tools/gimp-reference-levybytes",
-      "source_file": "brand/tools/gimp-reference-levybytes/SKILL.md",
-      "license_file": "brand/tools/gimp-reference-levybytes/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "hallmark",
-      "group": "hallmark",
-      "skill_name": "hallmark",
-      "source_dir": "brand/tools/hallmark",
-      "source_file": "brand/tools/hallmark/SKILL.md",
-      "license_file": "brand/tools/hallmark/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "headroom",
-      "group": "headroom",
-      "skill_name": "headroom",
-      "source_dir": "brand/tools/headroom",
-      "source_file": "brand/tools/headroom/SKILL.md",
-      "license_file": "brand/tools/headroom/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "img2threejs",
-      "group": "img2threejs",
-      "skill_name": "img2threejs",
-      "source_dir": "brand/tools/img2threejs",
-      "source_file": "brand/tools/img2threejs/SKILL.md",
-      "license_file": "brand/tools/img2threejs/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "impeccable",
-      "group": "impeccable",
-      "skill_name": "impeccable",
-      "source_dir": "brand/tools/impeccable",
-      "source_file": "brand/tools/impeccable/SKILL.md",
-      "license_file": "brand/tools/impeccable/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "playwright-cli-playwright-cli",
-      "group": "playwright-cli",
-      "skill_name": "playwright-cli",
-      "source_dir": "brand/tools/playwright-cli/skills/playwright-cli",
-      "source_file": "brand/tools/playwright-cli/skills/playwright-cli/SKILL.md",
-      "license_file": "brand/tools/playwright-cli/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "real-sfx",
-      "group": "real-sfx",
-      "skill_name": "real-sfx",
-      "source_dir": "brand/tools/real-sfx",
-      "source_file": "brand/tools/real-sfx/SKILL.md",
-      "license_file": null,
-      "license_status": "unverified"
-    },
-    {
-      "id": "refero-refero-design",
-      "group": "refero",
-      "skill_name": "refero-design",
-      "source_dir": "brand/tools/refero/refero-design",
-      "source_file": "brand/tools/refero/refero-design/SKILL.md",
-      "license_file": "brand/tools/refero/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-architect",
-      "group": "replica",
-      "skill_name": "replica-architect",
-      "source_dir": "brand/tools/replica/replica-architect",
-      "source_file": "brand/tools/replica/replica-architect/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-backend",
-      "group": "replica",
-      "skill_name": "replica-backend",
-      "source_dir": "brand/tools/replica/replica-backend",
-      "source_file": "brand/tools/replica/replica-backend/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-brand",
-      "group": "replica",
-      "skill_name": "replica-brand",
-      "source_dir": "brand/tools/replica/replica-brand",
-      "source_file": "brand/tools/replica/replica-brand/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-build",
-      "group": "replica",
-      "skill_name": "replica-build",
-      "source_dir": "brand/tools/replica/replica-build",
-      "source_file": "brand/tools/replica/replica-build/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-deploy",
-      "group": "replica",
-      "skill_name": "replica-deploy",
-      "source_dir": "brand/tools/replica/replica-deploy",
-      "source_file": "brand/tools/replica/replica-deploy/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-design",
-      "group": "replica",
-      "skill_name": "replica-design",
-      "source_dir": "brand/tools/replica/replica-design",
-      "source_file": "brand/tools/replica/replica-design/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-diff",
-      "group": "replica",
-      "skill_name": "replica-diff",
-      "source_dir": "brand/tools/replica/replica-diff",
-      "source_file": "brand/tools/replica/replica-diff/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-entrepreneur",
-      "group": "replica",
-      "skill_name": "replica-entrepreneur",
-      "source_dir": "brand/tools/replica/replica-entrepreneur",
-      "source_file": "brand/tools/replica/replica-entrepreneur/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-launch",
-      "group": "replica",
-      "skill_name": "replica-launch",
-      "source_dir": "brand/tools/replica/replica-launch",
-      "source_file": "brand/tools/replica/replica-launch/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-recon",
-      "group": "replica",
-      "skill_name": "replica-recon",
-      "source_dir": "brand/tools/replica/replica-recon",
-      "source_file": "brand/tools/replica/replica-recon/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "replica-replica-test",
-      "group": "replica",
-      "skill_name": "replica-test",
-      "source_dir": "brand/tools/replica/replica-test",
-      "source_file": "brand/tools/replica/replica-test/SKILL.md",
-      "license_file": "brand/tools/replica/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "taste-skill-taste-skill",
-      "group": "taste-skill",
-      "skill_name": "taste-skill",
-      "source_dir": "brand/tools/taste-skill/taste-skill",
-      "source_file": "brand/tools/taste-skill/taste-skill/SKILL.md",
-      "license_file": "brand/tools/taste-skill/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "ui-skills-baseline-ui",
-      "group": "ui-skills",
-      "skill_name": "baseline-ui",
-      "source_dir": "brand/tools/ui-skills/baseline-ui",
-      "source_file": "brand/tools/ui-skills/baseline-ui/SKILL.md",
-      "license_file": "brand/tools/ui-skills/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "ui-skills-create-design-md",
-      "group": "ui-skills",
-      "skill_name": "create-design-md",
-      "source_dir": "brand/tools/ui-skills/create-design-md",
-      "source_file": "brand/tools/ui-skills/create-design-md/SKILL.md",
-      "license_file": "brand/tools/ui-skills/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "ui-skills-fixing-motion-performance",
-      "group": "ui-skills",
-      "skill_name": "fixing-motion-performance",
-      "source_dir": "brand/tools/ui-skills/fixing-motion-performance",
-      "source_file": "brand/tools/ui-skills/fixing-motion-performance/SKILL.md",
-      "license_file": "brand/tools/ui-skills/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "ui-skills-improve-ui",
-      "group": "ui-skills",
-      "skill_name": "improve-ui",
-      "source_dir": "brand/tools/ui-skills/improve-ui",
-      "source_file": "brand/tools/ui-skills/improve-ui/SKILL.md",
-      "license_file": "brand/tools/ui-skills/LICENSE",
-      "license_status": "license-file-present-review"
-    },
-    {
-      "id": "ui-ux-pro-max",
-      "group": "ui-ux-pro-max",
-      "skill_name": "ui-ux-pro-max",
-      "source_dir": "brand/tools/ui-ux-pro-max",
-      "source_file": "brand/tools/ui-ux-pro-max/SKILL.md",
-      "license_file": "brand/tools/ui-ux-pro-max/LICENSE",
-      "license_status": "license-file-present-review"
+      "id": "floorplan/floorplan",
+      "group": "floorplan",
+      "skill_name": "floorplan",
+      "source_dir": "brand/tools/floorplan",
+      "source_file": "brand/tools/floorplan/SKILL.md",
+      "license_file": "brand/tools/floorplan/PROVENANCE.txt",
+      "license_status": "MIT"
     },
     {
       "id": "founder-skill-founder-board",
@@ -4477,31 +5286,103 @@
       "license_status": "mit-verified"
     },
     {
-      "id": "juliobsz-skills-awwwards",
-      "group": "juliobsz-skills",
-      "skill_name": "awwwards",
-      "source_dir": "brand/tools/juliobsz-skills/awwwards",
-      "source_file": "brand/tools/juliobsz-skills/awwwards/SKILL.md",
-      "license_file": "brand/tools/juliobsz-skills/LICENSE",
-      "license_status": "mit-verified"
+      "id": "gimp-reference-levybytes",
+      "group": "gimp-reference-levybytes",
+      "skill_name": "gimp-reference-levybytes",
+      "source_dir": "brand/tools/gimp-reference-levybytes",
+      "source_file": "brand/tools/gimp-reference-levybytes/SKILL.md",
+      "license_file": "brand/tools/gimp-reference-levybytes/LICENSE",
+      "license_status": "license-file-present-review"
     },
     {
-      "id": "juliobsz-skills-jury",
-      "group": "juliobsz-skills",
-      "skill_name": "jury",
-      "source_dir": "brand/tools/juliobsz-skills/jury",
-      "source_file": "brand/tools/juliobsz-skills/jury/SKILL.md",
-      "license_file": "brand/tools/juliobsz-skills/LICENSE",
-      "license_status": "mit-verified"
+      "id": "gsap-skills-gsap-core",
+      "group": "gsap-skills",
+      "skill_name": "gsap-core",
+      "source_dir": "brand/tools/gsap-skills/gsap-core",
+      "source_file": "brand/tools/gsap-skills/gsap-core/SKILL.md",
+      "license_file": "brand/tools/gsap-skills/LICENSE",
+      "license_status": "mit"
     },
     {
-      "id": "anatomy",
-      "group": "anatomy",
-      "skill_name": "anatomy",
-      "source_dir": "brand/tools/anatomy",
-      "source_file": "brand/tools/anatomy/SKILL.md",
-      "license_file": "brand/tools/anatomy/LICENSE",
-      "license_status": "MIT"
+      "id": "gsap-skills-gsap-frameworks",
+      "group": "gsap-skills",
+      "skill_name": "gsap-frameworks",
+      "source_dir": "brand/tools/gsap-skills/gsap-frameworks",
+      "source_file": "brand/tools/gsap-skills/gsap-frameworks/SKILL.md",
+      "license_file": "brand/tools/gsap-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "gsap-skills-gsap-performance",
+      "group": "gsap-skills",
+      "skill_name": "gsap-performance",
+      "source_dir": "brand/tools/gsap-skills/gsap-performance",
+      "source_file": "brand/tools/gsap-skills/gsap-performance/SKILL.md",
+      "license_file": "brand/tools/gsap-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "gsap-skills-gsap-plugins",
+      "group": "gsap-skills",
+      "skill_name": "gsap-plugins",
+      "source_dir": "brand/tools/gsap-skills/gsap-plugins",
+      "source_file": "brand/tools/gsap-skills/gsap-plugins/SKILL.md",
+      "license_file": "brand/tools/gsap-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "gsap-skills-gsap-react",
+      "group": "gsap-skills",
+      "skill_name": "gsap-react",
+      "source_dir": "brand/tools/gsap-skills/gsap-react",
+      "source_file": "brand/tools/gsap-skills/gsap-react/SKILL.md",
+      "license_file": "brand/tools/gsap-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "gsap-skills-gsap-scrolltrigger",
+      "group": "gsap-skills",
+      "skill_name": "gsap-scrolltrigger",
+      "source_dir": "brand/tools/gsap-skills/gsap-scrolltrigger",
+      "source_file": "brand/tools/gsap-skills/gsap-scrolltrigger/SKILL.md",
+      "license_file": "brand/tools/gsap-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "gsap-skills-gsap-timeline",
+      "group": "gsap-skills",
+      "skill_name": "gsap-timeline",
+      "source_dir": "brand/tools/gsap-skills/gsap-timeline",
+      "source_file": "brand/tools/gsap-skills/gsap-timeline/SKILL.md",
+      "license_file": "brand/tools/gsap-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "gsap-skills-gsap-utils",
+      "group": "gsap-skills",
+      "skill_name": "gsap-utils",
+      "source_dir": "brand/tools/gsap-skills/gsap-utils",
+      "source_file": "brand/tools/gsap-skills/gsap-utils/SKILL.md",
+      "license_file": "brand/tools/gsap-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "hallmark-hallmark",
+      "group": "hallmark",
+      "skill_name": "hallmark",
+      "source_dir": "brand/tools/hallmark",
+      "source_file": "brand/tools/hallmark/SKILL.md",
+      "license_file": "brand/tools/hallmark/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "headroom",
+      "group": "headroom",
+      "skill_name": "headroom",
+      "source_dir": "brand/tools/headroom",
+      "source_file": "brand/tools/headroom/SKILL.md",
+      "license_file": "brand/tools/headroom/LICENSE",
+      "license_status": "license-file-present-review"
     },
     {
       "id": "hyperframes-figma",
@@ -4585,886 +5466,22 @@
       "license_status": "Apache-2.0"
     },
     {
-      "id": "90n-skills/pmg-build-opportunity-tree",
-      "group": "90n-skills",
-      "skill_name": "pmg-build-opportunity-tree",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-opportunity-tree",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-opportunity-tree/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-build-personas",
-      "group": "90n-skills",
-      "skill_name": "pmg-build-personas",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-personas",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-personas/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-build-product-roadmap",
-      "group": "90n-skills",
-      "skill_name": "pmg-build-product-roadmap",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-product-roadmap",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-product-roadmap/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-build-story-map",
-      "group": "90n-skills",
-      "skill_name": "pmg-build-story-map",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-story-map",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-build-story-map/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-cost-the-delay",
-      "group": "90n-skills",
-      "skill_name": "pmg-cost-the-delay",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-cost-the-delay",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-cost-the-delay/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-cut-scope-with-moscow",
-      "group": "90n-skills",
-      "skill_name": "pmg-cut-scope-with-moscow",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-cut-scope-with-moscow",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-cut-scope-with-moscow/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-design-the-experiment",
-      "group": "90n-skills",
-      "skill_name": "pmg-design-the-experiment",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-design-the-experiment",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-design-the-experiment/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-fill-lean-canvas",
-      "group": "90n-skills",
-      "skill_name": "pmg-fill-lean-canvas",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-fill-lean-canvas",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-fill-lean-canvas/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-fill-value-proposition-canvas",
-      "group": "90n-skills",
-      "skill_name": "pmg-fill-value-proposition-canvas",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-fill-value-proposition-canvas",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-fill-value-proposition-canvas/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-keep-decision-log",
-      "group": "90n-skills",
-      "skill_name": "pmg-keep-decision-log",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-keep-decision-log",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-keep-decision-log/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-make-business-case",
-      "group": "90n-skills",
-      "skill_name": "pmg-make-business-case",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-make-business-case",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-make-business-case/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-map-customer-journey",
-      "group": "90n-skills",
-      "skill_name": "pmg-map-customer-journey",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-customer-journey",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-customer-journey/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-map-jobs-to-be-done",
-      "group": "90n-skills",
-      "skill_name": "pmg-map-jobs-to-be-done",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-jobs-to-be-done",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-jobs-to-be-done/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-map-the-impact",
-      "group": "90n-skills",
-      "skill_name": "pmg-map-the-impact",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-the-impact",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-map-the-impact/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-pick-north-star-metric",
-      "group": "90n-skills",
-      "skill_name": "pmg-pick-north-star-metric",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-pick-north-star-metric",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-pick-north-star-metric/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-plan-go-to-market",
-      "group": "90n-skills",
-      "skill_name": "pmg-plan-go-to-market",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-go-to-market",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-go-to-market/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-plan-the-quarter",
-      "group": "90n-skills",
-      "skill_name": "pmg-plan-the-quarter",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-the-quarter",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-the-quarter/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-plan-the-sprint",
-      "group": "90n-skills",
-      "skill_name": "pmg-plan-the-sprint",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-the-sprint",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-plan-the-sprint/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-prepare-interview-guide",
-      "group": "90n-skills",
-      "skill_name": "pmg-prepare-interview-guide",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-prepare-interview-guide",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-prepare-interview-guide/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-rank-with-wsjf",
-      "group": "90n-skills",
-      "skill_name": "pmg-rank-with-wsjf",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-rank-with-wsjf",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-rank-with-wsjf/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-run-post-launch-review",
-      "group": "90n-skills",
-      "skill_name": "pmg-run-post-launch-review",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-post-launch-review",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-post-launch-review/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-run-pre-mortem",
-      "group": "90n-skills",
-      "skill_name": "pmg-run-pre-mortem",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-pre-mortem",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-pre-mortem/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-run-sprint-review",
-      "group": "90n-skills",
-      "skill_name": "pmg-run-sprint-review",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-sprint-review",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-sprint-review/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-run-the-retro",
-      "group": "90n-skills",
-      "skill_name": "pmg-run-the-retro",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-the-retro",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-run-the-retro/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-score-with-ice",
-      "group": "90n-skills",
-      "skill_name": "pmg-score-with-ice",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-score-with-ice",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-score-with-ice/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-score-with-rice",
-      "group": "90n-skills",
-      "skill_name": "pmg-score-with-rice",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-score-with-rice",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-score-with-rice/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-set-success-metrics",
-      "group": "90n-skills",
-      "skill_name": "pmg-set-success-metrics",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-set-success-metrics",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-set-success-metrics/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-set-up-daci-decision",
-      "group": "90n-skills",
-      "skill_name": "pmg-set-up-daci-decision",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-set-up-daci-decision",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-set-up-daci-decision/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-size-the-market",
-      "group": "90n-skills",
-      "skill_name": "pmg-size-the-market",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-size-the-market",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-size-the-market/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-spec-the-ai-feature",
-      "group": "90n-skills",
-      "skill_name": "pmg-spec-the-ai-feature",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-spec-the-ai-feature",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-spec-the-ai-feature/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-synthesise-interviews",
-      "group": "90n-skills",
-      "skill_name": "pmg-synthesise-interviews",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-synthesise-interviews",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-synthesise-interviews/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-triage-feature-requests",
-      "group": "90n-skills",
-      "skill_name": "pmg-triage-feature-requests",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-triage-feature-requests",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-triage-feature-requests/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-competitive-analysis",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-competitive-analysis",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-competitive-analysis",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-competitive-analysis/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-one-pager",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-one-pager",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-one-pager",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-one-pager/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-pr-faq",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-pr-faq",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-pr-faq",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-pr-faq/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-product-strategy",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-product-strategy",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-product-strategy",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-product-strategy/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-product-vision",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-product-vision",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-product-vision",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-product-vision/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-prototype-brief",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-prototype-brief",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-prototype-brief",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-prototype-brief/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-release-notes",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-release-notes",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-release-notes",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-release-notes/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-the-prd",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-the-prd",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-the-prd",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-the-prd/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-user-stories",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-user-stories",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-user-stories",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-user-stories/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/pmg-write-weekly-update",
-      "group": "90n-skills",
-      "skill_name": "pmg-write-weekly-update",
-      "source_dir": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-weekly-update",
-      "source_file": "brand/tools/90n-skills/complete-claude-guide-for-product-managers-pack/skills/pmg-write-weekly-update/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/assumption-mapper",
-      "group": "90n-skills",
-      "skill_name": "assumption-mapper",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/assumption-mapper",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/assumption-mapper/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/concept-card-writer",
-      "group": "90n-skills",
-      "skill_name": "concept-card-writer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/concept-card-writer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/concept-card-writer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/design-challenge-framer",
-      "group": "90n-skills",
-      "skill_name": "design-challenge-framer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/design-challenge-framer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/design-challenge-framer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/desk-research-digest",
-      "group": "90n-skills",
-      "skill_name": "desk-research-digest",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/desk-research-digest",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/desk-research-digest/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/dfv-checker",
-      "group": "90n-skills",
-      "skill_name": "dfv-checker",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/dfv-checker",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/dfv-checker/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/diary-study-designer",
-      "group": "90n-skills",
-      "skill_name": "diary-study-designer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/diary-study-designer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/diary-study-designer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/empathy-map-builder",
-      "group": "90n-skills",
-      "skill_name": "empathy-map-builder",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/empathy-map-builder",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/empathy-map-builder/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/five-whys-runner",
-      "group": "90n-skills",
-      "skill_name": "five-whys-runner",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/five-whys-runner",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/five-whys-runner/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/hmw-generator",
-      "group": "90n-skills",
-      "skill_name": "hmw-generator",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/hmw-generator",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/hmw-generator/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/idea-expander",
-      "group": "90n-skills",
-      "skill_name": "idea-expander",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/idea-expander",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/idea-expander/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/insight-playback-builder",
-      "group": "90n-skills",
-      "skill_name": "insight-playback-builder",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/insight-playback-builder",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/insight-playback-builder/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/insight-writer",
-      "group": "90n-skills",
-      "skill_name": "insight-writer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/insight-writer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/insight-writer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/interview-debriefer",
-      "group": "90n-skills",
-      "skill_name": "interview-debriefer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/interview-debriefer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/interview-debriefer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/interview-guide-designer",
-      "group": "90n-skills",
-      "skill_name": "interview-guide-designer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/interview-guide-designer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/interview-guide-designer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/journey-builder",
-      "group": "90n-skills",
-      "skill_name": "journey-builder",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/journey-builder",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/journey-builder/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/jtbd-writer",
-      "group": "90n-skills",
-      "skill_name": "jtbd-writer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/jtbd-writer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/jtbd-writer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/observation-plan-builder",
-      "group": "90n-skills",
-      "skill_name": "observation-plan-builder",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/observation-plan-builder",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/observation-plan-builder/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/participant-screener-builder",
-      "group": "90n-skills",
-      "skill_name": "participant-screener-builder",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/participant-screener-builder",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/participant-screener-builder/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/persona-designer",
-      "group": "90n-skills",
-      "skill_name": "persona-designer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/persona-designer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/persona-designer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/problem-statement-writer",
-      "group": "90n-skills",
-      "skill_name": "problem-statement-writer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/problem-statement-writer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/problem-statement-writer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/prototype-planner",
-      "group": "90n-skills",
-      "skill_name": "prototype-planner",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/prototype-planner",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/prototype-planner/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/recommendation-writer",
-      "group": "90n-skills",
-      "skill_name": "recommendation-writer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/recommendation-writer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/recommendation-writer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/research-kickoff-brief",
-      "group": "90n-skills",
-      "skill_name": "research-kickoff-brief",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/research-kickoff-brief",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/research-kickoff-brief/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/riskiest-assumption-finder",
-      "group": "90n-skills",
-      "skill_name": "riskiest-assumption-finder",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/riskiest-assumption-finder",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/riskiest-assumption-finder/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/role-play-designer",
-      "group": "90n-skills",
-      "skill_name": "role-play-designer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/role-play-designer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/role-play-designer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/stakeholder-mapper",
-      "group": "90n-skills",
-      "skill_name": "stakeholder-mapper",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/stakeholder-mapper",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/stakeholder-mapper/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/storyboard-writer",
-      "group": "90n-skills",
-      "skill_name": "storyboard-writer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/storyboard-writer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/storyboard-writer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/survey-analyzer",
-      "group": "90n-skills",
-      "skill_name": "survey-analyzer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/survey-analyzer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/survey-analyzer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/survey-designer",
-      "group": "90n-skills",
-      "skill_name": "survey-designer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/survey-designer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/survey-designer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/test-debrief-synthesizer",
-      "group": "90n-skills",
-      "skill_name": "test-debrief-synthesizer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/test-debrief-synthesizer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/test-debrief-synthesizer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/test-script-designer",
-      "group": "90n-skills",
-      "skill_name": "test-script-designer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/test-script-designer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/test-script-designer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/transcript-synthesizer",
-      "group": "90n-skills",
-      "skill_name": "transcript-synthesizer",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/transcript-synthesizer",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/transcript-synthesizer/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "90n-skills/value-impact-matrix",
-      "group": "90n-skills",
-      "skill_name": "value-impact-matrix",
-      "source_dir": "brand/tools/90n-skills/design-thinking-pack/skills/value-impact-matrix",
-      "source_file": "brand/tools/90n-skills/design-thinking-pack/skills/value-impact-matrix/SKILL.md",
-      "license_file": "brand/tools/90n-skills/LICENSE.md",
-      "license_status": "free internal use, no resale"
-    },
-    {
-      "id": "taste-skill/taste-skill",
-      "group": "taste-skill",
-      "skill_name": "taste-skill",
-      "source_dir": "brand/tools/taste-skill",
-      "source_file": "brand/tools/taste-skill/SKILL.md",
-      "license_file": "brand/tools/taste-skill/PROVENANCE.txt",
-      "license_status": "MIT"
-    },
-    {
-      "id": "floorplan/floorplan",
-      "group": "floorplan",
-      "skill_name": "floorplan",
-      "source_dir": "brand/tools/floorplan",
-      "source_file": "brand/tools/floorplan/SKILL.md",
-      "license_file": "brand/tools/floorplan/PROVENANCE.txt",
-      "license_status": "MIT"
-    },
-    {
-      "id": "may11leven/may11leven-3d-ui",
-      "group": "may11leven",
-      "skill_name": "may11leven-3d-ui",
-      "source_dir": "brand/tools/may11leven-3d-ui",
-      "source_file": "brand/tools/may11leven-3d-ui/SKILL.md",
-      "license_file": "",
-      "license_status": "ours"
-    },
-    {
-      "id": "stageshow/stageshow",
-      "group": "stageshow",
-      "skill_name": "stageshow",
-      "source_dir": "brand/tools/stageshow",
-      "source_file": "brand/tools/stageshow/SKILL.md",
-      "license_file": "brand/tools/stageshow/LICENSE",
-      "license_status": "MIT"
-    },
-    {
-      "id": "anthropic-skills-academy-guide",
-      "group": "anthropic-skills",
-      "skill_name": "academy-guide",
-      "source_dir": "brand/tools/anthropic-skills/academy-guide",
-      "source_file": "brand/tools/anthropic-skills/academy-guide/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/academy-guide/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-algorithmic-art",
-      "group": "anthropic-skills",
-      "skill_name": "algorithmic-art",
-      "source_dir": "brand/tools/anthropic-skills/algorithmic-art",
-      "source_file": "brand/tools/anthropic-skills/algorithmic-art/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/algorithmic-art/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-brand-guidelines",
-      "group": "anthropic-skills",
-      "skill_name": "brand-guidelines",
-      "source_dir": "brand/tools/anthropic-skills/brand-guidelines",
-      "source_file": "brand/tools/anthropic-skills/brand-guidelines/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/brand-guidelines/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-canvas-design",
-      "group": "anthropic-skills",
-      "skill_name": "canvas-design",
-      "source_dir": "brand/tools/anthropic-skills/canvas-design",
-      "source_file": "brand/tools/anthropic-skills/canvas-design/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/canvas-design/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-claude-api",
-      "group": "anthropic-skills",
-      "skill_name": "claude-api",
-      "source_dir": "brand/tools/anthropic-skills/claude-api",
-      "source_file": "brand/tools/anthropic-skills/claude-api/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/claude-api/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-discernment-nudge",
-      "group": "anthropic-skills",
-      "skill_name": "discernment-nudge",
-      "source_dir": "brand/tools/anthropic-skills/discernment-nudge",
-      "source_file": "brand/tools/anthropic-skills/discernment-nudge/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/discernment-nudge/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-doc-coauthoring",
-      "group": "anthropic-skills",
-      "skill_name": "doc-coauthoring",
-      "source_dir": "brand/tools/anthropic-skills/doc-coauthoring",
-      "source_file": "brand/tools/anthropic-skills/doc-coauthoring/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/doc-coauthoring/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-docx",
-      "group": "anthropic-skills",
-      "skill_name": "docx",
-      "source_dir": "brand/tools/anthropic-skills/docx",
-      "source_file": "brand/tools/anthropic-skills/docx/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/docx/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-frontend-design",
-      "group": "anthropic-skills",
-      "skill_name": "frontend-design",
-      "source_dir": "brand/tools/anthropic-skills/frontend-design",
-      "source_file": "brand/tools/anthropic-skills/frontend-design/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/frontend-design/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-internal-comms",
-      "group": "anthropic-skills",
-      "skill_name": "internal-comms",
-      "source_dir": "brand/tools/anthropic-skills/internal-comms",
-      "source_file": "brand/tools/anthropic-skills/internal-comms/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/internal-comms/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-mcp-builder",
-      "group": "anthropic-skills",
-      "skill_name": "mcp-builder",
-      "source_dir": "brand/tools/anthropic-skills/mcp-builder",
-      "source_file": "brand/tools/anthropic-skills/mcp-builder/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/mcp-builder/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-pdf",
-      "group": "anthropic-skills",
-      "skill_name": "pdf",
-      "source_dir": "brand/tools/anthropic-skills/pdf",
-      "source_file": "brand/tools/anthropic-skills/pdf/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/pdf/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-pptx",
-      "group": "anthropic-skills",
-      "skill_name": "pptx",
-      "source_dir": "brand/tools/anthropic-skills/pptx",
-      "source_file": "brand/tools/anthropic-skills/pptx/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/pptx/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-skill-creator",
-      "group": "anthropic-skills",
-      "skill_name": "skill-creator",
-      "source_dir": "brand/tools/anthropic-skills/skill-creator",
-      "source_file": "brand/tools/anthropic-skills/skill-creator/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/skill-creator/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-slack-gif-creator",
-      "group": "anthropic-skills",
-      "skill_name": "slack-gif-creator",
-      "source_dir": "brand/tools/anthropic-skills/slack-gif-creator",
-      "source_file": "brand/tools/anthropic-skills/slack-gif-creator/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/slack-gif-creator/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-theme-factory",
-      "group": "anthropic-skills",
-      "skill_name": "theme-factory",
-      "source_dir": "brand/tools/anthropic-skills/theme-factory",
-      "source_file": "brand/tools/anthropic-skills/theme-factory/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/theme-factory/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-web-artifacts-builder",
-      "group": "anthropic-skills",
-      "skill_name": "web-artifacts-builder",
-      "source_dir": "brand/tools/anthropic-skills/web-artifacts-builder",
-      "source_file": "brand/tools/anthropic-skills/web-artifacts-builder/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/web-artifacts-builder/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-webapp-testing",
-      "group": "anthropic-skills",
-      "skill_name": "webapp-testing",
-      "source_dir": "brand/tools/anthropic-skills/webapp-testing",
-      "source_file": "brand/tools/anthropic-skills/webapp-testing/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/webapp-testing/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
-    },
-    {
-      "id": "anthropic-skills-xlsx",
-      "group": "anthropic-skills",
-      "skill_name": "xlsx",
-      "source_dir": "brand/tools/anthropic-skills/xlsx",
-      "source_file": "brand/tools/anthropic-skills/xlsx/SKILL.md",
-      "license_file": "brand/tools/anthropic-skills/xlsx/LICENSE.txt",
-      "license_status": "license-file-present-apache-2.0"
+      "id": "img2threejs",
+      "group": "img2threejs",
+      "skill_name": "img2threejs",
+      "source_dir": "brand/tools/img2threejs",
+      "source_file": "brand/tools/img2threejs/SKILL.md",
+      "license_file": "brand/tools/img2threejs/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "impeccable",
+      "group": "impeccable",
+      "skill_name": "impeccable",
+      "source_dir": "brand/tools/impeccable",
+      "source_file": "brand/tools/impeccable/SKILL.md",
+      "license_file": "brand/tools/impeccable/LICENSE",
+      "license_status": "license-file-present-review"
     },
     {
       "id": "jakub-skills-afk",
@@ -5611,6 +5628,159 @@
       "license_status": "license-file-present-mit"
     },
     {
+      "id": "juliobsz-skills-awwwards",
+      "group": "juliobsz-skills",
+      "skill_name": "awwwards",
+      "source_dir": "brand/tools/juliobsz-skills/awwwards",
+      "source_file": "brand/tools/juliobsz-skills/awwwards/SKILL.md",
+      "license_file": "brand/tools/juliobsz-skills/LICENSE",
+      "license_status": "mit-verified"
+    },
+    {
+      "id": "juliobsz-skills-jury",
+      "group": "juliobsz-skills",
+      "skill_name": "jury",
+      "source_dir": "brand/tools/juliobsz-skills/jury",
+      "source_file": "brand/tools/juliobsz-skills/jury/SKILL.md",
+      "license_file": "brand/tools/juliobsz-skills/LICENSE",
+      "license_status": "mit-verified"
+    },
+    {
+      "id": "may11leven/may11leven-3d-ui",
+      "group": "may11leven",
+      "skill_name": "may11leven-3d-ui",
+      "source_dir": "brand/tools/may11leven-3d-ui",
+      "source_file": "brand/tools/may11leven-3d-ui/SKILL.md",
+      "license_file": "",
+      "license_status": "ours"
+    },
+    {
+      "id": "playwright-cli-playwright-cli",
+      "group": "playwright-cli",
+      "skill_name": "playwright-cli",
+      "source_dir": "brand/tools/playwright-cli/skills/playwright-cli",
+      "source_file": "brand/tools/playwright-cli/skills/playwright-cli/SKILL.md",
+      "license_file": "brand/tools/playwright-cli/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "real-sfx",
+      "group": "real-sfx",
+      "skill_name": "real-sfx",
+      "source_dir": "brand/tools/real-sfx",
+      "source_file": "brand/tools/real-sfx/SKILL.md",
+      "license_file": null,
+      "license_status": "unverified"
+    },
+    {
+      "id": "refero-refero-design",
+      "group": "refero",
+      "skill_name": "refero-design",
+      "source_dir": "brand/tools/refero/refero-design",
+      "source_file": "brand/tools/refero/refero-design/SKILL.md",
+      "license_file": "brand/tools/refero/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-architect",
+      "group": "replica",
+      "skill_name": "replica-architect",
+      "source_dir": "brand/tools/replica/replica-architect",
+      "source_file": "brand/tools/replica/replica-architect/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-backend",
+      "group": "replica",
+      "skill_name": "replica-backend",
+      "source_dir": "brand/tools/replica/replica-backend",
+      "source_file": "brand/tools/replica/replica-backend/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-brand",
+      "group": "replica",
+      "skill_name": "replica-brand",
+      "source_dir": "brand/tools/replica/replica-brand",
+      "source_file": "brand/tools/replica/replica-brand/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-build",
+      "group": "replica",
+      "skill_name": "replica-build",
+      "source_dir": "brand/tools/replica/replica-build",
+      "source_file": "brand/tools/replica/replica-build/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-deploy",
+      "group": "replica",
+      "skill_name": "replica-deploy",
+      "source_dir": "brand/tools/replica/replica-deploy",
+      "source_file": "brand/tools/replica/replica-deploy/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-design",
+      "group": "replica",
+      "skill_name": "replica-design",
+      "source_dir": "brand/tools/replica/replica-design",
+      "source_file": "brand/tools/replica/replica-design/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-diff",
+      "group": "replica",
+      "skill_name": "replica-diff",
+      "source_dir": "brand/tools/replica/replica-diff",
+      "source_file": "brand/tools/replica/replica-diff/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-entrepreneur",
+      "group": "replica",
+      "skill_name": "replica-entrepreneur",
+      "source_dir": "brand/tools/replica/replica-entrepreneur",
+      "source_file": "brand/tools/replica/replica-entrepreneur/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-launch",
+      "group": "replica",
+      "skill_name": "replica-launch",
+      "source_dir": "brand/tools/replica/replica-launch",
+      "source_file": "brand/tools/replica/replica-launch/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-recon",
+      "group": "replica",
+      "skill_name": "replica-recon",
+      "source_dir": "brand/tools/replica/replica-recon",
+      "source_file": "brand/tools/replica/replica-recon/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "replica-replica-test",
+      "group": "replica",
+      "skill_name": "replica-test",
+      "source_dir": "brand/tools/replica/replica-test",
+      "source_file": "brand/tools/replica/replica-test/SKILL.md",
+      "license_file": "brand/tools/replica/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
       "id": "shadcn-skills-migrate-radix-to-base",
       "group": "shadcn-skills",
       "skill_name": "migrate-radix-to-base",
@@ -5627,6 +5797,195 @@
       "source_file": "brand/tools/shadcn-skills/shadcn/SKILL.md",
       "license_file": "brand/tools/shadcn-skills/LICENSE.md",
       "license_status": "license-file-present-mit"
+    },
+    {
+      "id": "stageshow/stageshow",
+      "group": "stageshow",
+      "skill_name": "stageshow",
+      "source_dir": "brand/tools/stageshow",
+      "source_file": "brand/tools/stageshow/SKILL.md",
+      "license_file": "brand/tools/stageshow/LICENSE",
+      "license_status": "MIT"
+    },
+    {
+      "id": "taste-skill-taste-skill",
+      "group": "taste-skill",
+      "skill_name": "taste-skill",
+      "source_dir": "brand/tools/taste-skill/taste-skill",
+      "source_file": "brand/tools/taste-skill/taste-skill/SKILL.md",
+      "license_file": "brand/tools/taste-skill/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "taste-skill/taste-skill",
+      "group": "taste-skill",
+      "skill_name": "taste-skill",
+      "source_dir": "brand/tools/taste-skill",
+      "source_file": "brand/tools/taste-skill/SKILL.md",
+      "license_file": "brand/tools/taste-skill/PROVENANCE.txt",
+      "license_status": "MIT"
+    },
+    {
+      "id": "threejs-skills-threejs-animation",
+      "group": "threejs-skills",
+      "skill_name": "threejs-animation",
+      "source_dir": "brand/tools/threejs-skills/threejs-animation",
+      "source_file": "brand/tools/threejs-skills/threejs-animation/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-asset-pipeline",
+      "group": "threejs-skills",
+      "skill_name": "threejs-asset-pipeline",
+      "source_dir": "brand/tools/threejs-skills/threejs-asset-pipeline",
+      "source_file": "brand/tools/threejs-skills/threejs-asset-pipeline/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-fundamentals",
+      "group": "threejs-skills",
+      "skill_name": "threejs-fundamentals",
+      "source_dir": "brand/tools/threejs-skills/threejs-fundamentals",
+      "source_file": "brand/tools/threejs-skills/threejs-fundamentals/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-geometry",
+      "group": "threejs-skills",
+      "skill_name": "threejs-geometry",
+      "source_dir": "brand/tools/threejs-skills/threejs-geometry",
+      "source_file": "brand/tools/threejs-skills/threejs-geometry/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-interaction",
+      "group": "threejs-skills",
+      "skill_name": "threejs-interaction",
+      "source_dir": "brand/tools/threejs-skills/threejs-interaction",
+      "source_file": "brand/tools/threejs-skills/threejs-interaction/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-lighting",
+      "group": "threejs-skills",
+      "skill_name": "threejs-lighting",
+      "source_dir": "brand/tools/threejs-skills/threejs-lighting",
+      "source_file": "brand/tools/threejs-skills/threejs-lighting/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-loaders",
+      "group": "threejs-skills",
+      "skill_name": "threejs-loaders",
+      "source_dir": "brand/tools/threejs-skills/threejs-loaders",
+      "source_file": "brand/tools/threejs-skills/threejs-loaders/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-materials",
+      "group": "threejs-skills",
+      "skill_name": "threejs-materials",
+      "source_dir": "brand/tools/threejs-skills/threejs-materials",
+      "source_file": "brand/tools/threejs-skills/threejs-materials/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-performance",
+      "group": "threejs-skills",
+      "skill_name": "threejs-performance",
+      "source_dir": "brand/tools/threejs-skills/threejs-performance",
+      "source_file": "brand/tools/threejs-skills/threejs-performance/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-postprocessing",
+      "group": "threejs-skills",
+      "skill_name": "threejs-postprocessing",
+      "source_dir": "brand/tools/threejs-skills/threejs-postprocessing",
+      "source_file": "brand/tools/threejs-skills/threejs-postprocessing/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-react-three-fiber",
+      "group": "threejs-skills",
+      "skill_name": "threejs-react-three-fiber",
+      "source_dir": "brand/tools/threejs-skills/threejs-react-three-fiber",
+      "source_file": "brand/tools/threejs-skills/threejs-react-three-fiber/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-shaders",
+      "group": "threejs-skills",
+      "skill_name": "threejs-shaders",
+      "source_dir": "brand/tools/threejs-skills/threejs-shaders",
+      "source_file": "brand/tools/threejs-skills/threejs-shaders/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "threejs-skills-threejs-textures",
+      "group": "threejs-skills",
+      "skill_name": "threejs-textures",
+      "source_dir": "brand/tools/threejs-skills/threejs-textures",
+      "source_file": "brand/tools/threejs-skills/threejs-textures/SKILL.md",
+      "license_file": "brand/tools/threejs-skills/LICENSE",
+      "license_status": "mit"
+    },
+    {
+      "id": "ui-skills-baseline-ui",
+      "group": "ui-skills",
+      "skill_name": "baseline-ui",
+      "source_dir": "brand/tools/ui-skills/baseline-ui",
+      "source_file": "brand/tools/ui-skills/baseline-ui/SKILL.md",
+      "license_file": "brand/tools/ui-skills/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "ui-skills-create-design-md",
+      "group": "ui-skills",
+      "skill_name": "create-design-md",
+      "source_dir": "brand/tools/ui-skills/create-design-md",
+      "source_file": "brand/tools/ui-skills/create-design-md/SKILL.md",
+      "license_file": "brand/tools/ui-skills/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "ui-skills-fixing-motion-performance",
+      "group": "ui-skills",
+      "skill_name": "fixing-motion-performance",
+      "source_dir": "brand/tools/ui-skills/fixing-motion-performance",
+      "source_file": "brand/tools/ui-skills/fixing-motion-performance/SKILL.md",
+      "license_file": "brand/tools/ui-skills/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "ui-skills-improve-ui",
+      "group": "ui-skills",
+      "skill_name": "improve-ui",
+      "source_dir": "brand/tools/ui-skills/improve-ui",
+      "source_file": "brand/tools/ui-skills/improve-ui/SKILL.md",
+      "license_file": "brand/tools/ui-skills/LICENSE",
+      "license_status": "license-file-present-review"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "group": "ui-ux-pro-max",
+      "skill_name": "ui-ux-pro-max",
+      "source_dir": "brand/tools/ui-ux-pro-max",
+      "source_file": "brand/tools/ui-ux-pro-max/SKILL.md",
+      "license_file": "brand/tools/ui-ux-pro-max/LICENSE",
+      "license_status": "license-file-present-review"
     }
   ]
 }

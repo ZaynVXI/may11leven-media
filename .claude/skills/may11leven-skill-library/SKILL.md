@@ -22,3 +22,8 @@ You are the skill router for the complete May11Leven Labs skill collection.
 ## Source of truth
 
 All full skill instructions and supporting files remain in `brand/tools/`. This router and the manifest are the shared discovery layer for Claude Code and Agent Skills-compatible clients. Do not duplicate or hand-edit the source skill files when loading them.
+
+## Motion and 3D on the web
+- Interaction and motion pass: emil-skills (`emil-design-eng`, `improve-animations`, `review-animations`).
+- Scroll and timeline motion: gsap-skills (`gsap-scrolltrigger`, `gsap-timeline`).
+- Real-time 3D: threejs-skills (start at `threejs-fundamentals`); assets still come from Blender.
