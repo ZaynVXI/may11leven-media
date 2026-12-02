@@ -34,7 +34,7 @@ SERVICES = {
                     refs=["pxdx", "garde-mios", "axion", "harvey"],
                     research=["The real problem with sources (numbers, reports, news)", "Who already sells a fix, at what price, and the complaints in their reviews", "The riskiest assumption and how we would test it"]),
     "web": dict(kw=["web", "site", "awwwards", "hallmark", "gsap", "threejs", "landing", "seo", "transition", "scroll", "jury"],
-                notes=["ui-libraries-2.md", "edoardo-lunardi.md", "web.md", "web-stack.md", "sites.md", "awwwards.md", "obys.md", "obys-cwdp.md", "raw-site.md", "motto-ivo-web.md", "betteroff.md", "refero-styles.md"],
+                notes=["ui-libraries-2.md", "edoardo-lunardi.md", "louis-raille.md", "web.md", "web-stack.md", "sites.md", "awwwards.md", "obys.md", "obys-cwdp.md", "raw-site.md", "motto-ivo-web.md", "betteroff.md", "refero-styles.md"],
                 refs=["inspo-sites", "obys", "raw", "betteroff", "motto"],
                 research=["Awwwards: 3 recent Sites of the Day in this category and why they won", "What visitors come to do on this site (top three tasks)", "Speed and accessibility targets for the audience's devices"]),
     "ai": dict(kw=["ai", "agent", "llm", "prompt", "spec-the-ai", "guardrail", "genai", "mcp"],
@@ -99,7 +99,7 @@ def main():
     snotes = sorted({n for s in services for n in SERVICES[s]["notes"]} | set(ALWAYS_NOTES))
     snotes = [n for n in snotes if os.path.exists(J("brand", "learning", n))]
     srefs = sorted({r for r in refs for s in services for p in SERVICES[s]["refs"] if p in r})
-    slinks = [u for u in links if any(k in u.lower() for k in ("pxdx", "axion", "garde", "awwwards", "mobbin", "behance", "savee", "cosmos", "pinterest", "motto", "lebedev", "betteroff", "kalyp", "openinghours", "edoardolunardi", "thierryrolin", "reactbits", "animate-ui", "skiper", "affectui", "21st.dev", "boardui", "bencho"))]
+    slinks = [u for u in links if any(k in u.lower() for k in ("pxdx", "axion", "garde", "awwwards", "mobbin", "behance", "savee", "cosmos", "pinterest", "motto", "lebedev", "betteroff", "kalyp", "openinghours", "edoardolunardi", "thierryrolin", "louisraille", "reactbits", "animate-ui", "skiper", "affectui", "21st.dev", "boardui", "bencho"))]
     research = [q for s in services for q in SERVICES[s]["research"]]
 
     out = [f"# Kickoff: {os.path.basename(os.path.abspath(job))}", "",

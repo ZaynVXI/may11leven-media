@@ -106,3 +106,6 @@ thierryrolin.com joins the mentor list and the daily sweep: one typeface, one re
 
 ## UI libraries added (Zayn, 2 Dec: "UI libraries you can always use for our work")
 React Bits, Animate UI, Skiper UI (free tier), affectUI (free tier) and the 21st.dev community join BoardUI, Bencho, Transitions.dev and Beautiful UI for every website, app and AI product. Licences and usage rules: `brand/learning/ui-libraries-2.md`. affectUI is the default base for AI agent interfaces.
+
+## Reference added: Louis Raillé (Zayn, 2 Dec)
+louisraille.fr is studied for site structure, a plain FAQ with real timelines, a live availability line and one concept carrying a site. Its effect-heavy visual style and AI-looking imagery are not for us. Notes: `brand/learning/louis-raille.md`.
