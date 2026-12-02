@@ -75,3 +75,20 @@ Refs: `brand/refs/garde-mios/` (the slide with the blurred athlete's face stays 
 - Turn the product's core comparison into one shape that moves (the gap between planned and done, saved and due, booked and free), and reuse that shape in the logo and the login.
 - Liquid joins (metaballs) between shapes for "connected", built in code or Figma, not generated.
 - Applies to our colour rule: the photo's hue can be the "loud hero" even when the UI is pure greyscale.
+
+
+## Gärde portfolio study (gardedesign.com, Visuelle write-ups)
+Their project pages are blocked from the workspace; studied the home page and Visuelle case texts. Open the pages in the built-in browser next time Zayn's computer is connected.
+- **Studio:** independent, Stockholm; brand, typography and digital products; "Building brands that last." Services in three columns: strategy (visual audit, narrative, concept), visual identity (logotype, type, photography, illustration, icons, guidelines, design systems, motion principles), digital (web, product, UX/UI, IA, design systems, build). Team of 12 incl. two type designers, a brand strategist and a "digital designer & prompt engineer". They run their own foundry (GD Foundry) because type kept being cut from brand budgets.
+- **Work 2024–2026:** The Night Club, AOTO, Plains, NGLM, Novum Digital, Edastra, Yllw, Nicoya, Zeal, Uniplay, 0TO9, Plus1, Sequence Ventures (identities); Maurten Fuel Planner and Maurten Visual Exploration (product); Maurten Bespoke (type); GD Foundry (web).
+- **Yllw (interior design):** the square metre, "the smallest building block of space", is the seed. The Y symbol is built from it and "designed to stretch, adapt, and transform"; layouts are treated "as a blueprint"; type is GD Grio, a variable face that opens up or tightens. Lesson: the client's unit of work becomes the mark and the grid.
+- **NGLM Group (Swedish design houses):** custom typeface GD Trio from the inscriptions on Trajan's Column, made current without nostalgia. Lesson: give a group brand depth through type with a real lineage.
+- **Nicoya (skincare, Costa Rica's Blue Zone):** Art Nouveau's organic forms made modern; three custom pieces (wordmark, body face with "soft legibility", emblem in "botanical motion"); calm natural palette; tactile packaging with "quiet confidence".
+- **Maurten Fuel Planner (product):** a physiological model, not a calculator, that builds a race-day fuel plan from physiology, pace, finish time and course; editable; exportable. Pairs with MIOS: planned vs actual is their recurring product idea.
+
+### Patterns across Gärde
+1. **Every identity starts from one true unit or source** (square metre, Trajan inscriptions, Blue Zone nature, planned-vs-done). Same as our "measure first, then draw"; they push it all the way into type.
+2. **Custom type is the signature.** Almost every big project ships a bespoke or in-house typeface. Long-term goal for us stays: a small May11Leven display set.
+3. **Brand, product and type for one client** (Maurten at three depths). Pitch our clients the same ladder.
+4. **Systems that move:** variable fonts and stretching symbols instead of a fixed logo.
+5. **Colour is quiet and natural;** the idea and the type do the work.
