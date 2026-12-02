@@ -65,12 +65,14 @@ Measured on 2 December against the mentors' graphic frames (not photos):
 
 The old rule (85% neutral, colour under 8%, accent on one dot) made our graphic slides almost colourless. The mentors keep a quiet stage, but the colour on it is big and confident.
 
+## Correction (Zayn, 2 Dec: "These colors are all over the place. I told you minimal colors.")
+The 15–35% reading above was wrong. I measured colour share but missed *where the colour comes from*. Looking again at the mentors' frames: PXDX NOA (about 1% saturated), Gärde MIOS (greyscale UI), Axion Settle (white cards), Motto, .raw. None of them paints flat colour fields on graphic slides. Their richness comes from **light, material and photography**: blurred landscapes, fog, brushed metal, knit, paper grain, motion blur. The Same Day v4 slides (flat cherry red, pink tiles) were a mistake and were taken off the schedule.
+
 ## Our colour rule for every brand (client, concept or our own)
-- **A quiet stage, one loud hero.** Neutrals carry the frame, but one colour takes a real area: a full tile, a big disc, a whole object, a full-bleed slide. Aim for 15–35% of a graphic frame in the main hue (PXDX, Motto, Better Off), not a dot.
-- **Build a ramp, not a swatch.** Like PXDX's colour sets: pull the hue from the photo or material, then make 3–5 steps of it (deep, mid, light, tint, wash). Use the steps for fills, text on colour and backgrounds, so one hue does many jobs.
-- **Add one contrasting partner at 3–6%:** the opposite side of the wheel (violet with green, orange with blue or magenta, teal with orange). It's what makes the main hue sing.
-- **Vary colour across the carousel.** At least one slide is mostly colour (a full-bleed hero slide); the rest are quieter. Never seven slides of the same grey.
-- **Measure every frame:** saturated share, main hue share and second hue share. A graphic slide under 10% saturated needs a reason written down.
-- **The quiet exception (PXDX NOA):** a product can stay almost colourless (about 1% saturated) and still feel rich, but only when every pixel is tinted by light and material: fog with a peach glow, brushed metal, pale wood, moss. NOA's frames average a tint (mean saturation 0.1–0.2); Same Day's flat slides were dead grey. Flat untinted grey with a red dot is the thing to avoid, not quietness itself.
-- **Each brand still gets its own world.** The hue comes from the product or place (Same Day should have been ripe cherry red as a ramp, with leaf green as the partner), never from May11Leven's house colours.
+- **Minimal colour, always.** Graphic and UI frames stay neutral: off-white, near-black, one or two greys, tinted warm or cool to fit the brand.
+- **One accent with one meaning,** small: the station dot, the late payment, the tick. Never a flat field of accent colour.
+- **Colour enters through the world, not through fills:** a real photograph or render of the subject (blurred, lit, textured) carries the brand's colour. If a frame feels flat, add light, material or a real photo, not paint.
+- **No flat saturated backgrounds, no tinted tile grids, no colour for decoration.** If a colour can't name its meaning or its source in the real world, remove it.
+- **Measure, then look:** check the saturated share, then compare the frame side by side with a PXDX, Gärde or Axion frame before shipping.
+- **Each brand still gets its own world.** The neutrals and the one accent come from the product or place, never from May11Leven's house colours.
 - **If the client has guidelines, theirs win.** Use this rule only to choose where their colours go.

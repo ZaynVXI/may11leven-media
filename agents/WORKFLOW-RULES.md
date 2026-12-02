@@ -55,8 +55,8 @@ Before reviewing, read this file. In every review:
 3. If the work relied on a single tool or skill where others clearly fit (for example a 3D object not built in Blender, or a design never brought into Figma), remind Claude.
 4. Remind, don't rewrite: suggest, and leave the decision to Claude.
 
-## Colour: a quiet stage, one loud hero (Zayn: "your use of color is kinda boring")
-- One colour from the product or place takes a real area (15–35% of a graphic frame), built as a ramp of 3–5 steps, with one contrasting partner at 3–6%. At least one slide per carousel is mostly colour. Measure every frame. Full rule and data: `brand/learning/colour-mentors.md`.
+## Colour: minimal, from the world, never flat fills (Zayn, 2 Dec)
+- Graphic and UI frames stay neutral; one small accent with one meaning; colour enters only through real photos, renders and materials (PXDX NOA, Gärde MIOS, Axion). No flat saturated backgrounds or tinted tile grids. Compare side by side with a mentor frame before shipping. Full rule: `brand/learning/colour-mentors.md`.
 
 ## Each brand gets its own world (Zayn)
 - Never dress a client or concept brand in May11Leven's house colours and fonts. Build its world from its product, place and audience, or follow the client's own guidelines when they have them.

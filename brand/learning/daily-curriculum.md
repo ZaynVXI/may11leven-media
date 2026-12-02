@@ -40,7 +40,7 @@ Zayn: "Don't just learn colors, learn everything. You have all the sites to lear
 ### Layout and grid
 ### Colour and light
 - 2026-12-02: Gärde MIOS: UI pure greyscale; meaning by fill, outline and grey; all colour from a motion-blurred photo of the subject (speed = training). Colour as atmosphere.
-- 2026-12-02: Mentors give one colour a real area (15–35%); ours was under 1%. Ramps plus a partner hue. Quiet palettes work only when light and material tint every pixel (PXDX NOA). See colour-mentors.md.
+- 2026-12-02 (corrected): minimal colour. Neutral frames, one small accent with meaning; colour only through real photos, renders and materials. Flat colour fields were a mistake (Same Day v4, withdrawn).
 ### UI components and details
 - 2026-12-02: PXDX NOA builds every auth state from three parts (pill, round button, bracket tile). Axion Settle: neutral cards on a blurred photo, one accent with one meaning, dot-matrix numbers.
 ### UX patterns and flows
