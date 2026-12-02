@@ -12,7 +12,10 @@ import numpy as np
 from PIL import Image, ImageFilter
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLOP = [r"—", r"it's not .{1,40}, it's", r"not just", r"game.?changer", r"seamless", r"elevate", r"delve",
-        r"unleash", r"revolutioni[sz]e", r"journey", r"in today's", r"cutting.?edge", r"next.?level", r"\bvery\b", r"\breally\b"]
+        r"unleash", r"revolutioni[sz]e", r"journey", r"in today's", r"cutting.?edge", r"next.?level", r"\bvery\b", r"\breally\b",
+        r"\bunlock", r"\bempower", r"\bcrafted\b", r"\bcurated\b", r"\bbespoke\b", r"\bleverage\b",
+        r"\bstunning\b", r"\binnovative\b", r"\bpassionate\b", r"world.?class", r"\btransformative\b"]
+HUMAN_KEYS = ["person_and_moment","human_trace","idea_from","rule_broken","delight","remember_one_thing","any_studio_test","directions_discarded"]
 COUNTRIES = ["kenya","rwanda","nigeria","uganda","tanzania","ghana","africa","dubai","uae","lagos","nairobi","kigali"]
 MENTORS = ["brand/refs/pxdx-noa/noa-living-card.jpg","brand/refs/garde-mios/mios-planned-vs-completed.jpg","brand/refs/axion/settle-forecast.jpg"]
 
@@ -60,11 +63,23 @@ def main():
             if not v or v.startswith('<') or 'TODO' in v: fails.append(f'JOB.md: {k} is empty'); continue
             if v.lower().startswith('skipped:'):
                 if len(v) < 20: fails.append(f'JOB.md: {k} skipped without a real reason')
-                if k in ('humanizer','stop_slop','design_sweep','moodboard','mentor_refs','preflight','skills_scan','design_workflow'): fails.append(f'JOB.md: {k} can never be skipped')
+                if k in ('humanizer','stop_slop','design_sweep','moodboard','mentor_refs','preflight','skills_scan','design_workflow','human_touch'): fails.append(f'JOB.md: {k} can never be skipped')
                 continue
             for pth in re.findall(r'`([^`]+)`', v):
                 if not pth.startswith('http') and not os.path.exists(os.path.join(R, pth)) and not os.path.exists(os.path.join(d, pth)):
                     fails.append(f'JOB.md: {k} points to missing file {pth}')
+    hum = os.path.join(d, 'HUMAN.md')
+    if not os.path.exists(hum): fails.append('no HUMAN.md (copy brand/code/HUMAN_TEMPLATE.md): who it is for, the human trace, where the idea came from')
+    else:
+        got = {}
+        for line in open(hum):
+            m = re.match(r'- (\w+): (.*)', line.strip())
+            if m: got[m.group(1)] = m.group(2).strip()
+        for k in HUMAN_KEYS:
+            v = got.get(k, '')
+            if not v or v.startswith('<'): fails.append(f'HUMAN.md: {k} is empty')
+            elif len(v) < 30: fails.append(f'HUMAN.md: {k} is too thin to be specific ("{v}")')
+        if got.get('any_studio_test','').lower().startswith('yes'): fails.append('HUMAN.md: any_studio_test says another studio could have made it; redo it')
     print('SHIP GATE:', 'PASS' if not fails else 'FAIL')
     for x in fails: print(' -', x)
     print('Now open mentor_side_by_side.jpg and look: does ours sit next to theirs without looking louder, flatter or more generic?')

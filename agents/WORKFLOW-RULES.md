@@ -72,3 +72,14 @@ Before reviewing, read this file. In every review:
 - Never dress a client or concept brand in May11Leven's house colours and fonts. Build its world from its product, place and audience, or follow the client's own guidelines when they have them.
 - Write the brand world before any layout: palette (with where it comes from), type pair, materials, photo style. Check it against the last six products in brand/learning/hero-ledger.md; if the palette or type pair matches, rework it.
 - House style (May11Leven colours, logo, voice) stays only on our own studio frames, such as the closing card.
+
+## Human, never generic (Zayn, 2 Dec: "Everything we do should feel human not generic")
+Applies to everything: posts, reels, sites, apps, decks, captions, comment replies, emails and the research notes we write.
+- Start from a person and a moment, never from a template. Name who it is for and what is happening to them when they meet it.
+- Every piece carries one human trace: real material and light, a hand, real numbers that aren't round, someone's own words.
+- Take the idea from the world (streets, tools, receipts, signage, craft), not from design galleries. Galleries show the bar; they are not the source.
+- Break one convention on purpose, with a reason. Add one detail that rewards a close look.
+- Make at least three directions and keep one.
+- Words read like a person talking to one person: specific, uneven sentence length, no stock phrases. humanizer and stop-slop on every text.
+- Test: could another studio have posted this? If yes, it isn't done.
+- Enforced: every job folder has `HUMAN.md` (template `brand/code/HUMAN_TEMPLATE.md`, skill may11leven-human-touch). The ship gate fails a job without it, with a thin line in it, or with a "yes" to the any-studio test. It also blocks stock words (unlock, empower, crafted, curated, bespoke, leverage, stunning, innovative, passionate, world-class, transformative).

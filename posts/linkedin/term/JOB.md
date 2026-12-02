@@ -19,6 +19,7 @@
 ## 4. Writing
 - humanizer: `posts/linkedin/term/humanizer_notes.md`
 - stop_slop: `posts/linkedin/term/humanizer_notes.md` (score 41/50)
+- human_touch: `posts/linkedin/term/HUMAN.md`
 - copy_limits: yes; all headlines ≤8 words, labels ≤3, card lines ≤15
 
 ## 5. Checks
@@ -29,4 +30,4 @@
 - worldwide: caption leads with the universal problem (fees and fraud the week schools reopen); setting second; hashtags #Fintech #ProductDesign #Payments
 
 ## 6. Zayn
-- shown_to_zayn: 2 Dec, approved ("Ok"); caption since humanized and de-localised, reported to him
+- shown_to_zayn: 2 Dec, approved ("Ok"); caption since humanized and de-localised, reported to him; v2 (knit blur inside pages) approved ("Yes") and swapped into Buffer for Fri Dec 11

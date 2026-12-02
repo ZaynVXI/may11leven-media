@@ -20,6 +20,7 @@ Fill every line with evidence (a file path in this folder or the repo) or "skipp
 ## 4. Writing
 - humanizer: <path to humanizer pass notes (before and after)>
 - stop_slop: <path to stop-slop score and edits>
+- human_touch: <path to this job's HUMAN.md (never skipped)>
 - copy_limits: <labels ≤3 words, headlines ≤8, lines ≤15: checked yes/no and fixes>
 
 ## 5. Checks

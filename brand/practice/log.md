@@ -185,3 +185,8 @@ Matching reference: pxdx-laq/01-laq.jpg.
 - Next fix: model cushion crowns and welt seams (a cloth sim or a displaced subdivision), add a weave texture at real thread scale, and put the sofa in a lit Nairobi room plate (cement floor, a steel-frame window) before it can be a post. Then cut the 8 s social reel from reels.md (the profile sliding through the door).
 - 2026-12-02 Same Day v4: cherry ramp applied after Zayn's 'boring colour' note. s5 is the loud slide (88% cherry, reversed lockup with a dark green station dot), s3 on cherry wash, s6 cells in wash and blush.
 - 2026-12-02 Same Day v4 withdrawn: Zayn said the colours were all over the place. I had read 'colour share' without asking where the colour comes from. Mentors keep frames neutral and bring colour in through photos and materials. Rule rewritten; Buffer posts back on v3.
+
+## Human, never generic (Zayn: "Everything we do should feel human not generic")
+- Made may11leven-human-touch a required step: every job folder now has HUMAN.md (person and moment, human trace, idea source, rule broken, delight, the one thing remembered, any-studio test, directions dropped).
+- Ship gate fails a job with no HUMAN.md, a thin line, or a "yes" to the any-studio test; stock words (unlock, empower, crafted, curated, bespoke, leverage, stunning, innovative, passionate, world-class, transformative) now blocked.
+- Term LinkedIn retro-filled honestly and passes. Weakest lines: delight and rule broken are small; next jobs should push both further.
