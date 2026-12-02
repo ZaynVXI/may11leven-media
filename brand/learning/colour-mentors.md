@@ -71,5 +71,6 @@ The old rule (85% neutral, colour under 8%, accent on one dot) made our graphic 
 - **Add one contrasting partner at 3–6%:** the opposite side of the wheel (violet with green, orange with blue or magenta, teal with orange). It's what makes the main hue sing.
 - **Vary colour across the carousel.** At least one slide is mostly colour (a full-bleed hero slide); the rest are quieter. Never seven slides of the same grey.
 - **Measure every frame:** saturated share, main hue share and second hue share. A graphic slide under 10% saturated needs a reason written down.
+- **The quiet exception (PXDX NOA):** a product can stay almost colourless (about 1% saturated) and still feel rich, but only when every pixel is tinted by light and material: fog with a peach glow, brushed metal, pale wood, moss. NOA's frames average a tint (mean saturation 0.1–0.2); Same Day's flat slides were dead grey. Flat untinted grey with a red dot is the thing to avoid, not quietness itself.
 - **Each brand still gets its own world.** The hue comes from the product or place (Same Day should have been ripe cherry red as a ramp, with leaf green as the partner), never from May11Leven's house colours.
 - **If the client has guidelines, theirs win.** Use this rule only to choose where their colours go.
