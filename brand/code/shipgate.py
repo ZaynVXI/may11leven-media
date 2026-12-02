@@ -1,0 +1,57 @@
+"""Ship gate: run on every post folder before showing Zayn or scheduling.
+Fails on the mistakes we have already made once:
+  - flat saturated colour fields (Same Day v4)
+  - slop phrases and em dashes in captions and alt text
+  - country hashtags (worldwide rule)
+  - missing alt text or caption
+Also writes mentor_side_by_side.jpg: our slides next to PXDX, Gärde and Axion frames, for the eye check.
+Usage: python3 brand/code/shipgate.py <post_folder> [slide globs...]
+"""
+import sys, os, re, glob
+import numpy as np
+from PIL import Image, ImageFilter
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SLOP = [r"—", r"it's not .{1,40}, it's", r"not just", r"game.?changer", r"seamless", r"elevate", r"delve",
+        r"unleash", r"revolutioni[sz]e", r"journey", r"in today's", r"cutting.?edge", r"next.?level", r"\bvery\b", r"\breally\b"]
+COUNTRIES = ["kenya","rwanda","nigeria","uganda","tanzania","ghana","africa","dubai","uae","lagos","nairobi","kigali"]
+MENTORS = ["brand/refs/pxdx-noa/noa-living-card.jpg","brand/refs/garde-mios/mios-planned-vs-completed.jpg","brand/refs/axion/settle-forecast.jpg"]
+
+def flat_fill(path):
+    """share of the frame made of saturated blocks with almost no colour variation (paint, not photo)"""
+    im = np.asarray(Image.open(path).convert('RGB').resize((540, 675)), dtype=float)
+    hsv = np.asarray(Image.open(path).convert('RGB').resize((540, 675)).convert('HSV'), dtype=float)/255
+    B = 15; flat = 0; n = 0
+    for y in range(0, 675-B+1, B):
+        for x in range(0, 540-B+1, B):
+            blk = im[y:y+B, x:x+B]; h = hsv[y:y+B, x:x+B]
+            n += 1
+            if h[...,1].mean() > .35 and h[...,2].mean() > .25 and blk.std(axis=(0,1)).max() < 2.5: flat += 1
+    return 100*flat/n
+
+def main():
+    d = sys.argv[1]; globs = sys.argv[2:] or ['s*.jpg','p*.jpg']
+    files = sorted({f for g in globs for f in glob.glob(os.path.join(d, g)) if re.search(r'/(s|p)\d+[^/]*\.jpg$', f)})
+    fails = []
+    for f in files:
+        ff = flat_fill(f)
+        if ff > 12: fails.append(f'{os.path.basename(f)}: {ff:.0f}% flat saturated fill (limit 12). Bring colour in through photo or material.')
+    texts = [p for p in glob.glob(os.path.join(d, '*.txt')) if 'caption' in p or 'alt' in p]
+    if not texts: fails.append('no caption or alt text file')
+    for p in texts:
+        t = open(p).read()
+        for pat in SLOP:
+            for m in re.finditer(pat, t, re.I): fails.append(f'{os.path.basename(p)}: slop "{m.group(0)}"')
+        for c in COUNTRIES:
+            if re.search(r'#'+c+r'\b', t, re.I): fails.append(f'{os.path.basename(p)}: country hashtag #{c}')
+    if files:
+        ims = [Image.open(f).convert('RGB').resize((270, 338)) for f in files[:6]]
+        ms = [Image.open(os.path.join(R, m)).convert('RGB').resize((270, 338)) for m in MENTORS if os.path.exists(os.path.join(R, m))]
+        W = 280*max(len(ims), len(ms)); C = Image.new('RGB', (W, 700), '#222')
+        for i, im in enumerate(ims): C.paste(im, (i*280+5, 5))
+        for i, im in enumerate(ms): C.paste(im, (i*280+5, 355))
+        C.save(os.path.join(d, 'mentor_side_by_side.jpg'), quality=85)
+    print('SHIP GATE:', 'PASS' if not fails else 'FAIL')
+    for x in fails: print(' -', x)
+    print('Now open mentor_side_by_side.jpg and look: does ours sit next to theirs without looking louder, flatter or more generic?')
+    sys.exit(1 if fails else 0)
+main()

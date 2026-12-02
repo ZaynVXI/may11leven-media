@@ -1,6 +1,6 @@
-A school fees app will be tested on its worst day, not its best.
+A school fees app gets its real test the week schools reopen.
 
-In Kenya, reopening week is also fraud season. Parents get messages saying the school has changed its payment number. Some scammers already know the child's admission number and fee balance. The Central Bank of Kenya estimates more than KES 810 million was lost through mobile banking in 2024. And in January 2024, M-Pesa went down in the middle of the back-to-school rush.
+In Kenya, that week is also fraud season. Parents get messages saying the school has changed its payment number. Some scammers already know the child's admission number and fee balance. The Central Bank of Kenya estimates more than KES 810 million was lost through mobile banking in 2024. And in January 2024, M-Pesa went down in the middle of the back-to-school rush.
 
 So we designed Term, our concept school fees app, around the bad days. Inside:
 → A new paybill number appears: it pays only numbers checked against the school's bank letter
@@ -9,7 +9,7 @@ So we designed Term, our concept school fees app, around the bad days. Inside:
 → An emergency: locked money leaves early only with both parents and 48 hours
 → Five questions to ask anyone building your money app
 
-The rule behind it: money goes only to checked places, and nothing changes without asking.
+The rule behind it: Term pays only checked places and asks you before anything changes.
 
 This is concept work, not a client. Hill School and the paybill numbers are invented. Sources: K24 Digital, The Kenya Times, The Standard, Central Bank of Kenya (via The Standard), Safaricom.
 
@@ -17,4 +17,4 @@ We're May11Leven Labs, a design and technology studio. We build brands, websites
 
 Building a money app or a payment flow? Message us here or email hello@may11levenlabs.com.
 
-#Fintech #ProductDesign #Kenya
+#Fintech #ProductDesign #Payments

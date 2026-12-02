@@ -55,6 +55,11 @@ Before reviewing, read this file. In every review:
 3. If the work relied on a single tool or skill where others clearly fit (for example a 3D object not built in Blender, or a design never brought into Figma), remind Claude.
 4. Remind, don't rewrite: suggest, and leave the decision to Claude.
 
+## Ship gate (Zayn, 2 Dec: "it feels like we're moving backwards")
+- Before anything goes to Zayn or into Buffer: `python3 brand/code/shipgate.py <post_folder>` must PASS (no flat saturated fills, no slop phrases or em dashes, no country hashtags, caption and alt text present), and `mentor_side_by_side.jpg` must be opened and looked at next to PXDX, Gärde and Axion. Report the result in the message to Zayn.
+- Never change the visuals of a scheduled post without showing Zayn first. Caption and hashtag fixes can be reported afterwards.
+- Every new rule gets a check in the gate when it can be measured, so a lesson can't be forgotten.
+
 ## Worldwide, relatable work (Zayn, 2 Dec)
 - May11Leven is a worldwide company. Concepts and photos must feel relatable anywhere: lead with the universal problem, rotate settings across continents, keep country hashtags only when the post is truly about that place.
 - Photos are atmosphere, not postcards: light, motion, material and close detail, chosen and treated like the mentors (Axion blur, Gärde motion, PXDX built sets). Rules: `brand/learning/photography-direction.md`.
