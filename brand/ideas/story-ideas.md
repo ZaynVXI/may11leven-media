@@ -17,3 +17,11 @@ Ideas from the evening study. Never scheduled from here; each needs Zayn's appro
 - **Frame text:** "11.6 nights. That's how long the average guest now stays in Mauritius. Your website was built for a weekend. Reply 11 for a free long-stay homepage idea."
 - **Sells:** 02 website design (long-stay booking page with weekly rates), with 05 AI automation (WhatsApp concierge) as the second service.
 - **Look:** the number is the hero in Archivo condensed on Bone; under it a row of twelve small squares, eleven full and one at 60%, Lake accent; one source line. No photo.
+
+## A $200M Marriott is going up in Jinja
+
+- **Point:** construction has started on a five-star Marriott in Jinja, valued at US$200 million. Every independent lodge and rafting outfit on that stretch of the Nile now has a few years to become bookable directly, before a global website arrives next door.
+- **Source:** Daily Monitor, republished by ATTA, 1 Dec 2026 (https://atta.travel/resource/construction-starts-on-200m-marriott-hotel-in-jinja.html): "$200 million (Shs740 billion)", developer MMP Group. **Status: not yet checked at the original source.** Open the Daily Monitor article before making frames.
+- **Frame text:** "$200M. A Marriott is being built in Jinja. The lodge next door needs a website that books. Reply 11 for a free homepage idea."
+- **Sells:** 02 website design (booking-first phone homepage), with 05 AI automation (WhatsApp booking for room, rafting and transfer) as the second service.
+- **Look:** the "quiet" rule: $200M in 20 px Plex Mono centred on Ink as the only words on frame 1; frame 2 carries the ask on Bone with the Lake accent.
