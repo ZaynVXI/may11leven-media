@@ -117,3 +117,10 @@ Installed and inspected (sources and licences in each `brand/tools/<name>/SOURCE
 - **Hairline** (MIT): hairline-adopt and hairline-create, for isometric line figures that react to the cursor. Fits our line-and-construction look.
 - **21st MCP** (ISC): plugin installed; it needs a free API key that Zayn sets himself. Until then, 21st components install through the shadcn CLI.
 - **Unslop** (CC BY 4.0): runs on every website or app screen before it ships, next to the anti-slop gate. It finds AI-looking UI and rebuilds each screen in 9 steps.
+
+## Saving usage credits (Zayn, 3 Dec)
+- One chat per job. Long chats re-send their whole history on every message, so the cost climbs once a chat gets long.
+- Opus plans and judges; Sonnet builds; Haiku runs errands. Routine work does not need Opus.
+- Replies stay short: no recaps or filler. Read only what a step needs (crop screenshots, use `head` and `grep`, never dump whole files).
+- No "token saver" skills (Caveman and similar): independent tests found about 8.5% savings, not 65%, and the skill adds 1 to 1.5k tokens of rules to every turn.
+- No keep-warm cache pinger: it spends credits while you're away, and Zayn often steps away for hours.
