@@ -274,3 +274,14 @@ Instagram queue, next tiles in order: Term reel (Thu, 03 apps), Same Day carouse
 - Dark/light balance: the two Try to break it tiles (Dec 8 and Dec 10) are both night scenes and sit next to each other in the grid. Flag.
 - Service rotation: 06 twice in a row and the same concept twice, then 01 twice across the run. 02 web, 04 packaging and 3D, 05 automation and 07 social have no tile in the queue. Flag.
 - Suggestion for Zayn (not done, needs his approval): put a light web or 3D tile between Dec 8 and Dec 10, for example Ikiyaga (web) or, once it reaches 4/5 on every score, Sebule (web and 3D).
+
+## Better Off Studio (rotation)
+Today's rotation went to Better Off; the full note is in `brand/learning/betteroff.md` ("Their own site: the business model is the headline"). Measured: #E5E7DF / #1E1E1E / #949690, PP Neue Montreal plus Founders Grotesk X-Condensed at 456 px. Try this week: hero = what you get + how it's packaged + one promise we keep, and the action word at display size.
+
+## Feed check (Thu, Buffer "My organization", read only; Metricool not pulled after three 403s in a row)
+Queued Instagram tiles, in order: Same Day carousel (light: the stamped sack on concrete), Try to break it carousel (dark: receipt printer at night), Try to break it reel (cover at 1 s, dark), Same Day reel (cover at 23 s, dark green).
+- **Clean covers and one focal point:** yes on both carousels (one sack, one printer). The reel covers are frame grabs; check that the 1 s and 23 s frames are single-object frames before they go out.
+- **Dark/light balance:** light, then three dark in a row. Flag: the run ends dark-heavy.
+- **Loud tiles:** none louder than the others; fine.
+- **Service rotation:** flag. Four tiles, two projects, two services (01 brand, 06 AI agents), each shown twice back to back (carousel, then reel). Nothing for web, apps, packaging and 3D, automation or social in the next nine. Suggest a light web or app tile (Ikiyaga or Sebule once it has a room plate) between the two Try to break it posts, after approval.
+- Also queued: Facebook (Same Day) and LinkedIn (Term, Same Day document). Only 4 Instagram tiles are queued, so the "next 9" can't be checked in full.

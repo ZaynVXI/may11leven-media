@@ -115,3 +115,18 @@ Refs: `brand/refs/pxdx-laq/01-laq.jpg` (dribbble.com/shots/24568195, "LAQ Furnit
 - **Motion:** not shown (a still). The tool rail implies drag, scale and rotate on the 3D object.
 - **Caption and workflow:** not available from here. The room and the products look AI-generated; we learn the structure only.
 - **The one move we transform:** put the real size on the product, where the eye already is, and turn it into an answer. PXDX shows three numbers; we draw the piece at true scale inside the buyer's own door and say how many centimetres are left. Built as Sebule (brand/practice/wed-sebule-*.jpg).
+
+## SAMUR.AI, AI Assistant Builder: what the agent knows, drawn as a wired canvas
+Refs: `brand/refs/pxdx-samur-ai/01.jpg` (dribbble.com/shots/26839117, "SAMUR.AI - AI Assistant Builder"; image from the profile page on cdn.dribbble.com, avatars pixelated on our copy). It is still the newest shot on dribbble.com/PXDX (23 shots listed, none newer). The shot page answers our workspace with an empty 202 challenge, which we leave alone, so we haven't read the caption or tags. Web searches for @pxdx.baddies and new PXDX projects returned nothing of theirs. `brand/refs/pxdx-dribbble/podcast-sidebar.jpg` is a second frame that came from the same profile page: a desktop podcast sidebar shown expanded and collapsed side by side.
+- **Product idea and problem:** a business sets up an AI assistant (here "Tensei, Sales Manager" for a custom motorcycle shop) without code. The hard part of that job is invisible: what the assistant has been given to learn from. SAMUR.AI makes it a picture.
+- **Structure (one frame):** an icon rail on the left; a dot-grid canvas in the middle where sources sit as cards (a video stack, files tagged jpg, pdf and xlsx, a "NOTE - Our writing style" card, a website link, a Platform X link), each wired to the role card by dashed connectors with round handles; a floating tool bar at the bottom (select, frame, node, pen, arrow, +); and a right panel of four tiles (Knowledge, Efficiency, Tasks 4, Messages 28) above a large card with a dot-matrix "SAMUR.AI" wordmark, the samurai figure, "Training 76%" and a "Train Samur.ai" button.
+- **UI details (checked against ui-details.md):**
+  - Detail 1 holds: nested radii on the source tiles and the tool bar's selected tile.
+  - Detail 6 holds: "pdf", "link" and "jpg" sit as small pills inside each file tile.
+  - Detail 10 breaks: the connectors are dashed, but nothing they join is empty. On our side, dashed stays for empty slots only.
+  - Detail 4: two orange-red pills ("Samur.ai Core", "AI") are the only saturated colour, used as one hue at two strengths. Red count badges (4, 28) carry the same hue.
+  - Weak spot: "Training 76%" and "Knowledge 76%" have no denominator. They read as progress, but nobody can say what the 24% is.
+- **Motion:** none (a still). The tool bar and handles say you can drag sources onto the canvas and wire them.
+- **Caption and workflow:** not readable from here. The figure, photos and room are probably AI-made. As always, we learn the structure and leave the imagery.
+- **How they train Claude / their workflow:** not shared on this shot.
+- **The one move we transform:** show the agent as the sources it answers from, wired to its job. Our version adds what theirs leaves out. Every source says what it answers and when it last synced, a second lane shows what the agent will never answer and ends at a named person, and the score is a count with its denominator: "41 / 50 test questions answered from a source, 9 went to Aline, none made up." Built as Ikaze desk (`brand/practice/thu-ikaze-*.jpg`, side by side in `thu-ikaze-vs-pxdx.jpg`).

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Ikaze desk: front desk agent</title>
+<style>
+@font-face{font-family:"Host";src:url("../../../fonts/library/hostgrotesk/HostGrotesk[wght].ttf") format("truetype");font-weight:300 800}
+@font-face{font-family:"GMono";src:url("../../../fonts/library/geistmono/GeistMono[wght].ttf") format("truetype");font-weight:100 900}
+:root{
+  --ash:#ECEAE4;--paper:#F6F5F1;--ink:#161614;--mute:#5E5B54;--line:#CBC6BB;--clay:#9E3A22;--clay-wash:#F3E4DE;
+  --ease:cubic-bezier(.22,1,.36,1);--dur:.24s;
+}
+@media (prefers-reduced-motion:reduce){:root{--dur:0s}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;background:var(--ash);color:var(--ink);font:400 14px/1.45 Host,sans-serif;overflow:hidden;font-variant-numeric:tabular-nums}
+.mono{font-family:GMono,monospace;font-size:11px;letter-spacing:.03em;text-transform:uppercase;color:var(--mute)}
+header{height:56px;display:grid;grid-template-columns:320px 1fr 360px;align-items:center;border-bottom:1px solid var(--line)}
+header>div{padding:0 24px;display:flex;align-items:center;gap:16px}
+.brand{font-weight:600;font-size:16px;letter-spacing:-.01em}
+.live{display:inline-flex;align-items:center;gap:8px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.tag{border:1px solid var(--line);border-radius:4px;padding:3px 6px}
+header .end{justify-content:flex-end}
+main{display:grid;grid-template-columns:320px 1fr 360px;height:844px}
+.col{padding:24px;display:flex;flex-direction:column}
+.l{border-right:1px solid var(--line)}
+.r{border-left:1px solid var(--line);background:var(--paper)}
+h1{font-size:28px;font-weight:500;letter-spacing:-.015em;line-height:1.1;margin:10px 0 10px}
+.lede{color:var(--mute);max-width:260px;text-wrap:pretty}
+.score{margin-top:auto}
+.num{font-size:112px;font-weight:400;letter-spacing:-.035em;line-height:.9}
+.num small{font-size:40px;color:var(--mute);letter-spacing:-.02em}
+.score p{margin-top:12px;max-width:250px;text-wrap:pretty}
+.ticks{display:grid;grid-template-columns:repeat(25,8px);gap:3px;margin:20px 0 12px}
+.ticks i{height:8px;background:var(--ink)}
+.ticks i.h{background:transparent;box-shadow:inset 0 0 0 1.5px var(--clay)}
+.key{display:flex;gap:16px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key b{width:8px;height:8px;background:var(--ink);display:inline-block}
+.key b.h{background:none;box-shadow:inset 0 0 0 1.5px var(--clay)}
+.again{color:var(--ink);border:1px solid #86817A;border-radius:4px;padding:3px 6px;margin:-4px 0}
+.run{align-items:center;margin-top:24px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between}
+/* canvas */
+.canvas{position:relative;background-image:radial-gradient(#C3BEB2 1px,transparent 1px);background-size:24px 24px;background-position:12px 12px}
+.lanes{position:absolute;top:24px;left:24px;right:24px;display:grid;grid-template-columns:240px 1fr 240px}
+.lanes span:nth-child(2){text-align:center}.lanes span:nth-child(3){text-align:right}
+.node{position:absolute;width:240px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 14px;transition:border-color var(--dur) var(--ease),background var(--dur) var(--ease)}
+.node .top{display:flex;justify-content:space-between}
+.node h3{font-size:15px;font-weight:500;margin:6px 0 4px;letter-spacing:-.005em}
+.node p{color:var(--mute);font-size:13px;line-height:1.4}
+.node.on{border-color:var(--ink);background:#fff}
+.agent{width:216px;background:var(--ink);color:var(--ash);border-color:var(--ink);padding:16px}
+.agent .mono{color:#B4AFA4}.agent p{color:#C9C5BB}
+.agent h3{font-size:18px}
+.never{background:var(--clay-wash);border:1.5px solid var(--clay)}
+.never .mono.c{color:var(--clay)}
+.never p{color:#4A2116}
+.person{display:flex;gap:12px;align-items:center}
+.ini{width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--ash);display:grid;place-items:center;font-weight:500;font-size:13px;flex:none}
+svg.w{position:absolute;inset:0;overflow:visible}
+svg.w path{fill:none;stroke:var(--ink);stroke-width:1}
+svg.w path.c{stroke:var(--clay);stroke-width:1.5}
+svg.w circle{fill:var(--ink)}svg.w circle.c{fill:var(--clay)}
+/* test */
+.thread{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.g{align-self:flex-end;max-width:240px;background:var(--ash);border-radius:10px 10px 2px 10px;padding:10px 12px}
+.a{max-width:290px;background:#fff;border:1px solid var(--line);border-radius:10px 10px 10px 2px;padding:10px 12px;cursor:default;transition:border-color var(--dur) var(--ease)}
+.a:hover,.a:focus{border-color:var(--ink);outline:none}
+.a .who{display:flex;justify-content:space-between;margin-bottom:4px}
+.a.hand{border-color:var(--clay);background:var(--clay-wash)}
+.a.hand .hd{color:var(--clay);border-color:var(--clay)}
+.src{margin-top:8px;display:inline-block;border:1px solid var(--line);border-radius:4px;padding:2px 6px}
+.ask{margin-top:auto;display:flex;align-items:center;gap:8px;border:1px solid #86817A;border-radius:10px;padding:6px 6px 6px 14px;background:#fff}
+.ask>span:first-child{flex:1;color:var(--mute)}
+.send{background:var(--ink);color:var(--ash);border-radius:6px;padding:8px 12px;font-weight:500;font-size:13px}
+.foot{margin-top:12px;color:var(--mute);font-size:12px}
+</style></head><body>
+<header>
+  <div><span class="brand">Ikaze desk</span><span class="mono">Concept</span></div>
+  <div><span class="mono">Agents / Ibirunga House / Front desk</span></div>
+  <div class="end"><span class="live mono"><i></i>Live on WhatsApp</span><span class="mono">Kinigi 9:42 am</span></div>
+</header>
+<main>
+<section class="col l" aria-label="Agent summary">
+  <span class="mono">Front desk · WhatsApp</span>
+  <h1>Answers the easy questions. Hands the rest to Aline.</h1>
+  <p class="lede">English, French and Kinyarwanda, 6 am to 10 pm. Every reply names its source.</p>
+  <div class="score">
+    <div class="num" aria-label="41 of 50">41<small> / 50</small></div>
+    <p>test questions answered from a source. 9 went to Aline. None made up.</p>
+    <div class="ticks" aria-hidden="true" id="t"></div>
+    <div class="key mono"><span><b></b>Answered</span><span><b class="h"></b>Handed to a person</span></div>
+    <div class="run mono"><span>Last test run 9:40 am</span><span class="again">Run again</span></div>
+  </div>
+</section>
+
+<section class="canvas" aria-label="What the agent knows">
+  <div class="lanes mono"><span>Sources · 4</span><span>Agent</span><span>Goes to a person</span></div>
+  <svg class="w" width="760" height="844" aria-hidden="true">
+    <path d="M264 132 H300 M264 300 H300 M264 468 H300 M264 636 H300 M300 132 V636 M300 408 H316"/>
+    <circle cx="264" cy="132" r="2.5"/><circle cx="264" cy="300" r="2.5"/><circle cx="264" cy="468" r="2.5"/><circle cx="264" cy="636" r="2.5"/>
+    <path class="c" d="M532 408 H612 M612 300 V672"/>
+    <circle class="c" cx="532" cy="408" r="3"/>
+  </svg>
+
+  <div class="node" id="n-rates" style="left:24px;top:84px"><div class="top"><span class="mono">PDF</span><span class="mono">Synced 2 days ago</span></div><h3>Room rates 2026</h3><p>Prices per night, what breakfast includes, the child rate.</p></div>
+  <div class="node" id="n-rules" style="left:24px;top:252px"><div class="top"><span class="mono">Note</span><span class="mono">Edited today</span></div><h3>House rules</h3><p>Check-in from 2 pm, out by 10 am. Bags kept at reception.</p></div>
+  <div class="node" id="n-transfer" style="left:24px;top:420px"><div class="top"><span class="mono">Sheet</span><span class="mono">Synced 3 h ago</span></div><h3>Transfers</h3><p>Kigali to Kinigi, about 2 h 30 by road. Pick-up times.</p></div>
+  <div class="node" id="n-site" style="left:24px;top:588px"><div class="top"><span class="mono">Link</span><span class="mono">Synced 3 h ago</span></div><h3>ibirunga.house/rooms</h3><p>Room photos and sizes. Read only.</p></div>
+
+  <div class="node agent" style="left:316px;top:360px"><span class="mono">Agent · automated</span><h3>Front desk</h3><p>Signs every reply "Ikaze desk".</p></div>
+
+  <div class="node never" id="n-never" style="left:496px;top:216px;width:240px"><span class="mono c">Never answers</span><h3>Gorilla permit price and dates</h3><p>Set by the park and it changes. Sends the RDB booking page; Aline confirms the price.</p></div>
+  <div class="node never" style="left:496px;top:468px;width:240px"><span class="mono c">Never answers</span><h3>Refunds and payments</h3><p>Anything about money already paid.</p></div>
+  <div class="node person" style="left:496px;top:616px;width:240px"><div class="ini" aria-hidden="true">AM</div><div><h3 style="margin:0">Aline M.</h3><p>Front desk, replies within 15 min, 7 am to 9 pm. Outside those hours the agent says when she's back.</p></div></div>
+</section>
+
+<section class="col r" aria-label="Test the agent">
+  <span class="mono">Test · as a guest</span>
+  <div class="thread">
+    <div class="g">What time is check-in?</div>
+    <div class="a" tabindex="0" data-src="n-rules"><div class="who"><span class="mono">Ikaze desk · automated</span></div>From 2 pm. Arriving early? We keep your bags at reception.<br><span class="src mono">From House rules</span></div>
+    <div class="g">How much is a gorilla permit for the 14th?</div>
+    <div class="a hand" tabindex="0" data-src="n-never"><div class="who"><span class="mono">Ikaze desk · automated</span></div>The park sets permit prices and they change, so I won't guess. Aline will confirm today's price and the 14th. Here is the RDB booking page.<br><span class="src mono hd">Handed to Aline · 9:41 am</span></div>
+    <div class="g">How long is the drive from Kigali?</div>
+    <div class="a" tabindex="0" data-src="n-transfer"><div class="who"><span class="mono">Ikaze desk · automated</span></div>About 2 h 30 by road. We can pick you up at 8 am or 1 pm.<br><span class="src mono">From Transfers</span></div>
+  </div>
+  <div class="ask"><span>Ask a test question</span><span class="send">Send</span></div>
+  <p class="foot">Guests see "automated" on every agent reply.</p>
+</section>
+</main>
+<script>
+const t=document.getElementById('t');for(let i=0;i<50;i++){const e=document.createElement('i');if(i>=41)e.className='h';t.appendChild(e)}
+document.querySelectorAll('.a').forEach(a=>{const n=document.getElementById(a.dataset.src);const on=()=>n.classList.add('on'),off=()=>n.classList.remove('on');a.addEventListener('mouseenter',on);a.addEventListener('mouseleave',off);a.addEventListener('focus',on);a.addEventListener('blur',off)});
+document.getElementById('n-rules').classList.add('on');
+</script>
+</body></html>

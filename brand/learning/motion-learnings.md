@@ -57,3 +57,8 @@ This works with the 19 Nov correction above: length still follows the content, s
 ## Add to the skill: values swap inside a sentence (PXDX widgets)
 - When a reading changes, only the lit value moves: the old value fades out in the first 40% of the duration and rises 16 px; the new one starts at 35% and settles from 16 px below. One ease (cubic-bezier(.22,1,.36,1)), 600 ms, never a full crossfade where two numbers sit on top of each other.
 - Change one thing at a time, 0.4 s apart (number, then the sentence value, then the advice line), and loop by playing the same order back, so the seam is invisible. Built in brand/code/practice/mita-widgets/after.html (render(t) is deterministic, captured with capture.py).
+
+## Add to the skill: the agent is drawn as what it knows (PXDX SAMUR.AI)
+- Any AI agent or automation piece (services 05 and 06) gets one canvas frame before any chat frame. Sources sit in a left lane, the agent sits in the middle, and the people it hands to sit in a right lane. Wires are orthogonal on the grid, solid, 1 px. Dashed is never used for a live link.
+- Every source card carries three things: type, name, and "answers: ..." in one line, plus when it last synced. A "never answers" card is solid, in the one warm colour, and its wire ends at a named person with their hours.
+- No bare training percentage. The score is a count over a test set (answered / handed over / made up). In motion, the test run is the reel: each question lights the source it was answered from (0.24 s, cubic-bezier(.22,1,.36,1)), and hand-offs travel the warm wire to the person. Reduced motion shows the final state.

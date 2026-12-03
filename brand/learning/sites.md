@@ -137,3 +137,8 @@ Rule: a mockup only *presents* our work. The screens, packaging and type are alw
 - **kalyp.so/72pt/** (a case page written as "Some decisions" plus a "Details" list; the model for our case notes).
 - **rebrand.gallery** (rebrand summaries with credits, year, intro film chapters and free shots; reachable from the workspace when wearemotto.com and behance.net are not).
 - Reachable today from the workspace: minimal.gallery and godly.website (both in a browser), dribbble.com/PXDX profile, kalyp.so. Blocked: siteinspire.com (bot checkpoint, left alone), land-book.com, behance.net, wearemotto.com, tympanus.net.
+
+- **chandebootcamp.com** (Site of the Day; a design retreat site: live Hanoi clock in the bar, bracket labels, a pixel-tile field as nature. Reachable from the workspace).
+- **agrumeafarm.it** (Site of the Day; a preserves range on one turning stage. Reachable from the workspace).
+- **betteroff.studio** (the studio's own site: business model as the headline, 456 px action word. Reachable from the workspace, unlike wearemotto.com).
+- Reachable from the workspace today: chandebootcamp.com, agrumeafarm.it, eraresidence.com, betteroff.studio, dribbble.com/PXDX. Blocked: wearemotto.com (403). Gallery fetches were refused at the permission step.

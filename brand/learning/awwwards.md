@@ -15,7 +15,7 @@ description: The living Awwwards file. Who won recently, what the winners do, an
 
 ## Current rules (read before every site, app or identity job)
 1. **Design the sale, not just the look.** Floema's principle: "sales can, and should, be designed". Catalogue and checkout are one product-first system, and the brand, catalogue and site are designed together. For our hotel and product clients, the site must take the booking, order or enquiry itself.
-2. **Give each product a real 3D or real photo, and let people configure it.** Floema has a web-optimised 3D model for each of its 230 products, and orders go straight to the client's CRM. For our packaging and 3D service, offer the Blender model as a web-ready asset, not just a render.
+2. **Give each product a real 3D or real photo, and let people configure it.** Floema has a web-optimised 3D model for each of its 230 products, and orders go straight to the client's CRM. For our packaging and 3D service, offer the Blender model as a web-ready asset, not just a render. Agrumea Farm shows the whole range at once: every jar on one turning stage, one label system, scroll turns the wheel. For a packaging client, render the full range on one plinth before any single hero.
 3. **Time and season as interaction.** Floema's header changes with the seasons, from snow to full greenery, and its film was shot over a whole year. For After hours and Kusi, use day and night, high and low season, the same idea in our own world.
 4. **Proof through material, not slogans, and say what the number is not.** Floema puts sustainability last and quiet, shown through materials and everyday use, not loud claims. The same goes for our safety and trust claims: show the mechanism (the slip, the source, the receipt). 197 Historias Ilustradas names itself after a number and says on its own page that 197 is the count of approved complaints, not the total of the disappeared. Every headline figure we use gets its source and its limit beside it (median not typical, concept not client, "about"). La boite à slides (23 Nov) does it as a promise you can check: "0 retard sur +8 000 projets", "96% de stabilité de l'enveloppe budgétaire". Our figures carry their denominator and their period, or they come off.
 5. **Personality can be honest about machines.** Büro's site has a navigation "böt" that says it isn't AI: it's "a human pretending to think like a machine". For our AI agent work, label clearly what's automated and what isn't; a wink is fine, pretending is not.
@@ -24,11 +24,40 @@ description: The living Awwwards file. Who won recently, what the winners do, an
 8. **One real object carries the whole story** (Better Off, MotiveOne, nominated). A 3D model of the client's real place stays on screen while the copy changes, and each service appears as a layer on it (lines, cutaway). Pair it with proof cards (step counter, mono label, giant light numeral, a source line) and a search that is never empty. Full study: `brand/learning/betteroff.md`.
 9. **One motion vocabulary per product.** Both of today's winners use one ease, one duration and one reveal for everything (expo.out, 1.1 s, a 14 to 16% rise), and keep WebGL for one hero moment, loaded only when near and paused off screen. Write it as tokens before any screen (--ease, --dur, --rise) and use the same values in the reel cut, so site, app and post move the same way. Reduced motion is part of the token set, not a patch.
 10. **The award look is not the audit.** A teardown of Polpharma's winning build found 35 of 36 images without alt text, "Get in touch" buttons a keyboard can't reach, reduced motion ignored in most scroll scenes, two scroll videos (5.6 MB and 6.6 MB) loading at once, and debug code and a 364 KB source map left in production (animorio.com). It still won. Ours ship with alt text, keyboard reach, reduced motion, lazy media and no debug files, checked before the handover, and we keep their good habit: a cheaper fallback (CSS shapes) when the frame rate drops below 30.
-11. **Say what you sell on the headline, in labels.** Two26 Studio (24 Nov) puts "Independent studio", "Branding & design" and "No funny business" as small pills on the headline itself, so the service and the tone land in one glance. Ours: two or three Plex Mono labels on the first headline of every site and case study, square to the grid; the paragraph that explains the service is cut.
+11. **Say what you sell on the headline, in labels.** Two26 Studio (24 Nov) puts "Independent studio", "Branding & design" and "No funny business" as small pills on the headline itself, so the service and the tone land in one glance. Ours: two or three Plex Mono labels on the first headline of every site and case study, square to the grid; the paragraph that explains the service is cut. Chande Bootcamp keeps the hard facts fixed in the frame (place, dates, the live local clock in the bar). For event, hotel and place sites, the where and when never scroll away.
 
 ## Log (newest first)
 
-### Note on today's picks
+### Note on these picks
+Searches for "Awwwards Site of the Day December 2026" returned only awwwards.com listing pages with no names, so the picks come from the newest names in our own sweep notes (design-sweep.md: Casa Momo, Daddy Yankee, Chande Bootcamp, SANTAL, Agrumea Farm). No write-up could be found for any of them, so both sites were opened live in a browser from the workspace (desktop, scrolled, fonts and colours read from computed styles). Chande's page carries the Awwwards "Site of the Day" ribbon; Agrumea's award comes from our earlier snippets only. Casa Momo (2 Dec) and Daddy Yankee (1 Dec) are still open for the next run.
+
+### Chande Bootcamp 2026 (Kaixa, Phap and lumen studio): Site of the Day, 30 Nov 2026 (date from our earlier snippets; ribbon seen on the live site)
+- **Site:** chandebootcamp.com, the yearly retreat of Mingg Patreon, a UI/UX community in Vietnam (2 to 4 October, Ke Retreat, Hanoi).
+- **Problem:** sell a three-day retreat for 40-odd designers who may not know each other ("I almost backed out", says one quote), and find partners, while the theme is slowing down "amid the relentless (rise of AI)".
+- **Idea:** stillness drawn as nature and pixels. A field of bevelled green tiles stands in for grass and leaves, between real film photos from the forest.
+- **Three design decisions:**
+  1. The bar holds the place's live clock ("Hanoi 19:53 GMT+7") next to the name, and the dates and venue repeat in a fixed side column, so the facts never scroll away.
+  2. Brackets and parentheses carry the voice: "[ CHANDE SEASON 01 ]", "SHOW (THE LOVE)", "(RISE OF AI)". Small pill icons sit inside the headline lines.
+  3. The agenda is a timed list (D-1, 12-20, Kick-off, Workshop-001...). The roles section is a plain list that includes "Planter" and "Gamer" next to "Art director", which says who belongs better than a paragraph would.
+- **Interactions:** a video recap, tab-like coloured nav blocks (Gallery, About), tile fields that fill as you scroll.
+- **Type and colour (measured):** Phudu 700 condensed caps at 60 to 80 px for display, Geist Mono 10.5 to 12 px for labels, Google Sans Flex for one display line. Lime #68F12B, greens #245535 and #236C3C, ink #0E1813 and #112020, cream #F5F0E3, grey #838B89.
+- **Fits:** 02 web and 07 social (events, retreats, tourism launches).
+- **Rule for us:** an event or place site keeps its hard facts (where, when, the local time) fixed in the frame while the story scrolls.
+
+### Agrumea Farm (Studio K95): Site of the Day, with Product Honors (from our earlier snippets; date not confirmed)
+- **Site:** agrumeafarm.it, Sicilian marmalades, pestos and preserves; IT/EN.
+- **Problem:** a farm with a dozen products has to feel like one family and still let each jar be chosen.
+- **Idea:** the range turns on one stage. Every jar orbits a burgundy disc, with "WE GROW · WE PRESERVE" running round the circle, and scroll turns the wheel.
+- **Three design decisions:**
+  1. The whole page is one screen tall (scrollHeight 900); scroll drives the carousel, so the range is the page.
+  2. Each label has its own colour and pattern, but one serif lockup and one label layout hold them together. The variety lives in the product, the system in the type.
+  3. The logo sits centred at the top, with only a language toggle and a Menu pill around it. Nothing else competes with the jars.
+- **Interactions:** scroll-driven rotation with depth of field (the jars at the back blur), ten canvas layers.
+- **Type and colour (measured):** Ivy Style Sans and Ivy Mode (commercial); burgundy #762530, cream #FDF3EB, orange #E94E1B.
+- **Fits:** 04 packaging and 3D, and 02 web.
+- **Rule for us:** show a product range as one family on one stage before any single hero; the label system is the brand.
+
+### Note on the Two26 and La boite à slides picks
 No Site of the Day after 25 Nov could be confirmed from search snippets (the index lags, and the one new name, "Chande Bootcamp 2026" by Kaixa_design, Phap and lumen___studio, came from an X post we couldn't open and with no date). So the two picks are the newest winners already on our list but never studied: Two26 Studio (24 Nov) and La boite à slides (23 Nov). Both sites were opened live in a browser from the workspace and scrolled; the award and dates come from our earlier snippets, not from awwwards.com.
 
 ### Two26 Studio (ZzStudio): Site of the Day, 24 Nov 2026

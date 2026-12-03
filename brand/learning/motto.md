@@ -66,3 +66,12 @@ Source: rebrand.gallery/rebrand/docker (credits Motto, Software, 2026; we read i
   - **Materials:** none needed. A flat symbol, a blur, a field.
 - **The move we transform:** build the mark from the product's own unit, the thing customers buy or count (a container for Docker; for us a booking slip, a meter token, a seat, a door). For Sebule's identity: the "S" drawn from a door outline, the same outline the fit checker uses, so the brand and the tool are one shape.
 
+## Sunnystep: a comfort product reframed as a feeling (rebrand)
+Source: wearemotto.com/portfolio/sunnystep, read through a research errand, because wearemotto.com answers our workspace with a 403. Facts were cross-checked on casestudies.com (Sunnystep refreshes its brand across 12 retail locations with Motto). No date is shown on either page, so we can't confirm this is their newest project, only that we hadn't studied it.
+- **What they did:** a rebrand for Sunnystep, a Singapore direct-to-consumer footwear brand with 12 stores that plans to expand abroad. Scope: strategy, verbal identity, visual identity, art direction, vision boards and guidelines.
+- **Why it works:**
+  - **Idea:** the category sells comfort and technology, so every brand sounds alike. Motto's "Idea Worth Rallying Around" is "Joy of Movement", and the tagline is "Walk on the Bright Side". The product (science-backed comfort shoes) becomes the feeling it gives. The founder's own recovery story is the proof behind it.
+  - **Colour:** black and white plus one named colour, "Sunkissed Orange", with soft gradients. The named colour carries the tagline: bright side, sun.
+  - **Type and layout:** not stated on the pages we could read.
+  - **How they present a brand:** a manifesto and verbal guidelines first, then photography of movement (dynamic angles, urban and natural settings) and product detail shots. The words come before the look.
+- **The move we transform:** name the one accent after the brand's own idea, and let it be the only colour. On a black-and-white system the named colour becomes a promise, not decoration. For Ikaze desk today the one colour is "imigongo clay" (#9E3A22, from the black, white and red-brown of Rwandan imigongo panels), and it means only one thing: this goes to a person. For a client, the colour name goes in the guidelines with the reason, the same way "Sunkissed Orange" does.

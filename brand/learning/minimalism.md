@@ -50,3 +50,6 @@ One principle per study session. Each one is a rule we can check on a frame, not
    - Check: list every font size on the page. If there are more than three (four with a display numeral), merge the closest two.
    - Ours: Sebule's product page uses 44 px for the name, 16 px for sentences and 12 px mono for every measurement; the big "4 cm" answer reuses the 44 px step instead of adding a fourth size.
 
+13. **Give the accent a job, then a name.** Motto's Sunnystep runs on black and white plus one colour called "Sunkissed Orange", named for the brand's idea. Better Off's own site has no accent at all, so its work images bring all the colour. When a frame has one colour, it should mean one thing, and the name should say why it's there.
+   - Check: point at every use of the accent on the page. If any two uses mean different things (a link, a status, a decoration), take the colour off all but one.
+   - Ours: Ikaze desk uses imigongo clay (#9E3A22) only for "goes to a person": the never-answers cards, the wire to Aline, the hand-off tag and the nine hand-off ticks. Links, buttons and the live dot are ink.
