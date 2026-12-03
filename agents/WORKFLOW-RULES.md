@@ -109,3 +109,11 @@ React Bits, Animate UI, Skiper UI (free tier), affectUI (free tier) and the 21st
 
 ## Reference added: Louis Raillé (Zayn, 2 Dec)
 louisraille.fr is studied for site structure, a plain FAQ with real timelines, a live availability line and one concept carrying a site. Its effect-heavy visual style and AI-looking imagery are not for us. Notes: `brand/learning/louis-raille.md`.
+
+## Web design plugins added (Zayn, 3 Dec)
+Installed and inspected (sources and licences in each `brand/tools/<name>/SOURCE.md`; reinstall with `bash brand/code/restore_skills.sh`):
+- **Hallmark** (already in, current): premium themes for new pages.
+- **Astryx** (Meta's design system, MIT): plugin and CLI. For React app and dashboard builds; run `astryx init` only inside a new project folder, never in this repo.
+- **Hairline** (MIT): hairline-adopt and hairline-create, for isometric line figures that react to the cursor. Fits our line-and-construction look.
+- **21st MCP** (ISC): plugin installed; it needs a free API key that Zayn sets himself. Until then, 21st components install through the shadcn CLI.
+- **Unslop** (CC BY 4.0): runs on every website or app screen before it ships, next to the anti-slop gate. It finds AI-looking UI and rebuilds each screen in 9 steps.

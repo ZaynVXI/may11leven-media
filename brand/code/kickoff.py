@@ -14,7 +14,7 @@ import json, os, re, sys, glob
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 J = lambda *p: os.path.join(R, *p)
 
-ALWAYS_SKILLS = ["may11leven-design-workflow", "may11leven-human-touch", "may11leven-problem-first",
+ALWAYS_SKILLS = ["unslop", "may11leven-design-workflow", "may11leven-human-touch", "may11leven-problem-first",
                  "may11leven-minimalism", "may11leven-color", "may11leven-typography", "may11leven-anti-slop",
                  "may11leven-preflight", "humanizer", "stop-slop", "design-challenge-framer", "desk-research-digest"]
 ALWAYS_NOTES = ["thierry-rolin.md", "design-sweep.md", "openinghours.md", "colour-mentors.md", "photography-direction.md", "design-principles-human.md",
@@ -25,7 +25,7 @@ SERVICES = {
                      notes=["branding.md", "logo-identity.md", "brand-platform.md", "fonts.md", "luxury-minimal.md", "handi-skh.md", "kalypso.md", "betteroff.md"],
                      refs=["thierry-rolin", "motto", "handi", "skh", "lebedev-", "holographik-", "nuevo-", "kalypso", "betteroff", "logo-gallery"],
                      research=["Who the client's buyer is and the moment they meet the brand", "Three real competitors: what they look like and what they all repeat", "What the place, material or craft of the business looks like in real photos"]),
-    "uiux": dict(kw=["ui", "ux", "interface", "accessib", "mobbin", "better-", "usability", "journey", "cuj", "layout", "interaction"],
+    "uiux": dict(kw=["ui", "ux", "interface", "unslop", "astryx", "hairline", "accessib", "mobbin", "better-", "usability", "journey", "cuj", "layout", "interaction"],
                  notes=["ui-libraries-2.md", "uiux.md", "ui-details.md", "apps.md", "accessibility.md", "nngroup.md", "learnui.md", "design-systems.md", "memorisely.md"],
                  refs=["ui-libraries", "garde-mios", "axion", "pxdx", "harvey", "darkproduct", "device-mockups"],
                  research=["Mobbin: 3+ shipped apps solving the same flow, and what they get wrong", "The user's worst day in this flow (errors, slow network, fraud, edge data)", "Accessibility needs of this audience (contrast, size, language, low-end phones)"]),
@@ -33,7 +33,7 @@ SERVICES = {
                     notes=["product-research.md", "prototype-posts.md", "pxdx.md", "garde-and-nels.md", "founder-idea-test.md", "method.md"],
                     refs=["pxdx", "garde-mios", "axion", "harvey"],
                     research=["The real problem with sources (numbers, reports, news)", "Who already sells a fix, at what price, and the complaints in their reviews", "The riskiest assumption and how we would test it"]),
-    "web": dict(kw=["web", "site", "awwwards", "hallmark", "gsap", "threejs", "landing", "seo", "transition", "scroll", "jury"],
+    "web": dict(kw=["web", "site", "awwwards", "hallmark", "unslop", "astryx", "hairline", "21st", "gsap", "threejs", "landing", "seo", "transition", "scroll", "jury"],
                 notes=["ui-libraries-2.md", "edoardo-lunardi.md", "louis-raille.md", "web.md", "web-stack.md", "sites.md", "awwwards.md", "obys.md", "obys-cwdp.md", "raw-site.md", "motto-ivo-web.md", "betteroff.md", "refero-styles.md"],
                 refs=["inspo-sites", "obys", "raw", "betteroff", "motto"],
                 research=["Awwwards: 3 recent Sites of the Day in this category and why they won", "What visitors come to do on this site (top three tasks)", "Speed and accessibility targets for the audience's devices"]),
