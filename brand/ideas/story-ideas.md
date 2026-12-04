@@ -12,6 +12,8 @@ Ideas from the evening study. Never scheduled from here; each needs Zayn's appro
 
 ## Mauritius guests stay almost twelve nights
 
+- **POSTED as a Story (2 frames, stories/posted/mauritius-12-nights).** Figure checked at the original: Statistics Mauritius, Economic and Social Indicators No 1928, Tourism Q1 2026, Table 8: average stay 11.6 nights (11.7 in Q1 2025). Frames say "early 2026", not "now".
+
 - **Point:** Visitors to Mauritius now stay 11.6 nights on average, and more of them come to work, invest or live for a while, not only for a honeymoon resort. A guest who stays twelve nights needs more than a booking button: laundry, groceries, a desk and someone answering on WhatsApp.
 - **Source:** Statistics Mauritius, quoted by Bizcommunity (https://www.bizcommunity.com/article/mauritiuss-evolving-visitor-market-drives-aparthotel-demand-181806a, Oct 2026): 11.6 nights average stay for visitors departing in Q1 2026; record 1.436 million tourists in 2025. Jan–Oct 2026 arrivals 1,191,514, up 4% (Statistics Mauritius via AllAfrica, https://fr.allafrica.com/stories/202611130457.html). **Status: not yet checked at the original source.** Open the Statistics Mauritius release before making frames.
 - **Frame text:** "11.6 nights. That's how long the average guest now stays in Mauritius. Your website was built for a weekend. Reply 11 for a free long-stay homepage idea."
