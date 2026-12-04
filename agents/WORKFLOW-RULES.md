@@ -127,3 +127,6 @@ Installed and inspected (sources and licences in each `brand/tools/<name>/SOURCE
 
 ## Design Engineering Field Guide (Zayn, 4 Dec)
 The 26 resources in `brand/learning/design-engineering-guide.md` are part of every website and app job (kickoff research, motion, accessibility, preflight) and are day 11 of the daily study rotation. Skill: may11leven-design-engineering.
+
+## Reference added: con.rad (Zayn, 4 Dec)
+conradhouse.dev, for showing taste openly (a public 'what we're looking at' board), Are.na in the sweep, and captions with a voice. Notes: `brand/learning/conradhouse.md`.
