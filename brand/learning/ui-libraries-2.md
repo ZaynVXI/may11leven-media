@@ -11,7 +11,15 @@ Frame sheets (no faces): `brand/refs/ui-libraries/`. All of these install throug
 | Animate UI (animate-ui.com) | shadcn components animated with Motion: tabs, toggles, popovers, inputs, counters | MIT | everyday interface motion in apps and sites |
 | Skiper UI (skiper-ui.com) | one-off showpiece components (scroll, cards, galleries, menus) | free components can be used in personal and commercial work with attribution; Pro ones are paid, so we skip them | a single hero moment; credit it when used |
 | affectUI (affectui.com) | UI for AI agents: autonomy dial, approval gates, checkpoints you can rewind, agent graph, run controls, tool-call cards, decision inbox; one file each, no Tailwind needed | MIT for the 75 free items (repo flohoeller/affectui); Pro items are paid, so we skip them | every AI agent and automation product we design |
+| Untitled UI React (untitledui.com/react) | React components matched to the Untitled UI Figma kit: tables, tabs, date pickers, charts, modals, marketing sections; built on React Aria | open-source components MIT; PRO components and the full Figma kit are paid, so we skip them | app and dashboard builds where Figma and code must match |
+| ReUI (reui.io) | data grids, filters, kanban, stepper, tree and dashboard blocks (Radix or Base UI flavours) | free components MIT; Pro and Ultimate are paid, so we skip them | data-heavy dashboards and admin screens |
+| Intent UI (intentui.com) | 83 React Aria components for forms, menus and overlays | open source (shadcn registry); check the licence file before shipping | accessible forms, menus, dialogs |
+| Kibo UI (kibo-ui.com) | Gantt, kanban, calendars, code and rich-text editors, AI chat elements | MIT | complex app parts we'd otherwise build from scratch |
+| Craftwork | animated React components with code and build prompts | not yet checked; read the licence before any use | one showpiece moment |
+| unstill | motion components you can tweak in the browser | not yet checked; read the licence before any use | tuning motion before it goes into code |
 | 21st.dev community (21st.dev/community/components) | community marketplace of shadcn/Tailwind components, blocks and hooks | community components are MIT per 21st's help docs; still check each component's own page before shipping | finding a specific component fast |
+
+Round 3 (Zayn, 4 Dec): Untitled UI, ReUI, Intent UI, Kibo UI, Craftwork and unstill added, alongside shadcn/ui, Animate UI and 21st.dev, which were already in the list.
 
 ## Rules for using them
 1. A library gives us the base, never the look. Restyle every piece to the project: our minimal colour rule, our type, one accent.
