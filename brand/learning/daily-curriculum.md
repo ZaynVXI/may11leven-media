@@ -27,6 +27,7 @@ Zayn: "Don't just learn colors, learn everything. You have all the sites to lear
 | 8 | Brand identity systems | Marks from an idea, construction, one shape across touchpoints, guidelines | The Brand Identity, Logo Archive, Behance, Motto, Holographik, PXDX NOA, Orbelo |
 | 9 | 3D, material and presentation | Lighting, materials, sets, mockups, how studios present a product | Blender skills, Better Off, Obys, PXDX NOA, Satto, device-mockups.md |
 | 10 | Web and product craft | Awwwards winners' structure, performance, scroll stories, responsive, SEO basics | Awwwards SOTD, awwwards and jury skills, GSAP, Three.js, web-stack.md |
+| 11 | Design engineering | Building interfaces in code with care: states, interaction feel, CSS layout, accessible behaviour, component systems | design-engineering-guide.md: Devouring Details, Interface Craft, Refactoring UI, Josh Comeau, React Aria, Codrops, Interfaces |
 
 ## Rules for the study
 - Primary sources first: Zayn's screenshots and videos, the mentors (Motto, .raw, Nuevo, Lebedev, PXDX, Axion, Better Off, Kalypso, Holographik, Satto, Obys), then the design sites.

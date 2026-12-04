@@ -124,3 +124,6 @@ Installed and inspected (sources and licences in each `brand/tools/<name>/SOURCE
 - Replies stay short: no recaps or filler. Read only what a step needs (crop screenshots, use `head` and `grep`, never dump whole files).
 - No "token saver" skills (Caveman and similar): independent tests found about 8.5% savings, not 65%, and the skill adds 1 to 1.5k tokens of rules to every turn.
 - No keep-warm cache pinger: it spends credits while you're away, and Zayn often steps away for hours.
+
+## Design Engineering Field Guide (Zayn, 4 Dec)
+The 26 resources in `brand/learning/design-engineering-guide.md` are part of every website and app job (kickoff research, motion, accessibility, preflight) and are day 11 of the daily study rotation. Skill: may11leven-design-engineering.
