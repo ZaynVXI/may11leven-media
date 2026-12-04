@@ -130,3 +130,6 @@ The 26 resources in `brand/learning/design-engineering-guide.md` are part of eve
 
 ## Reference added: con.rad (Zayn, 4 Dec)
 conradhouse.dev, for showing taste openly (a public 'what we're looking at' board), Are.na in the sweep, and captions with a voice. Notes: `brand/learning/conradhouse.md`.
+
+## Reference added: x6sense MyNotes (Zayn, 4 Dec)
+Study for one motif carried everywhere (the text cursor), the palette shown with photos, a logomark safety-zone sheet, dot-matrix labels and full-touchpoint presentation. Skip its gradient AI cards and generic copy. Notes: `brand/learning/x6sense.md`.
