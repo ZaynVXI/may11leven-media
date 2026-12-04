@@ -37,3 +37,7 @@ One principle per study session. Each one is a rule we can check on a frame, not
 9. **A big claim can be small.** On Holographik's grid, "Permian, E-Commerce of the Year", the biggest news on the page, sits in tiny centred type on a black tile, while the tiles around it shout "Site of the Day" in giant condensed caps. The neighbours do the shouting, so the quiet tile reads as confidence. Minimal isn't every tile whispering; it's knowing which one doesn't need to raise its voice.
    - Check: in any row of three, is one tile quiet? If every tile is loud, shrink the one with the strongest fact.
    - Ours: when a real result lands (a launch, a client number), it goes in 20 px Plex Mono centred on Ink, the only words on the tile, beside a louder neighbour.
+
+10. **One row lit, the rest at rest.** On Satto's Pulvinar index, one black object is cropped huge across the top; below it sits a plain list of films (title, client, type) in one small grotesk, and exactly one row is inverted in white with its thumbnail beside it. There are no cards, no tags and no hover effects. The list is the portfolio; the lit row is the choice. Highlight by inverting one thing, never by decorating many.
+   - Check: in any list or table, is exactly one item highlighted, and by a single change (inversion or colour), not by a badge, an icon and a colour at once?
+   - Ours: a work index on Ink, our concepts as Plex Mono rows (name, service, city), one row inverted in Bone, its Blender crop beside it, no other image.

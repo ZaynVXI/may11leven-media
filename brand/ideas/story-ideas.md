@@ -25,3 +25,11 @@ Ideas from the evening study. Never scheduled from here; each needs Zayn's appro
 - **Frame text:** "$200M. A Marriott is being built in Jinja. The lodge next door needs a website that books. Reply 11 for a free homepage idea."
 - **Sells:** 02 website design (booking-first phone homepage), with 05 AI automation (WhatsApp booking for room, rafting and transfer) as the second service.
 - **Look:** the "quiet" rule: $200M in 20 px Plex Mono centred on Ink as the only words on frame 1; frame 2 carries the ask on Bone with the Lake accent.
+
+## Instagram now asks: is this photo real?
+
+- **Point:** Instagram now holds back realistic AI images posted without a label from recommendations, and gives camera-confirmed photos a new "Captured with a camera" label. A business whose product shots are AI fakes risks reach; real photography (or an honest 3D render, labelled as one) becomes a trust mark.
+- **Source:** TechCrunch, 2 Dec 2026 (https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content): unlabelled realistic AI content is "restricted and made ineligible for recommendations to new audiences"; repeat offenders lose recommendation eligibility; labels alone don't affect distribution. **Status: checked at TechCrunch, not yet at Instagram's own announcement.** Open the Instagram/Meta post before making frames.
+- **Frame text:** "Instagram can now tell. Unlabelled AI product photos lose reach. Real ones get a camera label. Reply 11 for a free product shot direction."
+- **Sells:** 04 packaging and 3D (honest renders, labelled) and photography, with 07 social and content as the second service.
+- **Look:** the "pause" rule: question high on Bone ("is this photo real?"), answer low, one Plex Mono label "[ captured with a camera ]" as the only accent; no product image, so we never put a fake beside a real one.
