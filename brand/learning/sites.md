@@ -142,3 +142,9 @@ Rule: a mockup only *presents* our work. The screens, packaging and type are alw
 - **agrumeafarm.it** (Site of the Day; a preserves range on one turning stage. Reachable from the workspace).
 - **betteroff.studio** (the studio's own site: business model as the headline, 456 px action word. Reachable from the workspace, unlike wearemotto.com).
 - Reachable from the workspace today: chandebootcamp.com, agrumeafarm.it, eraresidence.com, betteroff.studio, dribbble.com/PXDX. Blocked: wearemotto.com (403). Gallery fetches were refused at the permission step.
+
+- **dappasol.com/guides/award-winning-websites** (12 Awwwards winners measured live: jury scores, page weight, draw calls, stack; the best way to get recent winners and their data from the workspace, since awwwards.com is never opened).
+- **videinfra.com/blog** (real-estate site case studies with the decisions written out, ERA among them).
+- **theinspirationgrid.com** (identity write-ups with full-size images reachable from the workspace; Obrazur's Helione).
+- **contra.com** project pages (studios post dated projects there; Obrazur's SkillShift, 13 Jun 2026).
+- Reachable from the workspace today: dribbble.com/PXDX (curl), cdn.dribbble.com, theinspirationgrid.com, contra.com, videinfra.com, visie.io, dappasol.com, wearemotto.com/portfolio/* pages. Refused at the permission step: wearemotto.com home and /work, and all the galleries.

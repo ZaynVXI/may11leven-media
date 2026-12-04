@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akazi plans (first draft)</title>
+<style>
+@font-face{font-family:Crimson;src:url(../../../fonts/library/crimsonpro/CrimsonPro[wght].ttf)}
+@font-face{font-family:Golos;src:url(../../../fonts/library/golostext/GolosText[wght].ttf)}
+:root{--ink:#1C1712;--paper:#F2EEE8;--grey:#8A8580;--oak:#B5733A}
+*{box-sizing:border-box;margin:0}
+body{width:390px;height:844px;font-family:Golos;background:var(--paper);color:var(--ink);overflow:hidden}
+.photo{height:330px;background:url(room.jpg) center 60%/cover}
+.sheet{margin-top:-28px;background:var(--paper);border-radius:28px 28px 0 0;padding:24px 20px;position:relative}
+h1{font-family:Crimson;font-weight:600;font-size:30px;line-height:1.1;margin-bottom:6px}
+.sub{font-size:14px;color:var(--grey);margin-bottom:18px}
+.plan{border:1px solid #D8D2C8;border-radius:16px;padding:14px 16px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.12);background:#fff}
+.plan.sel{border:2px solid var(--oak)}
+.name{font-weight:700;font-size:16px}.note{font-size:12px;color:var(--grey)}
+.price{font-family:Crimson;font-size:22px;font-weight:700}
+.tag{position:absolute;right:30px;margin-top:-22px;background:linear-gradient(90deg,#B5733A,#E0A060);color:#fff;font-size:11px;padding:3px 10px;border-radius:20px;font-weight:700}
+button{width:100%;margin-top:12px;height:54px;border:0;border-radius:27px;background:linear-gradient(90deg,#B5733A,#E0A060);color:#fff;font:700 16px Golos}
+</style></head><body>
+<div class="photo" role="img" aria-label="A wooden table and chairs under a bright window"></div>
+<div class="sheet">
+<h1>Choose your plan</h1>
+<p class="sub">Flexible workspace in the heart of Kigali. Work your way!</p>
+<div class="plan"><div><div class="name">Day pass</div><div class="note">One day</div></div><div class="price">RWF 8,000</div></div>
+<span class="tag">BEST VALUE 🔥</span>
+<div class="plan sel"><div><div class="name">Monthly</div><div class="note">Unlimited access</div></div><div class="price">RWF 120,000</div></div>
+<div class="plan"><div><div class="name">10 days</div><div class="note">Use within 60 days</div></div><div class="price">RWF 65,000</div></div>
+<button>Subscribe now →</button>
+</div>
+</body></html>

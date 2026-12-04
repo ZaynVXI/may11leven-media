@@ -127,3 +127,21 @@ Frame sheets: `brand/refs/reels/reel-0bbc65b5.jpg` and `reel-0e65c512.jpg` (16 f
 - **Cover:** (0bbc65b5) the final blue "DeepBook" frame is the cover candidate: one colour, one word. (0e65c512) any red frame reads as abstract; it needs a word to work as a cover.
 - **External (schoolofmotion.com/blog/top-tips-tricks-killer-motion-design-demo-reel):** 20 to 60 seconds, never past two minutes; no long logo intro; if the first five seconds don't show quality and point of view, recut the opening; put the strongest shot near the start; "the edit should set the rhythm, not the song"; test it muted; name and contact at the end.
 - **For us:** the Ikaze desk reel (about 12 s): the canvas is the fixed monitor. Three test questions run, each lighting its source card, and the permit question travels the clay wire to Aline. The cut is the light moving, not the camera. Open on the permit question (the strongest beat) and end on "41 / 50" at full width as the cover. Check it muted first.
+
+## Study: a numbered list over a moving office; a series card with one word per beat
+Frame sheets: `brand/refs/reels/reel-1287c6ee.jpg` and `reel-138de0ba.jpg` (both show faces, so we describe structure only and save nothing new).
+- **reel-1287c6ee (agency advice, talking head):**
+  - **Hook:** a white caption box on the first frame, "become the best agency owner", over the founder's desk; the promise is a list.
+  - **Cut rhythm:** the voice runs unbroken while the picture cuts every 1 to 2 s between places in the studio (desk, a fitting room with two people at a table, a camera rig held at arm's length, the laptop on a black desk). The speaker sits in a small picture-in-picture box that moves corner to corner.
+  - **Camera:** handheld, phone-wide, eye level; the B-roll is the real workplace, not stock.
+  - **Type in and out:** word-by-word captions, small white sans with a dark edge, centred low; the list is spoken as "number two", "no. 4" and the caption carries the count.
+  - **Transitions:** hard cuts only. **Sound:** voice only on the sheet. **Cover:** the caption box frame.
+  - **Take:** the voice is the thread and the place is the proof. For our studio reels, one continuous line of narration over cuts of the real work on screen and on the desk, never a face; the count of the list lives in the caption.
+- **reel-138de0ba ("3 sites i steal every aesthetic from, part 5"):**
+  - **Hook:** a serif title card with the promise and the series number ("part 5"), set over old book scans. A series number says there's more, which is a reason to follow.
+  - **Cut rhythm:** a looping painted background stays put while site screenshots pop in as cards, one per beat (about 0.5 to 1 s); one word or two on screen per beat ("USE IT", "SCANS", "LAYOUT", "YOU BUILD", "REAL ATMOSPHERE.", "PHOTOGRAPHERS").
+  - **Camera:** none; screen captures and a still painting with small zooms.
+  - **Type in and out:** single words, white caps, centred on the card, cut in on the beat; the site names arrive in their own logo type (Public Domain Review, Magnum Photos).
+  - **Transitions:** cut and pop; the card is the transition. **Sound:** likely music-led (the beat sets the word changes). **Cover:** the title card. **Ending:** "and i'll send you", a comment-for-the-list call.
+  - **Take:** the "steal from" format works for a studio: a numbered series of three sources, each shown as a real screen card with one word for what to take. Ours would be "3 places we measure before we draw, part 1", screens of the NAEB census, a rate table, a door width.
+- **External: Instagram's own Reels advice (iphoneincanada.ca, 28 Sep 2026):** lengths by job: 3 to 15 s for transitions and quick moments, 15 to 60 s "the primary sweet spot" for tutorials, 60 s to 3 min for walkthroughs and guides; on-screen text can be timed to appear at set points; use the auto-caption sticker for subtitles; balance original audio and music in the mixer. For us: the Akazi plan sheet would be a 12 to 15 s reel (days tapped 1 to 5, the tag moving), and our process tutorials stay under 60 s unless the product has more moments.

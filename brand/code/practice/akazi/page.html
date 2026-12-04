@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akazi plans</title>
+<style>
+@font-face{font-family:Crimson;src:url(../../../fonts/library/crimsonpro/CrimsonPro[wght].ttf);font-weight:200 900}
+@font-face{font-family:Golos;src:url(../../../fonts/library/golostext/GolosText[wght].ttf);font-weight:400 900}
+:root{
+  --ink:#1C1712; --ink-2:#5E554C; --paper:#F2EEE8; --track:#E4DDD2; --line:#D6CEC2;
+  --oak:#8A4E22; --oak-wash:#F1E2D3; --oak-line:#C99A72;
+  --r-sheet:28px; --pad:20px; --r-row:18px;
+  --ease:cubic-bezier(.22,1,.36,1); --dur:.24s; --rise:6px;
+}
+@media (prefers-reduced-motion:reduce){:root{--dur:0s;--rise:0px}}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper)}
+body{width:100%;max-width:390px;min-height:844px;font-family:Golos,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;font-size:15px}
+.photo{position:relative;height:244px;background:url(room.jpg) center 64%/cover}
+.close{position:absolute;top:52px;left:16px;width:44px;height:44px;border-radius:22px;border:0;background:rgba(242,238,232,.72);backdrop-filter:blur(12px);display:grid;place-items:center;cursor:pointer}
+.close svg{width:18px;height:18px;stroke:var(--ink);stroke-width:1.75;stroke-linecap:round;fill:none}
+.place{position:absolute;left:16px;bottom:42px;padding:6px 10px;border-radius:999px;background:rgba(28,23,18,.55);backdrop-filter:blur(12px);color:#F2EEE8;font-size:12px;font-weight:500;letter-spacing:.01em}
+.sheet{position:relative;margin-top:-28px;background:var(--paper);border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:24px var(--pad) 200px}
+h1{font-family:Crimson;font-weight:500;font-size:29px;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;max-width:300px}
+/* days stepper: track padding 4, outer radius 14, inner 10 (detail 1) */
+fieldset{border:0;min-width:0}
+legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.days{margin-top:16px;display:grid;grid-template-columns:repeat(5,1fr);padding:4px;gap:4px;border-radius:14px;background:var(--track)}
+.days input{position:absolute;opacity:0;pointer-events:none}
+.days label{height:44px;border-radius:10px;display:grid;place-items:center;font-family:Crimson;font-size:21px;font-weight:500;color:var(--ink-2);cursor:pointer;transition:background var(--dur) var(--ease),color var(--dur) var(--ease),box-shadow var(--dur) var(--ease);font-variant-numeric:lining-nums}
+.days input:checked+label{background:#FBF9F6;color:var(--ink);box-shadow:0 1px 2px rgba(28,23,18,.10),0 4px 10px rgba(28,23,18,.06)}
+.days input:focus-visible+label{outline:2px solid var(--ink);outline-offset:1px}
+.days-cap{margin-top:8px;font-size:13px;color:var(--ink-2)}
+/* plans */
+.plans{margin-top:20px;display:grid;gap:10px}
+.plan{position:relative;display:grid;grid-template-columns:22px 1fr auto;align-items:center;column-gap:12px;min-height:72px;padding:14px 16px;border-radius:var(--r-row);border:1px solid var(--line);background:transparent;cursor:pointer;transition:border-color var(--dur) var(--ease),background var(--dur) var(--ease)}
+.plan input{position:absolute;opacity:0;pointer-events:none}
+.dot{width:22px;height:22px;border-radius:11px;border:1.5px solid #8F857A;display:grid;place-items:center}
+.dot::after{content:"";width:10px;height:10px;border-radius:5px;background:var(--ink);transform:scale(0);transition:transform var(--dur) var(--ease)}
+.plan:has(input:checked){border-color:var(--ink);background:#FBF9F6}
+.plan:has(input:checked) .dot{border-color:var(--ink)}
+.plan:has(input:checked) .dot::after{transform:scale(1)}
+.plan:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.pname{font-weight:600;font-size:15px}
+.pnote{margin-top:2px;font-size:13px;color:var(--ink-2)}
+.per{text-align:right}
+.per b{display:block;font-family:Crimson;font-weight:500;font-size:24px;line-height:1;font-variant-numeric:lining-nums tabular-nums;transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease)}
+.per b.swap{opacity:0;transform:translateY(var(--rise))}
+.per small{display:block;margin-top:4px;font-size:12px;color:var(--ink-2)}
+.tag{position:absolute;top:-10px;right:14px;height:20px;padding:0 8px;border-radius:10px;background:var(--oak-wash);border:1px solid var(--oak-line);color:var(--oak);font-size:11px;font-weight:600;line-height:18px;letter-spacing:.01em;opacity:0;transform:translateY(2px);transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease)}
+.plan.best .tag{opacity:1;transform:none}
+/* answer */
+.answer{margin:0 2px 12px;font-family:Crimson;font-size:18px;line-height:1.28;color:var(--ink);text-wrap:pretty}
+.answer em{font-style:normal;color:var(--oak);white-space:nowrap}
+/* action */
+.bar{position:fixed;left:0;right:0;bottom:0;max-width:390px;padding:14px var(--pad) 24px;background:var(--paper);border-top:1px solid var(--line)}
+.pay{width:100%;height:54px;border:0;border-radius:16px;background:var(--ink);color:#F7F3EE;font:600 16px Golos;letter-spacing:.005em;cursor:pointer}
+.pay:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.after{margin-top:8px;text-align:center;font-size:13px;color:var(--ink-2)}
+.fine{margin-top:14px;text-align:center;font-size:11px;color:var(--ink-2);opacity:1}
+</style></head><body>
+<main aria-label="Choose a plan at Akazi">
+  <div class="photo" role="img" aria-label="The quiet room at Akazi: a wooden table and three chairs under a steel-framed window in morning light">
+    <button class="close" aria-label="Close"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"/></svg></button>
+    <span class="place">Akazi · Kiyovu, Kigali · 7 am to 8 pm</span>
+  </div>
+  <section class="sheet">
+    <h1 id="q">How many days a week will you come?</h1>
+    <fieldset class="days" aria-describedby="dcap">
+      <legend>Days a week</legend>
+    </fieldset>
+    <p class="days-cap" id="dcap">Prices below are per day you actually come.</p>
+
+    <fieldset>
+      <legend>Plan</legend>
+      <div class="plans" id="plans"></div>
+    </fieldset>
+
+
+    <p class="fine">Concept prices. A month here is 4.3 weeks.</p>
+  </section>
+  <div class="bar"><p class="answer" id="answer" role="status" aria-live="polite"></p><button class="pay" id="pay"></button><p class="after" id="after"></p></div>
+</main>
+<script>
+const PLANS=[
+  {id:'day',name:'Day pass',price:8000,note:'Pay on the day'},
+  {id:'ten',name:'10-day pack',price:65000,note:'RWF 65,000 · use within 60 days'},
+  {id:'month',name:'Month',price:110000,note:'RWF 110,000 · every day'}
+];
+const f=n=>(Math.round(n/100)*100).toLocaleString('en-US');
+const daysEl=document.querySelector('.days'), plansEl=document.getElementById('plans');
+let n=+(new URLSearchParams(location.search).get('d')||2), chosen=null, touched=false;
+for(let i=1;i<=5;i++){
+  daysEl.insertAdjacentHTML('beforeend',`<input type="radio" name="d" id="d${i}" value="${i}" ${i===n?'checked':''}><label for="d${i}" aria-label="${i} ${i>1?'days':'day'} a week">${i}</label>`);
+}
+PLANS.forEach(p=>plansEl.insertAdjacentHTML('beforeend',
+ `<label class="plan" id="row-${p.id}"><input type="radio" name="plan" value="${p.id}"><span class="dot" aria-hidden="true"></span>
+  <span><span class="pname">${p.name}</span><span class="pnote" style="display:block">${p.note}</span></span>
+  <span class="per"><b id="per-${p.id}"></b><small>RWF a day</small></span>
+  <span class="tag" aria-hidden="true">Cheapest for you</span></label>`));
+
+function perDay(p,n){
+  const month=n*4.3;
+  if(p.id==='day')return 8000;
+  if(p.id==='ten'){const used=Math.min(10,n*4.3*2);return p.price/used;}  // 60 days = 2 months
+  return p.price/month;
+}
+function monthly(p,n){
+  const m=n*4.3;
+  if(p.id==='day')return 8000*m;
+  if(p.id==='ten'){return perDay(p,n)*m;}
+  return p.price;
+}
+function render(animate){
+  const rows=PLANS.map(p=>({p,per:perDay(p,n),mon:monthly(p,n)}));
+  let best=rows.reduce((a,b)=>b.per<a.per?b:a);
+  const dayRow=rows.find(r=>r.p.id==='day');
+  // Paying up front has a cost too: if a bigger plan saves under 10% a month, the day pass is the honest pick.
+  const smallSaving = best!==dayRow && (dayRow.mon-best.mon) < 0.1*dayRow.mon;
+  if(smallSaving) best=dayRow;
+  if(!touched)chosen=best.p.id;
+  rows.forEach(r=>{
+    const el=document.getElementById('per-'+r.p.id), v=f(r.per);
+    if(el.textContent!==v){ if(animate){el.classList.add('swap');setTimeout(()=>{el.textContent=v;el.classList.remove('swap')},120)} else el.textContent=v; }
+    const row=document.getElementById('row-'+r.p.id);
+    row.classList.toggle('best',r===best);
+    if(r===best) row.querySelector('.tag').textContent = smallSaving ? 'Best for you' : 'Cheapest for you';
+    row.querySelector('input').checked=(r.p.id===chosen);
+  });
+  const c=rows.find(r=>r.p.id===chosen);
+  const dm=(n*4.3).toFixed(0);
+  const next=rows.filter(r=>r!==best).reduce((a,b)=>b.mon<a.mon?b:a);
+  const cmp=(c!==best)?c:next;
+  let s=`About ${dm} days a month: RWF ${f(best.mon)} on the <em>${best.p.name.toLowerCase()}</em>, RWF ${f(cmp.mon)} on the ${cmp.p.name.toLowerCase()}.`;
+  if(best.p.id==='ten' && n*8.6<10) s+=` You'd use about ${(n*8.6).toFixed(0)} of the 10 days before they lapse.`;
+  if(smallSaving) s=`About ${dm} days a month: RWF ${f(dayRow.mon)} on the <em>day pass</em>. The ${cmp.p.name.toLowerCase()} saves only RWF ${f(dayRow.mon-cmp.mon)} and asks for RWF ${cmp.p.price.toLocaleString('en-US')} up front.`;
+  document.getElementById('answer').innerHTML=s;
+  document.getElementById('pay').textContent=`Pay RWF ${c.p.price.toLocaleString('en-US')} with MoMo`;
+  document.getElementById('after').textContent= c.p.id==='month'?'No auto-renew. We remind you 3 days before it ends.':c.p.id==='ten'?'No auto-renew. Unused days last 60 days.':'Pay when you arrive, or here.';
+}
+daysEl.addEventListener('change',e=>{n=+e.target.value;render(true)});
+plansEl.addEventListener('change',e=>{chosen=e.target.value;touched=true;render(false)});
+render(false);
+</script>
+</body></html>
