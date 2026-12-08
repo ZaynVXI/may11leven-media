@@ -21,6 +21,17 @@ Zayn: "It should be a daily study and always part of the workflow before you eve
 6. **Cosmos and Savee:** mood, art direction and colour (browse only).
 7. The rest of the mentor list: Motto, .raw, Lebedev, Better Off, Kalypso, Nuevo, Holographik.
 
+8. **Gallery round (Zayn, 8 Dec):** pick one or two each day, matched to the job.
+   - unsection.com: website sections (heroes, pricing, footers). Use it when building one block.
+   - a1.gallery: 1,000+ hand-picked sites, filterable by stack, font, style and colour. Use it to find type pairings.
+   - thefwa.com: FWA award winners. The bar for motion and interaction.
+   - maxibestof.one: daily site feed with categories (agency, portfolio, food, architecture, photography). Use it for client-category research.
+   - collectui.com: Dribbble-based UI shots. Treat with care: many are concept shots, not shipped work.
+   - coolest.design: tools and resources directory.
+   - ui-feed.dev: UI examples feed for components.
+   - delights.design: small interaction details (micro-moments). Feeds our motion notes.
+   Filter all of them through our minimal style. Shipped work beats concept shots.
+
 How to reach them: the workspace blocks some of these sites, so use web search snippets and studio case pages, or the built-in browser on Zayn's computer when it's connected. Save useful frames to `brand/refs/<source>/` with the source.
 
 ## What to write each time (three short lists)
@@ -52,3 +63,5 @@ Then one line: **what we take into the next job,** transformed, never copied.
 **What we take**
 - Colour: confident, identity-led colour (see colour-mentors.md), with materials and textiles from the place (Afrohemian is a fit for our African market, used as real craft and photos, never as clip-art patterns).
 - Content ideas: "found in AI answers" (AI search visibility as a service angle), "AI that still sounds like you", "a site that brings leads, not just looks good".
+
+- Waviboy reference library (Zayn, 6 Dec): the link didn't open from the workspace and search didn't find it. Open it in the built-in browser when that's connected, or ask Zayn to resend.
