@@ -1,6 +1,6 @@
-q_piano.json https://api.openverse.org/v1/audio/?q=ambient+piano+loop&license=cc0&source=freesound&page_size=8
-q_stamp.json https://api.openverse.org/v1/audio/?q=rubber+stamp&license=cc0&source=freesound&page_size=8
-q_typing.json https://api.openverse.org/v1/audio/?q=typing+on+iphone&license=cc0&source=freesound&page_size=8
-q_keys.json https://api.openverse.org/v1/audio/?q=keys+jingle&license=cc0&source=freesound&page_size=8
-q_city.json https://api.openverse.org/v1/audio/?q=city+evening+ambience&license=cc0&source=freesound&page_size=8
-q_paper.json https://api.openverse.org/v1/audio/?q=paper+rustle&license=cc0&source=freesound&page_size=8
+snd_piano.mp3 https://cdn.freesound.org/previews/506/506692_11009121-hq.mp3
+sfx_stamp.mp3 https://cdn.freesound.org/previews/461/461888_9681967-hq.mp3
+sfx_typing.mp3 https://cdn.freesound.org/previews/365/365543_5407590-hq.mp3
+sfx_keys.mp3 https://cdn.freesound.org/previews/390/390324_4551270-hq.mp3
+sfx_city.mp3 https://cdn.freesound.org/previews/444/444659_4213224-hq.mp3
+sfx_paper.mp3 https://cdn.freesound.org/previews/353/353125_1196020-hq.mp3
