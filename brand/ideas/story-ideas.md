@@ -33,3 +33,11 @@ Ideas from the evening study. Never scheduled from here; each needs Zayn's appro
 - **Frame text:** "Instagram can now tell. Unlabelled AI product photos lose reach. Real ones get a camera label. Reply 11 for a free product shot direction."
 - **Sells:** 04 packaging and 3D (honest renders, labelled) and photography, with 07 social and content as the second service.
 - **Look:** the "pause" rule: question high on Bone ("is this photo real?"), answer low, one Plex Mono label "[ captured with a camera ]" as the only accent; no product image, so we never put a fake beside a real one.
+
+## Rwanda wants $1.1B a year from tourism
+
+- **Point:** Rwanda earned US$685 million from tourism in 2025 and the government now targets US$1.1 billion a year by 2029, said at the opening of Mövenpick Hotel Kigali (124 rooms) on 30 Nov. More money is coming to Kigali stays, and a global brand with a global website just opened next door to the independents.
+- **Source:** KT Press, 1 Dec 2026 (https://www.ktpress.rw/2026/12/rwanda-targets-annual-1-1-billion-in-tourism-revenue-by-2029/): "$1.1 billion" by 2029, up from "$685 million" in 2025, stated by Prime Minister Dr. Justin Nsengiyumva; hotel "adds 124 rooms". **Status: checked at KT Press, not yet at a government or RDB source.** Find the official figure before making frames.
+- **Frame text:** "$685M → $1.1B. Rwanda wants 61% more from tourism by 2029. A Mövenpick just opened in Kigali. Does your guesthouse's website book? Reply 11 for a free homepage idea."
+- **Sells:** 02 website design (booking-first phone homepage), with 01 brand identity (a name that isn't "Hotel + city") as the second service.
+- **Look:** the "numbers" rule: two bars at their true ratio (685 : 1,100) on Bone, the figure in Archivo condensed, one source line; no hotel photo, no brand logos.
