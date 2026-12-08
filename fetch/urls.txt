@@ -1,1 +1,3 @@
-sfx_nightbeach.mp3 https://cdn.freesound.org/previews/198/198229_1163166-hq.mp3
+f_painted_plaster_wall.json https://api.polyhaven.com/files/painted_plaster_wall
+f_oak_veneer_01.json https://api.polyhaven.com/files/oak_veneer_01
+f_brown_photostudio_02.json https://api.polyhaven.com/files/brown_photostudio_02
