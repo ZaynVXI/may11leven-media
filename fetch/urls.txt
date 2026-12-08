@@ -1,3 +1,7 @@
-f_painted_plaster_wall.json https://api.polyhaven.com/files/painted_plaster_wall
-f_oak_veneer_01.json https://api.polyhaven.com/files/oak_veneer_01
-f_brown_photostudio_02.json https://api.polyhaven.com/files/brown_photostudio_02
+tex__painted_plaster_wall__painted_plaster_wall_Diffuse.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg
+tex__painted_plaster_wall__painted_plaster_wall_nor_gl.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_nor_gl_2k.jpg
+tex__painted_plaster_wall__painted_plaster_wall_Rough.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_rough_2k.jpg
+tex__oak_veneer_01__oak_veneer_01_Diffuse.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_diff_2k.jpg
+tex__oak_veneer_01__oak_veneer_01_nor_gl.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_nor_gl_2k.jpg
+tex__oak_veneer_01__oak_veneer_01_Rough.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_rough_2k.jpg
+hdri__brown_photostudio_02.hdr https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/brown_photostudio_02_2k.hdr
