@@ -41,3 +41,7 @@ One principle per study session. Each one is a rule we can check on a frame, not
 10. **One row lit, the rest at rest.** On Satto's Pulvinar index, one black object is cropped huge across the top; below it sits a plain list of films (title, client, type) in one small grotesk, and exactly one row is inverted in white with its thumbnail beside it. There are no cards, no tags and no hover effects. The list is the portfolio; the lit row is the choice. Highlight by inverting one thing, never by decorating many.
    - Check: in any list or table, is exactly one item highlighted, and by a single change (inversion or colour), not by a badge, an icon and a colour at once?
    - Ours: a work index on Ink, our concepts as Plex Mono rows (name, service, city), one row inverted in Bone, its Blender crop beside it, no other image.
+
+11. **Show what's next as unfinished.** On Nuevo.Tokyo's grid one tile is an index set like a boot screen: "LOADING…", then numbered rows (01 AGRA, 02 VWFNDR CAMERA, 03 JAPANESE GRADIENTS) and a fourth row that is still a half-filled bar. The unfinished row is the teaser. There is no date, no "coming soon" and no extra graphic; the progress is the promise.
+   - Check: does the frame announce something that isn't ready? Show how far along it truly is (a bar, a stack, a count), never an adjective. If you can't show true progress, don't announce it.
+   - Ours: the freebie index (Brand Clinic 01, Homepage Review 02, Automation Map 03, 04 ▒▒) in Plex Mono on Ink, the next number a bar filled to its real progress.
