@@ -107,6 +107,19 @@ thierryrolin.com joins the mentor list and the daily sweep: one typeface, one re
 ## UI libraries added (Zayn, 2 Dec: "UI libraries you can always use for our work")
 React Bits, Animate UI, Skiper UI (free tier), affectUI (free tier) and the 21st.dev community join BoardUI, Bencho, Transitions.dev and Beautiful UI for every website, app and AI product. Licences and usage rules: `brand/learning/ui-libraries-2.md`. affectUI is the default base for AI agent interfaces.
 
+**Full library set, used on every website, app and AI product (updated 9 Dec):**
+- **Base components:** shadcn/ui, Untitled UI (free MIT part), Intent UI (forms, menus, overlays; React Aria), ReUI (data grids, filters, dashboards), Kibo UI (kanban, calendars, editors), Astryx, BoardUI.
+- **Motion:** React Bits, Magic UI, Animate UI, Aceternity UI (free items, read each item's terms), Fancy Components, Skiper UI, Transitions.dev, Craftwork and unstill (licence check first).
+- **Community:** 21st.dev.
+- **Study only:** HorizonX (paid subscription), Bencho, Beautiful UI.
+
+**How they enter a job:**
+1. The kickoff scan lists them for `web`, `uiux`, `product` and `ai` jobs. KICKOFF.md names the libraries picked and why.
+2. Pick the base library for structure first. Add motion only where it explains something: at most one signature effect per site.
+3. Restyle every component to the project's own colours, type and radius. Nothing ships in a library's default look.
+4. Aurora backgrounds, spotlight beams, gradient borders, shimmer text and glass cards are AI-slop tells: unslop and the anti-slop gate must pass every screen.
+5. Check the licence row in `brand/learning/ui-libraries-2.md` before client work. Paid tiers are never used.
+
 ## Reference added: Louis Raillé (Zayn, 2 Dec)
 louisraille.fr is studied for site structure, a plain FAQ with real timelines, a live availability line and one concept carrying a site. Its effect-heavy visual style and AI-looking imagery are not for us. Notes: `brand/learning/louis-raille.md`.
 
