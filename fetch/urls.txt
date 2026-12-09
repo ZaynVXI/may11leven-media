@@ -1,3 +1,7 @@
-f_hessian_230.json https://api.polyhaven.com/files/hessian_230
-f_concrete_floor_02.json https://api.polyhaven.com/files/concrete_floor_02
-f_brown_photostudio_02.json https://api.polyhaven.com/files/brown_photostudio_02
+tex__hessian_230__hessian_230_Diffuse.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_230/hessian_230_diff_2k.jpg
+tex__hessian_230__hessian_230_nor_gl.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_230/hessian_230_nor_gl_2k.jpg
+tex__hessian_230__hessian_230_Rough.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_230/hessian_230_rough_2k.jpg
+tex__concrete_floor_02__concrete_floor_02_Diffuse.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_02/concrete_floor_02_diff_2k.jpg
+tex__concrete_floor_02__concrete_floor_02_nor_gl.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_02/concrete_floor_02_nor_gl_2k.jpg
+tex__concrete_floor_02__concrete_floor_02_Rough.jpg https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_02/concrete_floor_02_rough_2k.jpg
+hdri__brown_photostudio_02.hdr https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/brown_photostudio_02_2k.hdr
