@@ -18,16 +18,13 @@ S.append(f'''<section class="s" id="p2" style="background:{HILL}">
 <div style="position:absolute;left:64px;right:64px;bottom:96px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
 {card(MIST, HILL, 'Picked to processed', '3 to 4 hrs', 'Scored higher')}{card('rgba(238,240,236,.14)', MIST, 'Picked to processed', '7 hrs', 'Scored lower')}</div>
 <div class="lab" style="position:absolute;left:64px;bottom:52px;font-size:13px;color:{MIST};opacity:.7">Sovu station trials, Huye · reported by The New Times</div></section>''')
-# 3 the gap: a roaster-style label, invented
-DOT = f'<span style="width:14px;height:14px;border-radius:50%;background:{RIPE};display:inline-block"></span>'
-line = lambda k, v, hi=False: f'<div style="display:flex;justify-content:space-between;padding:16px 0;border-top:1.5px solid rgba(19,36,26,.12)"><span>{k}</span><span style="display:flex;align-items:center;gap:12px">{DOT if hi else ""}{v}</span></div>'
-S.append(f'''<section class="s" id="p3" style="background:{MIST}">{HDR(HILL, 'The gap')}
-<div style="position:absolute;left:150px;right:150px;top:190px;background:#FFFFFF;border-radius:8px;padding:44px 48px 36px;box-shadow:0 30px 60px -30px rgba(19,36,26,.25);font:400 22px DM;color:{HILL};text-transform:uppercase;letter-spacing:.03em">
-<div class="d" style="font-size:54px;text-transform:none;letter-spacing:0;margin-bottom:26px">Single origin</div>
-{line('Origin', 'Rwanda')}{line('Region', 'Western Province')}{line('Washing station', 'Ridge Road', True)}{line('Process', 'Fully washed')}{line('Variety', 'Red Bourbon')}{line('Notes', 'Plum · Black tea')}</div>
-<div class="lab" style="position:absolute;left:150px;top:850px;font-size:14px;color:{LAB}">A typical roaster label, made up for this concept</div>
-<div class="d" style="position:absolute;left:64px;top:1000px;font-size:104px;color:{HILL}">Most stations are a line<br>of small print.</div>
-<div class="r" style="position:absolute;left:64px;top:1210px;color:{LEAF}">The station shapes the cup. On the bag, it gets one line.</div></section>''')
+# 3 the gap: the roaster label as a printed sheet on the hessian (same set as 4 to 6)
+S.append(f'''<section class="s" id="p3" style="background:#3A2A1C">
+<img src="r_label.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(24,17,11,0) 0%,rgba(24,17,11,.78) 45%,rgba(24,17,11,.92) 100%)"></div>
+<div class="lab" style="position:absolute;left:64px;bottom:392px;color:{MIST};opacity:.75">The gap</div>
+<div class="d" style="position:absolute;left:64px;bottom:150px;font-size:104px;color:{MIST}">Most stations are a line<br>of small print.</div>
+<div class="r" style="position:absolute;left:64px;bottom:72px;color:{MIST};opacity:.82">The station shapes the cup. On the bag, it gets one line.</div></section>''')
 # 4-6 the sheets on hessian
 for i, (img, lab, h, sub) in enumerate([('r_d3', '01 · The points', 'Every point is a farm.', 'Each one labelled with the time its cherry left. Times are illustrative.'),
                                        ('r_d4', '02 · The road', 'One road down the hill.', 'It switches back through every farm to the station.'),

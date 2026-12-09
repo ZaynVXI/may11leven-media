@@ -33,3 +33,11 @@ Fill every line with evidence (a file path in this folder or the repo) or "skipp
 
 ## 6. Zayn
 - shown_to_zayn: plan approved ('Yeah'); finished document approved ('Yeah') and scheduled in Buffer for Thu Dec 17, 10:00 AM (post 6b1029b0077725ee8b8b99d5)
+
+## Page 3 re-render
+- figma: page 3 built as editable layers in the Same Day file (frame "Gap · LinkedIn p3"); render sits in an image slot, text is live in Bricolage Grotesque and DM Mono.
+- blender: label sheet on the hessian sack, same set as pages 4 to 6 (build/sheets.py, build/label.py).
+- gimp: not available in this workspace; finish pass done with brand/code/r3d/real.py finish (grain and vignette). Not the same tool as pages 4 to 6.
+- text contrast: Mist text on a dark brown scrim, large display text, checked by eye only; no measured ratio yet.
+- preflight: shipgate PASS. Mentor side-by-side not yet re-opened for this page.
+- status: waiting for Zayn's OK before replacing the media on the scheduled Dec 17 Buffer post.
