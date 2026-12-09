@@ -18,29 +18,29 @@ S.append(f'''<section class="s" id="p2" style="background:{HILL}">
 <div style="position:absolute;left:64px;right:64px;bottom:96px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
 {card(MIST, HILL, 'Picked to processed', '3 to 4 hrs', 'Scored higher')}{card('rgba(238,240,236,.14)', MIST, 'Picked to processed', '7 hrs', 'Scored lower')}</div>
 <div class="lab" style="position:absolute;left:64px;bottom:52px;font-size:13px;color:{MIST};opacity:.7">Washing-station trials · published research</div></section>''')
-# 3 the gap: macro of a kraft tag on the hessian, one tiny printed line
-S.append(f'''<section class="s" id="p3" style="background:#2A1D12">
-<img src="r_tag.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
-
-<div class="lab" style="position:absolute;left:64px;top:58px;color:{MIST};opacity:.8">The gap</div>
-<div class="d" style="position:absolute;left:64px;bottom:150px;font-size:104px;color:{MIST}">Most stations are a line<br>of small print.</div>
-<div class="r" style="position:absolute;left:64px;bottom:72px;color:{MIST};opacity:.85">The station shapes the cup. On the bag, it gets one line.</div></section>''')
-# 4-6 three different shots: flat lay on stone, grazing along the road, mark printed on the sack
-S.append(f'''<section class="s" id="p4" style="background:#8A7E68">
-<img src="r4.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
-<div class="lab" style="position:absolute;left:64px;top:58px;color:{HILL};opacity:1">01 · The points</div>
-<div class="d" style="position:absolute;left:64px;top:118px;font-size:104px;color:{HILL}">Every point<br>is a farm.</div>
-<div class="r" style="position:absolute;left:64px;top:340px;width:520px;color:#0B1510;opacity:1">Each one labelled with the time its cherry left. Times are illustrative.</div></section>''')
-S.append(f'''<section class="s" id="p5" style="background:#1A120B">
-<img src="r5.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
-<div class="lab" style="position:absolute;left:64px;top:58px;color:{MIST};opacity:.75">02 · The road</div>
-<div class="d" style="position:absolute;left:64px;top:118px;font-size:104px;color:{MIST}">One road<br>down the hill.</div>
-<div class="r" style="position:absolute;left:64px;top:340px;width:600px;color:{MIST};opacity:.85">It switches back through every farm to the station.</div></section>''')
-S.append(f'''<section class="s" id="p6" style="background:#B07A33">
-<img src="r6.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
-<div class="lab" style="position:absolute;left:64px;bottom:158px;color:#0B1510;opacity:1">03 · The mark</div>
-<div class="d" style="position:absolute;left:64px;bottom:76px;font-size:72px;color:{HILL}">The road becomes the S.</div>
-<div class="r" style="position:absolute;left:64px;bottom:34px;font-size:28px;color:#0B1510;opacity:1">The station sits apart, a full stop. Same Day.</div></section>''')
+# 3-6 bright clean shots on a pale seamless: tag, sheet, dark card, tube S; quiet type
+Q = "<style>.q{font-family:BG;font-variation-settings:'wdth' 100,'wght' 600,'opsz' 60;font-size:60px;line-height:1.04;letter-spacing:-.02em}</style>"
+S.append(Q)
+S.append(f'''<section class="s" id="p3" style="background:#E6E8E4">
+<img src="r3b.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div class="lab" style="position:absolute;left:64px;top:60px;color:{LAB}">The gap</div>
+<div class="q" style="position:absolute;left:64px;top:112px;width:480px;color:{HILL}">Most stations are<br>a line of<br>small print.</div>
+<div class="r" style="position:absolute;left:64px;top:372px;width:340px;font-size:26px;color:{LAB}">The station shapes the cup. On the bag, it gets one line.</div></section>''')
+S.append(f'''<section class="s" id="p4" style="background:#E6E8E4">
+<img src="r4b.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div class="lab" style="position:absolute;left:64px;top:60px;color:{LAB}">01 · The points</div>
+<div class="q" style="position:absolute;left:64px;top:112px;width:560px;color:{HILL}">Every point<br>is a farm.</div>
+<div class="r" style="position:absolute;left:660px;top:122px;width:356px;font-size:26px;color:{LAB}">Each one labelled with the time its cherry left. Times are illustrative.</div></section>''')
+S.append(f'''<section class="s" id="p5" style="background:#E6E8E4">
+<img src="r5b.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div class="lab" style="position:absolute;left:64px;top:60px;color:{LAB}">02 · The road</div>
+<div class="q" style="position:absolute;left:64px;top:112px;width:560px;color:{HILL}">One road<br>down the hill.</div>
+<div class="r" style="position:absolute;left:660px;top:122px;width:356px;font-size:26px;color:{LAB}">It switches back through every farm to the station.</div></section>''')
+S.append(f'''<section class="s" id="p6" style="background:#E6E8E4">
+<img src="r6b.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div class="lab" style="position:absolute;left:64px;top:60px;color:{LAB}">03 · The mark</div>
+<div class="q" style="position:absolute;left:64px;top:112px;width:560px;color:{HILL}">The road<br>becomes the S.</div>
+<div class="r" style="position:absolute;left:660px;top:122px;width:356px;font-size:26px;color:{LAB}">The station sits apart, a full stop. Same Day.</div></section>''')
 # 7 construction: real measurements of the approved mark
 g = ''.join(f'<line x1="{i}" y1="0" x2="{i}" y2="12"/><line x1="0" y1="{i}" x2="12" y2="{i}"/>' for i in range(13))
 bends = [((4.317, 2.396), (2.8, 2.55), (2.8, 4.075)), ((2.8, 4.075), (2.8, 5.6), (4.313, 5.789)),
@@ -65,7 +65,7 @@ S.append(f'''<section class="s" id="p7" style="background:{MIST}">{HDR(HILL, '04
 <div class="d" style="position:absolute;left:64px;top:1040px;font-size:104px;color:{HILL}">Measured, not guessed.</div>
 <div class="r" style="position:absolute;left:64px;top:1150px;width:900px;color:{LEAF}">One bend radius, used four times. It still reads as an S at 16 px.</div></section>''')
 # 8 system: approved v3 page
-S.append('<section class="s" id="p8"><img src="../../../built-from-points/01/build/v3_s6.png" style="width:1080px;height:1350px;display:block" alt=""></section>')
+S.append('<section class="s" id="p8"><img src="sd_s6.png" style="width:1080px;height:1350px;display:block" alt=""></section>')
 # 9 close, LinkedIn version
 S.append(f'''<section class="s" id="p9" style="background:#141213;color:#ECEAE4;font-family:IT">
 <div style="position:absolute;left:72px;right:72px;top:64px;display:flex;justify-content:space-between;font:400 19px PM;letter-spacing:.08em;text-transform:uppercase;color:rgba(236,234,228,.5)"><span>Built from points · 01</span><span>Brand identity</span></div>
