@@ -20,8 +20,8 @@ Frame sheets (no faces): `brand/refs/ui-libraries/`. All of these install throug
 | React Bits (reactbits.dev) | animated text, backgrounds and interactive components | free; the official repo is MIT + Commons Clause (use in our and client sites, never resell the components); Pro is paid, so we skip it | one text or cursor moment on a site |
 | Aceternity UI (ui.aceternity.com) | hero effects, spotlight, 3D cards, sticky scroll | own Aceternity licence, with free and paid items; read the item's terms before client work | reference for one interaction; many effects are the stock "AI site" look |
 | Magic UI (magicui.design) | 150+ animated components on shadcn/ui (marquee, number ticker, bento) | free components MIT; Pro templates paid, so we skip them | counters, marquees, small motion on shadcn builds |
-| Fancy Components (fancycomponents.dev) | experimental text and physics motion | not yet checked; read the licence first | playful type moments |
-| HorizonX (horizonx.so) | not yet opened | not yet checked | study first |
+| Fancy Components (fancycomponents.dev) | image trail, text highlighter, gravity physics, marquee along an SVG path (by Daniel Petho) | free and open source; licence file on GitHub still to read | playful type moments |
+| HorizonX (horizonx.so) | paid subscription library: UI kits, Figma files, shaders, textures, mockups, three.js scenes, MCP for agents | no free tier ($24.99 to $99.99 a month), so we skip it under our free-tools rule; browsing is free, so study only | taste reference only |
 | 21st.dev community (21st.dev/community/components) | community marketplace of shadcn/Tailwind components, blocks and hooks | community components are MIT per 21st's help docs; still check each component's own page before shipping | finding a specific component fast |
 
 Round 3 (Zayn, 4 Dec): Untitled UI, ReUI, Intent UI, Kibo UI, Craftwork and unstill added, alongside shadcn/ui, Animate UI and 21st.dev, which were already in the list.
