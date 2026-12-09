@@ -149,3 +149,8 @@ Study for one motif carried everywhere (the text cursor), the palette shown with
 
 ## Lesson (9 Dec): ship gate before showing, not after
 Try to break it No. 02 was shown to Zayn and its reel scheduled before `shipgate.py` had run; the gate then failed on missing KICKOFF picks, HUMAN.md, JOB.md and one over-saturated slide. Fixed the same day. Rule: run the ship gate before any draft goes to Zayn, and never schedule a post whose folder fails it.
+
+## References added (Zayn, 9 Dec)
+- **Motto symbols and Cresta** (`brand/learning/motto-symbols.md`): show every mark in its real home next to something familiar (an app icon beside Finder in the Dock); case studies run one element per frame, results as a list with one active row, the client's words last.
+- **Oripio Pulsemind** (`brand/learning/oripio-pulsemind.md`): AI speaks in one line tied to the user's own data with one button to accept; real units and one next action per screen. Skip its rainbow AI gradients and glass.
+- **Agent OS reel** (`brand/learning/agent-os-reel.md`): agents shown as a team with real counts; captions burned in.

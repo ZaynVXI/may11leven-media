@@ -21,13 +21,13 @@ ALWAYS_NOTES = ["thierry-rolin.md", "design-sweep.md", "openinghours.md", "colou
                 "steal-like-an-artist.md", "pxdx.md", "axion.md", "garde-and-nels.md", "motto.md", "lebedev.md"]
 
 SERVICES = {
-    "branding": dict(kw=["brand", "logo", "identity", "typograph", "color", "colour", "font", "packag"],
+    "branding": dict(kw=["brand", "logo", "identity", "typograph", "color", "colour", "font", "packag", "symbol"],
                      notes=["branding.md", "logo-identity.md", "brand-platform.md", "fonts.md", "luxury-minimal.md", "handi-skh.md", "kalypso.md", "betteroff.md"],
                      refs=["thierry-rolin", "motto", "handi", "skh", "lebedev-", "holographik-", "nuevo-", "kalypso", "betteroff", "logo-gallery"],
                      research=["Who the client's buyer is and the moment they meet the brand", "Three real competitors: what they look like and what they all repeat", "What the place, material or craft of the business looks like in real photos"]),
     "uiux": dict(kw=["ui", "ux", "interface", "unslop", "astryx", "hairline", "accessib", "mobbin", "better-", "usability", "journey", "cuj", "layout", "interaction"],
-                 notes=["design-engineering-guide.md", "ui-libraries-2.md", "uiux.md", "ui-details.md", "apps.md", "accessibility.md", "nngroup.md", "learnui.md", "design-systems.md", "memorisely.md"],
-                 refs=["x6sense", "ui-libraries", "garde-mios", "axion", "pxdx", "harvey", "darkproduct", "device-mockups"],
+                 notes=["oripio-pulsemind.md", "design-engineering-guide.md", "ui-libraries-2.md", "uiux.md", "ui-details.md", "apps.md", "accessibility.md", "nngroup.md", "learnui.md", "design-systems.md", "memorisely.md"],
+                 refs=["oripio-pulsemind", "x6sense", "ui-libraries", "garde-mios", "axion", "pxdx", "harvey", "darkproduct", "device-mockups"],
                  research=["Mobbin: 3+ shipped apps solving the same flow, and what they get wrong", "The user's worst day in this flow (errors, slow network, fraud, edge data)", "Accessibility needs of this audience (contrast, size, language, low-end phones)"]),
     "product": dict(kw=["product", "pmg-", "prototype", "assumption", "jtbd", "persona", "concept", "dfv", "hmw", "opportunity", "founder"],
                     notes=["product-research.md", "prototype-posts.md", "pxdx.md", "garde-and-nels.md", "founder-idea-test.md", "method.md"],
@@ -38,7 +38,7 @@ SERVICES = {
                 refs=["inspo-sites", "obys", "raw", "betteroff", "motto"],
                 research=["Awwwards: 3 recent Sites of the Day in this category and why they won", "What visitors come to do on this site (top three tasks)", "Speed and accessibility targets for the audience's devices"]),
     "ai": dict(kw=["ai", "agent", "llm", "prompt", "spec-the-ai", "guardrail", "genai", "mcp"],
-               notes=["ui-libraries-2.md", "ai-product-process.md", "ai-design-os.md", "genai.md", "qclay-ai.md", "harvey-redesign.md", "automation.md"],
+               notes=["agent-os-reel.md", "oripio-pulsemind.md", "ui-libraries-2.md", "ai-product-process.md", "ai-design-os.md", "genai.md", "qclay-ai.md", "harvey-redesign.md", "automation.md"],
                refs=["harvey", "axion", "pxdx"],
                research=["What the AI does when it is wrong, tricked or out of money (failure modes)", "Who checks its work and when a human takes over", "Real incidents of similar AI going wrong, with sources"]),
     "automation": dict(kw=["automat", "agent", "workflow", "mcp", "connector", "crm", "zapier", "ops"],
