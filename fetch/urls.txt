@@ -1,6 +1,3 @@
-snd_piano.mp3 https://cdn.freesound.org/previews/506/506692_11009121-hq.mp3
-sfx_stamp.mp3 https://cdn.freesound.org/previews/461/461888_9681967-hq.mp3
-sfx_typing.mp3 https://cdn.freesound.org/previews/365/365543_5407590-hq.mp3
-sfx_keys.mp3 https://cdn.freesound.org/previews/390/390324_4551270-hq.mp3
-sfx_city.mp3 https://cdn.freesound.org/previews/444/444659_4213224-hq.mp3
-sfx_paper.mp3 https://cdn.freesound.org/previews/353/353125_1196020-hq.mp3
+f_hessian_230.json https://api.polyhaven.com/files/hessian_230
+f_concrete_floor_02.json https://api.polyhaven.com/files/concrete_floor_02
+f_brown_photostudio_02.json https://api.polyhaven.com/files/brown_photostudio_02
