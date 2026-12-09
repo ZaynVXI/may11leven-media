@@ -17,9 +17,16 @@ Frame sheets (no faces): `brand/refs/ui-libraries/`. All of these install throug
 | Kibo UI (kibo-ui.com) | Gantt, kanban, calendars, code and rich-text editors, AI chat elements | MIT | complex app parts we'd otherwise build from scratch |
 | Craftwork | animated React components with code and build prompts | not yet checked; read the licence before any use | one showpiece moment |
 | unstill | motion components you can tweak in the browser | not yet checked; read the licence before any use | tuning motion before it goes into code |
+| React Bits (reactbits.dev) | animated text, backgrounds and interactive components | free; the official repo is MIT + Commons Clause (use in our and client sites, never resell the components); Pro is paid, so we skip it | one text or cursor moment on a site |
+| Aceternity UI (ui.aceternity.com) | hero effects, spotlight, 3D cards, sticky scroll | own Aceternity licence, with free and paid items; read the item's terms before client work | reference for one interaction; many effects are the stock "AI site" look |
+| Magic UI (magicui.design) | 150+ animated components on shadcn/ui (marquee, number ticker, bento) | free components MIT; Pro templates paid, so we skip them | counters, marquees, small motion on shadcn builds |
+| Fancy Components (fancycomponents.dev) | experimental text and physics motion | not yet checked; read the licence first | playful type moments |
+| HorizonX (horizonx.so) | not yet opened | not yet checked | study first |
 | 21st.dev community (21st.dev/community/components) | community marketplace of shadcn/Tailwind components, blocks and hooks | community components are MIT per 21st's help docs; still check each component's own page before shipping | finding a specific component fast |
 
 Round 3 (Zayn, 4 Dec): Untitled UI, ReUI, Intent UI, Kibo UI, Craftwork and unstill added, alongside shadcn/ui, Animate UI and 21st.dev, which were already in the list.
+
+Round 4 (Zayn, 9 Dec): React Bits, Aceternity UI, Magic UI, Fancy Components, HorizonX. Warning: aurora backgrounds, spotlight beams, gradient borders and shimmer text from these libraries ARE the AI-slop look anti-slop flags. Use at most one effect per site, restyled to our colours, and only where it means something.
 
 ## Rules for using them
 1. A library gives us the base, never the look. Restyle every piece to the project: our minimal colour rule, our type, one accent.

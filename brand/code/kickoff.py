@@ -99,7 +99,7 @@ def main():
     snotes = sorted({n for s in services for n in SERVICES[s]["notes"]} | set(ALWAYS_NOTES))
     snotes = [n for n in snotes if os.path.exists(J("brand", "learning", n))]
     srefs = sorted({r for r in refs for s in services for p in SERVICES[s]["refs"] if p in r})
-    slinks = [u for u in links if any(k in u.lower() for k in ("pxdx", "axion", "garde", "awwwards", "mobbin", "behance", "savee", "cosmos", "pinterest", "motto", "lebedev", "betteroff", "kalyp", "openinghours", "edoardolunardi", "thierryrolin", "louisraille", "conradhouse", "are.na", "x6sense", "reactbits", "animate-ui", "skiper", "affectui", "21st.dev", "boardui", "bencho", "untitledui", "reui", "intentui", "kibo-ui", "craftwork", "unstill", "unsection", "a1.gallery", "thefwa", "maxibestof", "collectui", "coolest.design", "ui-feed", "delights.design", "waviboy"))]
+    slinks = [u for u in links if any(k in u.lower() for k in ("pxdx", "axion", "garde", "awwwards", "mobbin", "behance", "savee", "cosmos", "pinterest", "motto", "lebedev", "betteroff", "kalyp", "openinghours", "edoardolunardi", "thierryrolin", "louisraille", "conradhouse", "are.na", "x6sense", "reactbits", "animate-ui", "skiper", "affectui", "21st.dev", "boardui", "bencho", "untitledui", "reui", "intentui", "kibo-ui", "craftwork", "unstill", "unsection", "a1.gallery", "thefwa", "maxibestof", "collectui", "coolest.design", "ui-feed", "delights.design", "waviboy", "reactbits", "aceternity", "magicui", "fancycomponents", "horizonx"))]
     research = [q for s in services for q in SERVICES[s]["research"]]
 
     out = [f"# Kickoff: {os.path.basename(os.path.abspath(job))}", "",
