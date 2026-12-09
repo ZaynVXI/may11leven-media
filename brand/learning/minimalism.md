@@ -57,3 +57,7 @@ One principle per study session. Each one is a rule we can check on a frame, not
 14. **Do the sum for them.** PXDX's paywall prices a yearly and a weekly plan in one unit (per week), so the buyer compares two numbers instead of dividing in their head. ERA's apartment card shows the key numbers without opening the flat. Minimal isn't fewer elements; it's less work for the person reading. A page with two prices in two units looks clean and is busy in the head.
    - Check: is there any place where the reader has to multiply, divide or convert to decide? If yes, show the result, in their unit, and keep the raw price as small print under it.
    - Ours: Akazi's plan sheet asks "How many days a week will you come?" first, then shows every plan per day you come, and one sentence with the month's cost of the best two plans.
+
+15. **Let the object hold the words.** Today's practice put four answers (taste, origin, brewing, what it is) on the four sides of one tea box, and the page beside it kept only a headline, four questions, one figure and the price. PXDX's P58 window does the reverse: a spec panel beside a spinning object. When the product can carry the information (a pack, a label, a plate, a sign), print it there and let the interface only point to it.
+   - Check: is any text on the page repeating what the product itself could show? Move it onto the product and keep one way to reach it.
+   - Ours: brand/practice/wed-isoko-after.jpg.

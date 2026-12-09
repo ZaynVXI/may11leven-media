@@ -62,3 +62,8 @@ This works with the 19 Nov correction above: length still follows the content, s
 - Any AI agent or automation piece (services 05 and 06) gets one canvas frame before any chat frame. Sources sit in a left lane, the agent sits in the middle, and the people it hands to sit in a right lane. Wires are orthogonal on the grid, solid, 1 px. Dashed is never used for a live link.
 - Every source card carries three things: type, name, and "answers: ..." in one line, plus when it last synced. A "never answers" card is solid, in the one warm colour, and its wire ends at a named person with their hours.
 - No bare training percentage. The score is a count over a test set (answered / handed over / made up). In motion, the test run is the reel: each question lights the source it was answered from (0.24 s, cubic-bezier(.22,1,.36,1)), and hand-offs travel the warm wire to the person. Reduced motion shows the final state.
+
+## Add to the skill: the object turns to answer, never on a loop (PXDX VR Interface)
+- A 3D product on a page or in a post never spins on its own. It turns only when a question or option is picked, by the shortest path, and stops square-on to the face that answers, with a fixed rest tilt (about -22 degrees) so one side shows depth. Tokens: --turn 0.9s cubic-bezier(.16,1,.3,1) for the object, --dur 0.24s for the UI around it. Reduced motion: no turn, the face simply changes.
+- The answer is printed on the object (pack, label, plate) and also exists as text in the page, announced through a polite live region. Shade each face from one fixed key light (darkness from the cosine of the face's angle), so the light stays put while the object turns.
+- In a reel: one take, the questions tapped in order, four turns in about 6 s, no cuts.

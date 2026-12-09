@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isoko black tea</title>
+<style>
+@font-face{font-family:FD;src:url(../../../fonts/library/funneldisplay/FunnelDisplay[wght].ttf);font-weight:300 800;font-display:swap}
+@font-face{font-family:FS;src:url(../../../fonts/library/funnelsans/FunnelSans[wght].ttf);font-weight:300 800;font-display:swap}
+:root{
+  --stone:#ECE7DE; --stone-2:#E2DCD1; --kraft:#CBB592; --kraft-ink:#2A2117;
+  --ink:#1F1A14; --ink-2:#5C5348; --line:#CFC7BA; --soil:#9E3F22; --soil-ink:#FFF8F2;
+  --ease:cubic-bezier(.16,1,.3,1); --turn:.9s; --dur:.24s; --rise:6px;
+}
+@media (prefers-reduced-motion:reduce){:root{--turn:0s;--dur:0s;--rise:0px}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--stone);color:var(--ink);font-family:FS,system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:22px 40px;font-size:13px}
+.bar .mark{font-family:FD;font-size:20px;font-weight:600;letter-spacing:-.01em;text-decoration:none}
+.bar nav{display:flex;gap:28px;color:var(--ink-2)}
+.bar nav a{text-decoration:none}
+.bar nav a[aria-current]{color:var(--ink)}
+.bar .bag{text-decoration:none}
+main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);min-height:calc(100vh - 70px)}
+/* stage */
+.stage{position:relative;display:grid;place-items:center;perspective:1400px;overflow:hidden}
+.stage::before{content:"";position:absolute;left:50%;top:50%;width:min(64%,560px);aspect-ratio:1;transform:translate(-50%,-44%);border-radius:50%;background:radial-gradient(closest-side,#F5F1EA,transparent);pointer-events:none}
+.plinth{position:absolute;left:50%;top:calc(50% + 196px);width:340px;height:34px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(31,26,20,.28),rgba(31,26,20,0));filter:blur(2px)}
+.box{position:relative;width:256px;height:348px;transform-style:preserve-3d;transform:scale(var(--s,1)) rotateX(-9deg) rotateY(var(--ry,-22deg));transition:transform var(--turn) var(--ease)}
+.face{position:absolute;inset:0;background:var(--kraft);color:var(--kraft-ink);padding:24px 22px 20px;display:flex;flex-direction:column;backface-visibility:hidden;overflow:hidden}
+.face::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .15 0 0 0 0 .08 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");mix-blend-mode:multiply;pointer-events:none}
+.face::after{content:"";position:absolute;inset:0;background:#1F1A14;opacity:var(--shade,0);transition:opacity var(--turn) var(--ease);pointer-events:none}
+.f0{transform:rotateY(0deg) translateZ(128px)}
+.f1{transform:rotateY(90deg) translateZ(128px)}
+.f2{transform:rotateY(180deg) translateZ(128px)}
+.f3{transform:rotateY(270deg) translateZ(128px)}
+.lid{position:absolute;left:0;top:0;width:256px;height:256px;background:#D4C09F;transform:rotateX(90deg) translateZ(128px)}
+.face .k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.78}
+.face .rule{height:1px;background:currentColor;opacity:.35;margin:10px 0}
+.f0 .name{font-family:FD;font-weight:600;font-size:52px;line-height:.95;letter-spacing:-.02em;margin-top:8px}
+.f0 .kind{font-size:13px;margin-top:6px}
+.f0 svg,.f2 svg{display:block;margin-top:auto}
+.f0 .foot{display:flex;justify-content:space-between;font-size:11px;margin-top:10px}
+.face h3{font-family:FD;font-weight:500;font-size:23px;line-height:1.1;margin:6px 0 0;letter-spacing:-.01em}
+.face p{font-size:13px;line-height:1.45;margin:8px 0 0}
+.face .note{margin-top:auto;font-size:11px;opacity:.85}
+.steps{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:22px 1fr;font-size:13px;line-height:1.35}
+.steps b{font-family:FD;font-weight:500}
+.f2 .pin{font-size:11px;margin-top:6px}
+/* copy column */
+.copy{padding:56px 56px 40px 8px;display:flex;flex-direction:column}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:99px;color:var(--ink-2);white-space:nowrap}
+h1{font-family:FD;font-weight:500;font-size:44px;line-height:1.04;letter-spacing:-.02em;margin:18px 0 0;max-width:12ch;text-wrap:balance}
+.lede{color:var(--ink-2);margin:14px 0 0;max-width:38ch}
+.qs{margin:34px 0 0;padding:4px;background:var(--stone-2);border-radius:16px;display:grid;gap:2px}
+.q{all:unset;box-sizing:border-box;display:grid;grid-template-columns:34px 1fr;align-items:center;padding:13px 14px;border-radius:12px;cursor:pointer;color:var(--ink-2);transition:background var(--dur) var(--ease),color var(--dur) var(--ease)}
+.q .n{font-size:12px;font-variant-numeric:tabular-nums}
+.q .t{font-size:15px}
+.q:hover{color:var(--ink)}
+.q[aria-selected=true]{background:#FBF9F5;color:var(--ink);box-shadow:0 1px 2px rgba(31,26,20,.08),0 4px 10px rgba(31,26,20,.06)}
+.q:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.proof{margin:26px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:baseline}
+.proof .big{font-family:FD;font-weight:400;font-size:44px;line-height:1;letter-spacing:-.02em;grid-row:span 2}
+.proof .src{font-size:12px;color:var(--ink-2)}
+.buy{margin-top:auto;padding-top:28px;display:flex;align-items:center;gap:16px}
+.price{display:flex;flex-direction:column}
+.price b{font-family:FD;font-weight:500;font-size:22px;font-variant-numeric:tabular-nums}
+.price span{font-size:12px;color:var(--ink-2)}
+.add{all:unset;box-sizing:border-box;margin-left:auto;background:var(--soil);color:var(--soil-ink);padding:15px 26px;border-radius:12px;font-weight:600;cursor:pointer;transition:transform var(--dur) var(--ease)}
+.add:active{transform:scale(.98)}
+.add:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:820px){
+  .bar{padding:16px 20px}.bar nav{display:none}
+  main{grid-template-columns:1fr}
+  .stage{height:460px}
+  .copy{padding:0 20px 120px}
+  .qs{order:-1;margin:0 0 28px}
+  .stage{height:430px;--s:.78}
+  .plinth{top:calc(50% + 150px);width:270px}
+  h1{font-size:34px}
+  .buy{position:fixed;left:0;right:0;bottom:0;padding:14px 20px calc(14px + env(safe-area-inset-bottom));background:rgba(236,231,222,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="mark" href="#">Isoko</a>
+  <nav aria-label="Main"><a href="#" aria-current="page">Teas</a><a href="#">Our hills</a><a href="#">Wholesale</a></nav>
+  <a class="bag" href="#">Bag (0)</a>
+</header>
+<main>
+  <section class="stage" aria-label="The Isoko tea box">
+    <div class="plinth" aria-hidden="true"></div>
+    <div class="box" id="box">
+      <div class="lid" aria-hidden="true"></div>
+      <div class="face f0" id="face-0" role="tabpanel" aria-labelledby="q-0">
+        <span class="k">Loose leaf</span>
+        <div class="name">Isoko</div>
+        <div class="kind">Black tea</div>
+        <svg width="212" height="74" viewBox="0 0 184 64" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 52 C20 40 34 30 52 34 S86 20 104 26 S140 12 184 22"/><path d="M0 60 C24 52 44 44 66 48 S106 36 128 42 S160 34 184 38" opacity=".6"/></svg>
+        <div class="rule"></div>
+        <div class="foot"><span>Nyaruguru, Rwanda</span><span>100 g net</span></div>
+      </div>
+      <div class="face f1" id="face-1" role="tabpanel" aria-labelledby="q-1">
+        <span class="k">01 · Taste</span>
+        <h3>Brisk and bright, with a little malt.</h3>
+        <p>Strong enough to take milk. Drink it plain in the afternoon, with milk at breakfast.</p>
+        <p class="note">Our tasting note, not a lab test.</p>
+      </div>
+      <div class="face f2" id="face-2" role="tabpanel" aria-labelledby="q-2">
+        <span class="k">02 · Where it grows</span>
+        <h3>Nyaruguru District, Southern Province</h3>
+        <p>Grown on high ground by cooperative farmers, then packed by hand in Kigali.</p>
+        <svg width="212" height="80" viewBox="0 0 184 70" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 58 C20 44 34 34 52 38 S86 22 104 28 S140 14 184 24"/><path d="M0 66 C24 58 44 50 66 54 S106 42 128 48 S160 40 184 44" opacity=".6"/><circle cx="104" cy="28" r="3.2" fill="currentColor" stroke="none"/></svg>
+        <div class="pin">Nyaruguru, marked by the dot. A drawing, not a map.</div>
+      </div>
+      <div class="face f3" id="face-3" role="tabpanel" aria-labelledby="q-3">
+        <span class="k">03 · How to brew</span>
+        <ol class="steps">
+          <li><b>1</b><span>One teaspoon, about 2.5 g, for a 250 ml cup.</span></li>
+          <li><b>2</b><span>Water just off the boil.</span></li>
+          <li><b>3</b><span>Three to four minutes. Five if you add milk.</span></li>
+        </ol>
+        <p class="note">Our suggestion. Taste at three minutes and decide.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="copy">
+    <div class="tags"><span class="tag">Black tea</span><span class="tag">100 g loose leaf</span><span class="tag">Packed in Kigali</span></div>
+    <h1>Rwandan tea, packed at home.</h1>
+    <p class="lede">Ask the box. Each answer is printed on a side of it.</p>
+
+    <div class="qs" role="tablist" aria-label="Ask the box" aria-orientation="vertical">
+      <button class="q" role="tab" id="q-0" aria-controls="face-0" aria-selected="true" tabindex="0"><span class="n">00</span><span class="t">What is it?</span></button>
+      <button class="q" role="tab" id="q-1" aria-controls="face-1" aria-selected="false" tabindex="-1"><span class="n">01</span><span class="t">What does it taste like?</span></button>
+      <button class="q" role="tab" id="q-2" aria-controls="face-2" aria-selected="false" tabindex="-1"><span class="n">02</span><span class="t">Where does it grow?</span></button>
+      <button class="q" role="tab" id="q-3" aria-controls="face-3" aria-selected="false" tabindex="-1"><span class="n">03</span><span class="t">How do I brew it?</span></button>
+    </div>
+
+    <div class="proof">
+      <span class="big">2.7%</span>
+      <span>of Rwanda's tea is sold locally.</span>
+      <span class="src">The rest leaves, about 97.3% of it in raw form. NAEB, About Rwanda Tea, published with its 2023/24 export figures.</span>
+    </div>
+
+    <div class="buy">
+      <div class="price"><b>RWF 4,500</b><span>100 g · concept price</span></div>
+      <button class="add" type="button">Add to bag</button>
+    </div>
+  </section>
+</main>
+<p class="sr" aria-live="polite" id="live"></p>
+<script>
+(function(){
+  var box=document.getElementById('box'),tabs=[].slice.call(document.querySelectorAll('.q')),
+      faces=[].slice.call(document.querySelectorAll('.face')),live=document.getElementById('live');
+  var TILT=-22, LIGHT=-38, cur=0, angle=0;
+  function shade(){
+    faces.forEach(function(f,i){
+      var a=(i*90+angle+TILT-LIGHT)*Math.PI/180, c=Math.max(0,Math.cos(a));
+      f.style.setProperty('--shade',(0.46-0.42*c).toFixed(3));
+    });
+  }
+  function go(i,focus){
+    var d=((cur-i)*90)%360; if(d>180)d-=360; if(d<-180)d+=360;
+    angle+=d; cur=i;
+    box.style.setProperty('--ry',(angle+TILT)+'deg');
+    tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});
+    faces.forEach(function(f,k){f.setAttribute('aria-hidden',k!==i)});
+    live.textContent=faces[i].innerText.replace(/\s+/g,' ');
+    if(focus)tabs[i].focus();
+    shade();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){go(i)});
+    t.addEventListener('keydown',function(e){
+      var k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
+      if(k){e.preventDefault();go((cur+k+4)%4,true)}
+      if(e.key==='Home'){e.preventDefault();go(0,true)}
+      if(e.key==='End'){e.preventDefault();go(3,true)}
+    });
+  });
+  faces.forEach(function(f,k){f.setAttribute('aria-hidden',k!==0)});
+  shade();
+  var q=new URLSearchParams(location.search).get('face'); if(q)go(+q);
+})();
+</script>
+</body>
+</html>

@@ -148,3 +148,9 @@ Rule: a mockup only *presents* our work. The screens, packaging and type are alw
 - **theinspirationgrid.com** (identity write-ups with full-size images reachable from the workspace; Obrazur's Helione).
 - **contra.com** project pages (studios post dated projects there; Obrazur's SkillShift, 13 Jun 2026).
 - Reachable from the workspace today: dribbble.com/PXDX (curl), cdn.dribbble.com, theinspirationgrid.com, contra.com, videinfra.com, visie.io, dappasol.com, wearemotto.com/portfolio/* pages. Refused at the permission step: wearemotto.com home and /work, and all the galleries.
+
+- **curated.design** (2,940 sites cut into reusable sections, with an MCP for coding agents; good for seeing what everyone's agent will assemble, so we can avoid it). Home loads in a headless browser.
+- **aperios-design.co.uk** (Aperios Design, Cambridge UK: one blue, PP Editorial Old over PP Neue Montreal, the industries as falling pills). Loads in a headless browser; computed styles readable.
+- **mesh3d.gallery** (Three.js and WebGPU sites with a short written description, stack and page weight per entry; G. Colombel's portfolio).
+- **bunqlabs.com/insights** (BUNQ LABS' write-ups of their Codrops case studies; Why Zero's engineering numbers).
+- Reachable today: minimal.gallery and curated.design (headless browser), godly.website (plain fetch only; the browser timed out), dribbble.com/PXDX profile (curl; shot pages return an empty 202 bot hold, left alone), cdn.dribbble.com, wearemotto.com/portfolio/protege (after a search returned it). Refused: land-book.com 403, siteinspire.com 429, lapa.ninja 403.
