@@ -34,3 +34,18 @@ Round 4 (Zayn, 9 Dec): React Bits, Aceternity UI, Magic UI, Fancy Components, Ho
 3. affectUI is the default starting point for agent products. Its autonomy dial ("Always ask / If risky / Full auto") and approval gates match our positioning on what an AI agent does when it's wrong or tricked.
 4. Free tiers only. Note the licence of every component used in the job's CREDITS.md.
 5. Run better-accessibility and a reduced-motion check on anything animated before it ships.
+
+## Links (picked up by the kickoff scan)
+- https://ui.shadcn.com
+- https://www.untitledui.com/react
+- https://intentui.com
+- https://reui.io
+- https://www.kibo-ui.com
+- https://reactbits.dev
+- https://magicui.design
+- https://animate-ui.com
+- https://ui.aceternity.com
+- https://fancycomponents.dev
+- https://21st.dev/community/components
+- https://craftwork.design
+- https://horizonx.so (paid, study only)

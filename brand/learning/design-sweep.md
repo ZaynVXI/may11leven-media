@@ -65,3 +65,5 @@ Then one line: **what we take into the next job,** transformed, never copied.
 - Content ideas: "found in AI answers" (AI search visibility as a service angle), "AI that still sounds like you", "a site that brings leads, not just looks good".
 
 - Waviboy reference library (Zayn, 6 Dec): the link didn't open from the workspace and search didn't find it. Open it in the built-in browser when that's connected, or ask Zayn to resend.
+
+Gallery links: https://www.unsection.com · https://www.a1.gallery · https://thefwa.com · https://maxibestof.one · https://collectui.com · https://coolest.design · https://ui-feed.dev · https://delights.design
