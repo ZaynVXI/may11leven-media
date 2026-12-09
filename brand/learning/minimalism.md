@@ -45,3 +45,7 @@ One principle per study session. Each one is a rule we can check on a frame, not
 11. **Show what's next as unfinished.** On Nuevo.Tokyo's grid one tile is an index set like a boot screen: "LOADING…", then numbered rows (01 AGRA, 02 VWFNDR CAMERA, 03 JAPANESE GRADIENTS) and a fourth row that is still a half-filled bar. The unfinished row is the teaser. There is no date, no "coming soon" and no extra graphic; the progress is the promise.
    - Check: does the frame announce something that isn't ready? Show how far along it truly is (a bar, a stack, a count), never an adjective. If you can't show true progress, don't announce it.
    - Ours: the freebie index (Brand Clinic 01, Homepage Review 02, Automation Map 03, 04 ▒▒) in Plex Mono on Ink, the next number a bar filled to its real progress.
+
+12. **Swap one letter, never add one.** On Motto's shelf, Jitter's card sets "Design in motion. Now with AI." in one heavy black grotesk on pale grey; the g of "Design" and the A of "AI" are replaced by two small drawn characters. Nothing else is added: no illustration beside the words, no second headline. The swap is the idea, and the sentence still reads at a glance.
+   - Check: can you remove every graphic and keep the idea inside the headline? If one letter can carry it, cut the separate image.
+   - Ours: a real object stands in for one letter, never a cartoon (the o of "booked" as our Bone booking pill seen end-on, the i of "brief" as a pencil on its spec sheet). One swap per headline, the rest set straight.
