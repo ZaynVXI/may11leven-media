@@ -5,19 +5,22 @@ exec(open(SRC + 'slides3.py').read().split('S=[]')[0].replace('RIDGE ROAD', 'STA
 SW = M['SW']
 LAB = '#59615A'
 S = []
-# 1 cover: approved render
-S.append('<section class="s" id="p1"><img src="../../../built-from-points/01/s1.jpg" style="width:1080px;height:1350px;display:block" alt=""></section>')
-# 2 the clock
-card = lambda bg, fg, k, v, n: f'<div style="background:{bg};border-radius:20px;padding:22px 24px;color:{fg}"><div class="lab" style="font-size:14px;opacity:.75">{k}</div><div style="font:500 52px DM;margin-top:6px">{v}</div><div class="lab" style="font-size:13px;opacity:.85;margin-top:2px">{n}</div></div>'
-S.append(f'''<section class="s" id="p2" style="background:{HILL}">
-<img src="../img/hands_cherry.jpg" style="position:absolute;left:-470px;top:0;height:1350px" alt="">
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,19,.55) 0%,rgba(14,26,19,0) 22%,rgba(14,26,19,0) 38%,rgba(14,26,19,.94) 74%)"></div>
-{HDR(MIST, 'The clock')}
-<div class="d" style="position:absolute;left:64px;right:64px;bottom:430px;font-size:112px;color:{MIST}">Cherry starts to turn<br>once it's picked.</div>
-<div class="r" style="position:absolute;left:64px;width:950px;bottom:316px;color:{MIST};opacity:.9">In washing-station trials, faster cherry scored higher in the cup.</div>
-<div style="position:absolute;left:64px;right:64px;bottom:96px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
-{card(MIST, HILL, 'Picked to processed', '3 to 4 hrs', 'Scored higher')}{card('rgba(238,240,236,.14)', MIST, 'Picked to processed', '7 hrs', 'Scored lower')}</div>
-<div class="lab" style="position:absolute;left:64px;bottom:52px;font-size:13px;color:{MIST};opacity:.7">Washing-station trials · published research</div></section>''')
+# 1 cover: one cherry on a pale seamless
+S.append(f'''<section class="s" id="p1" style="background:#E6E8E4">
+<img src="r1b.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div class="lab" style="position:absolute;left:64px;top:60px;color:{LAB}">Same Day · Concept</div>
+<div class="q" style="position:absolute;left:64px;bottom:150px;width:760px;color:{HILL}">A brand built from<br>one fact about cherry.</div>
+<div class="r" style="position:absolute;left:64px;bottom:76px;font-size:26px;color:{LAB}">Concept work, not a client.</div></section>''')
+# 2 the clock: bright, photo in a quiet card
+card = lambda bg, fg, k, v, n: f'<div style="background:{bg};border-radius:20px;padding:24px 26px;color:{fg}"><div class="lab" style="font-size:14px;opacity:.7">{k}</div><div style="font:500 56px DM;margin-top:8px">{v}</div><div class="lab" style="font-size:14px;opacity:.8;margin-top:4px">{n}</div></div>'
+S.append(f'''<section class="s" id="p2" style="background:#E6E8E4">
+<div class="lab" style="position:absolute;left:64px;top:60px;color:{LAB}">The clock</div>
+<div class="q" style="position:absolute;left:64px;top:112px;width:700px;color:{HILL}">Cherry starts to turn<br>once it's picked.</div>
+<div class="r" style="position:absolute;left:660px;top:122px;width:356px;font-size:26px;color:{LAB}">In washing-station trials, faster cherry scored higher in the cup.</div>
+<img src="../img/hands_cherry.jpg" style="position:absolute;left:64px;top:300px;width:952px;height:640px;object-fit:cover;object-position:50% 45%;border-radius:28px;box-shadow:0 30px 60px -34px rgba(19,36,26,.35)" alt="">
+<div style="position:absolute;left:64px;right:64px;top:974px;display:grid;grid-template-columns:1fr 1fr;gap:14px">
+{card('#FFFFFF', HILL, 'Picked to processed', '3 to 4 hrs', 'Scored higher')}{card('#D5D9D3', HILL, 'Picked to processed', '7 hrs', 'Scored lower')}</div>
+<div class="lab" style="position:absolute;left:64px;top:1250px;font-size:13px;color:{LAB}">Washing-station trials · published research</div></section>''')
 # 3-6 bright clean shots on a pale seamless: tag, sheet, dark card, tube S; quiet type
 Q = "<style>.q{font-family:BG;font-variation-settings:'wdth' 100,'wght' 600,'opsz' 60;font-size:60px;line-height:1.04;letter-spacing:-.02em}</style>"
 S.append(Q)

@@ -52,6 +52,16 @@ elif MODE in ("card", "darkcard"):
     R.area((-.7, -.5, .9), (0, 0, 0), size=.9, energy=190, color=(1, .98, .95))
     if MODE == "card": R.camera((.0, -.01, 2.1), (0, 0, 0), lens=60, fstop=11)
     else: R.camera((.05, -.95, 1.0), (0, 0, 0), lens=60, fstop=9, focus=(0, 0, 0))
+elif MODE == "cherry":
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=.0105, location=(.012, -.02, .0098), segments=64, ring_count=32)
+    ch = bpy.context.object; ch.scale = (1, 1, .93); ch.data.materials.append(flat("7A1220", .5)); [setattr(p, "use_smooth", True) for p in ch.data.polygons]
+    cu = bpy.data.curves.new("st", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = .0007; cu.bevel_resolution = 6
+    sp = cu.splines.new("BEZIER"); sp.bezier_points.add(2)
+    for bp, p in zip(sp.bezier_points, [(.012, -.02, .0185), (.0145, -.017, .0225), (.0185, -.013, .0245)]):
+        bp.co = p; bp.handle_left_type = bp.handle_right_type = "AUTO"
+    so = bpy.data.objects.new("stem", cu); sc.collection.objects.link(so); cu.materials.append(flat("4A3A22", .7))
+    R.area((-.4, -.4, .5), (0, 0, 0), size=.5, energy=45, color=(1, .98, .95))
+    R.camera((-.02, -.28, .42), (.01, -.03, .008), lens=85, fstop=6.0, focus=(.012, -.02, .01))
 else:  # tube S
     def arc(cx, cy, r, a0, a1, n=40): return [(cx + r * math.cos(a0 + (a1 - a0) * i / n), cy + r * math.sin(a0 + (a1 - a0) * i / n), 0) for i in range(n + 1)]
     L, r = .17, .075
