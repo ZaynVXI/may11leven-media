@@ -1,7 +1,7 @@
 """Same Day LinkedIn document: 9 pages, 1080x1350 @2x."""
 import os, asyncio, json
 SRC = '../../../built-from-points/01/build/'
-exec(open(SRC + 'slides3.py').read().split('S=[]')[0].replace("open('mark.json')", "open('" + SRC + "mark.json')"))
+exec(open(SRC + 'slides3.py').read().split('S=[]')[0].replace('RIDGE ROAD', 'STATION 14').replace('Coffee farmers in Rwanda', 'Coffee farmers').replace("open('mark.json')", "open('" + SRC + "mark.json')"))
 SW = M['SW']
 LAB = '#59615A'
 S = []
@@ -21,20 +21,26 @@ S.append(f'''<section class="s" id="p2" style="background:{HILL}">
 # 3 the gap: macro of a kraft tag on the hessian, one tiny printed line
 S.append(f'''<section class="s" id="p3" style="background:#2A1D12">
 <img src="r_tag.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
-<div style="position:absolute;left:0;right:0;bottom:0;height:420px;background:linear-gradient(180deg,rgba(24,17,11,0) 0%,rgba(24,17,11,.7) 60%,rgba(24,17,11,.85) 100%)"></div>
+
 <div class="lab" style="position:absolute;left:64px;top:58px;color:{MIST};opacity:.8">The gap</div>
 <div class="d" style="position:absolute;left:64px;bottom:150px;font-size:104px;color:{MIST}">Most stations are a line<br>of small print.</div>
 <div class="r" style="position:absolute;left:64px;bottom:72px;color:{MIST};opacity:.85">The station shapes the cup. On the bag, it gets one line.</div></section>''')
-# 4-6 the sheets on hessian
-for i, (img, lab, h, sub) in enumerate([('r_d3', '01 · The points', 'Every point is a farm.', 'Each one labelled with the time its cherry left. Times are illustrative.'),
-                                       ('r_d4', '02 · The road', 'One road down the hill.', 'It switches back through every farm to the station.'),
-                                       ('r_d5', '03 · The mark', 'The road becomes the S.', 'The station sits apart, a full stop. Same Day.')]):
-    S.append(f'''<section class="s" id="p{4+i}" style="background:#3A2A1C">
-<img src="{img}.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
-<div style="position:absolute;left:0;right:0;bottom:0;height:470px;background:linear-gradient(180deg,rgba(24,17,11,0) 0%,rgba(24,17,11,.78) 45%,rgba(24,17,11,.92) 100%)"></div>
-<div class="lab" style="position:absolute;left:64px;bottom:262px;color:{MIST};opacity:.75">{lab}</div>
-<div class="d" style="position:absolute;left:64px;bottom:150px;font-size:104px;color:{MIST}">{h}</div>
-<div class="r" style="position:absolute;left:64px;bottom:72px;color:{MIST};opacity:.82">{sub}</div></section>''')
+# 4-6 three different shots: flat lay on stone, grazing along the road, mark printed on the sack
+S.append(f'''<section class="s" id="p4" style="background:#8A7E68">
+<img src="r4.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div class="lab" style="position:absolute;left:64px;top:58px;color:{HILL};opacity:1">01 · The points</div>
+<div class="d" style="position:absolute;left:64px;top:118px;font-size:104px;color:{HILL}">Every point<br>is a farm.</div>
+<div class="r" style="position:absolute;left:64px;top:340px;width:520px;color:#0B1510;opacity:1">Each one labelled with the time its cherry left. Times are illustrative.</div></section>''')
+S.append(f'''<section class="s" id="p5" style="background:#1A120B">
+<img src="r5.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div class="lab" style="position:absolute;left:64px;top:58px;color:{MIST};opacity:.75">02 · The road</div>
+<div class="d" style="position:absolute;left:64px;top:118px;font-size:104px;color:{MIST}">One road<br>down the hill.</div>
+<div class="r" style="position:absolute;left:64px;top:340px;width:600px;color:{MIST};opacity:.85">It switches back through every farm to the station.</div></section>''')
+S.append(f'''<section class="s" id="p6" style="background:#B07A33">
+<img src="r6.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div class="lab" style="position:absolute;left:64px;bottom:158px;color:#0B1510;opacity:1">03 · The mark</div>
+<div class="d" style="position:absolute;left:64px;bottom:76px;font-size:72px;color:{HILL}">The road becomes the S.</div>
+<div class="r" style="position:absolute;left:64px;bottom:34px;font-size:28px;color:#0B1510;opacity:1">The station sits apart, a full stop. Same Day.</div></section>''')
 # 7 construction: real measurements of the approved mark
 g = ''.join(f'<line x1="{i}" y1="0" x2="{i}" y2="12"/><line x1="0" y1="{i}" x2="12" y2="{i}"/>' for i in range(13))
 bends = [((4.317, 2.396), (2.8, 2.55), (2.8, 4.075)), ((2.8, 4.075), (2.8, 5.6), (4.313, 5.789)),
