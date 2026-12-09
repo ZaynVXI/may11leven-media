@@ -154,3 +154,11 @@ Try to break it No. 02 was shown to Zayn and its reel scheduled before `shipgate
 - **Motto symbols and Cresta** (`brand/learning/motto-symbols.md`): show every mark in its real home next to something familiar (an app icon beside Finder in the Dock); case studies run one element per frame, results as a list with one active row, the client's words last.
 - **Oripio Pulsemind** (`brand/learning/oripio-pulsemind.md`): AI speaks in one line tied to the user's own data with one button to accept; real units and one next action per screen. Skip its rainbow AI gradients and glass.
 - **Agent OS reel** (`brand/learning/agent-os-reel.md`): agents shown as a team with real counts; captions burned in.
+
+## Evolve every piece (Zayn, 9 Dec: "our work is not evolving... everything feels the same with no creativity or innovation")
+Diagnosis: posts after Same Day reused one formula (cream or dark page, serif headline, mono labels, chat bubbles, paper slip, closing question card) and explained too much.
+1. No series template. Each new piece picks a format not used in our last 5 posts (object film, live website, a mark tested where it lives, a single image, sound-led piece, interactive tool). Name the format and the last 5 formats in KICKOFF.md.
+2. At most one sentence on screen per frame; the caption carries the explaining.
+3. Idea before layout: three rough directions that differ in format, not just colour. Zayn picks; the safest is not the default.
+4. Motion first for reels: build the film, then pull stills from it, never the other way round.
+5. Before showing, put the piece beside our last 5 posts and beside Motto. If it reads as ours-as-usual, it goes back.
