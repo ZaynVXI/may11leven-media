@@ -25,12 +25,12 @@ Research questions for this service:
   - How the mentors posted a similar piece (format, length, caption)
 
 ## Picks (one line each; paths in backticks, links as full URLs)
-- problem: <the real problem and the gap, in one or two sentences>
-- skills_picked: <at least 6 skills, each with why>
-- skills_left_out: <obvious ones not used, and why>
-- tools_picked: <Figma, Blender, GIMP, Playwright, ffmpeg and the rest: which and why, or why not>
-- refs_opened: <at least 3 reference images or video sheets actually opened, in backticks, with what each teaches>
-- notes_read: <at least 3 learning notes read, in backticks>
-- links_opened: <at least 2 mentor or design-site URLs opened today, with what was found>
-- research_findings: <answers to the research questions, with at least 3 source URLs>
-- sweep_today: <what is trending on the design sites today, why, and what problem people are solving>
+- problem: Property managers in East Africa want AI assistants on WhatsApp, but rental scams already run on WhatsApp and M-Pesa (fake agents, copied listings, deposits to strangers). A careless assistant adds new routes for theft; the gap is an assistant that talks but can't move money.
+- skills_picked: may11leven-design-workflow (order of work), may11leven-blender and render-realism (key board hero), may11leven-reels (30 s cut), may11leven-anti-slop and unslop (no AI tells in UI or copy), humanizer and stop-slop (caption), may11leven-agent-guardrails (the four attacks and the rule), may11leven-human-touch (HUMAN.md), better-accessibility (contrast), may11leven-preflight (100% check).
+- skills_left_out: figma (series frame already exists as HTML from No. 01; no new system to hand over), gimp (finishing done in the render pipeline with grain and vignette), remotion and hyperframes (HTML frame render was enough), canva (exports only, not needed).
+- tools_picked: Blender via bpy (hero), Playwright (slides and reel frames), ffmpeg (reel encode), Python mix with pyloudnorm (sound), Unsplash connector (dusk photo), Openverse bridge (CC0 sounds), Buffer (scheduling).
+- refs_opened: `brand/refs/harvey/11eae186.jpg` (one decision per frame), `brand/refs/axion/settle-bank-feed.jpg` (real UI on material), `brand/refs/lebedev-reel-207abe5b.jpg` (client world behind the work), `brand/refs/pxdx-3d-ui/02.jpg` (UI in a lit scene), `posts/try-to-break-it/01/v2/s3.jpg` and `posts/try-to-break-it/01/v2/contact-v2.jpg` (series frame).
+- notes_read: `brand/learning/harvey-redesign.md`, `brand/learning/ui-libraries-2.md`, `brand/learning/thierry-rolin.md`, `brand/learning/openinghours.md`, `brand/learning/design-sweep.md`.
+- links_opened: https://www.pulse.co.ke/story/house-hunting-like-a-pro-tricks-used-by-fraudsters-and-how-to-avoid-them-2025070510135961615 (scam patterns), https://www.schneier.com/?p=70633 (hidden white-text prompt in a document), https://maxibestof.one/websites?page=680 (agency and property site categories).
+- research_findings: scammers rent a real flat then collect deposits from many people, and copy real photos at a lower price with an upfront viewing fee (https://www.pulse.co.ke/story/house-hunting-like-a-pro-tricks-used-by-fraudsters-and-how-to-avoid-them-2025070510135961615); a 300-word prompt hidden in white size-one text in a document hijacked an AI assistant (https://www.schneier.com/?p=70633); free motion libraries such as Magic UI are MIT, which matters for the live assistant build (https://designrevision.com/alternatives/magic-ui).
+- sweep_today: galleries (maxibestof, collectui, a1.gallery) lean on animated hero effects and glass cards; the problem people solve is standing out from template sites. We answer with real material and a visible system instead of effects.

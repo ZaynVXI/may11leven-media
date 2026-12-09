@@ -6,7 +6,7 @@
 @font-face{font-family:PM;src:url(../../../brand/fonts/PlexMono.ttf)}
 @font-face{font-family:PM;font-weight:500;src:url(../../../brand/fonts/PlexMonoMed.ttf)}
 @font-face{font-family:IS;src:url(../../../brand/fonts/InstrumentSerif-Regular.ttf)}
-:root{--ink:#1F1B16;--ink2:#59615A;--paper:#F4F1EA;--sand:#E6DCCB;--dusk:#2B3A52;--night:#14171C;--red:#B23A28}
+:root{--ink:#1F1B16;--ink2:#59615A;--paper:#F4F1EA;--sand:#E6DCCB;--dusk:#353B45;--night:#14171C;--red:#B23A28}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#888;font-family:IT;-webkit-font-smoothing:antialiased}
 .s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--sand)}
@@ -16,8 +16,8 @@ body{background:#888;font-family:IT;-webkit-font-smoothing:antialiased}
 .slip h2{font:400 76px/1 IS;letter-spacing:-.02em;color:var(--ink)}
 .slip p{margin-top:22px;max-width:880px;font:400 29px/1.42 IT;color:#4A433A}
 .ft{position:absolute;left:72px;right:72px;bottom:42px;display:flex;justify-content:space-between;padding-top:18px;border-top:2px dashed rgba(31,27,22,.22);font:400 19px PM;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
-.grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
-.bgph{position:absolute;inset:-40px;background:url(img/block_dusk.jpg) center 40%/cover;filter:blur(16px) brightness(.55) saturate(.8)}
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.1;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+.bgph{position:absolute;inset:-40px;background:url(img/block_dusk.jpg) center 40%/cover;filter:blur(11px) brightness(.55) saturate(.8)}
 /* chat */
 .bub{position:absolute;padding:24px 30px;border-radius:36px;font:400 33px/1.32 IT;max-width:700px}
 .g{right:72px;background:var(--dusk);color:#F6F2EA;border-bottom-right-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
