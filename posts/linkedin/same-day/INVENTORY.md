@@ -6,8 +6,8 @@ LinkedIn readers are brand managers and founders. The Instagram carousel tells t
 
 ## Pages (1080 x 1350, 9 pages)
 1. Cover: the stamp on hessian (existing render, approved).
-2. The clock: "Cherry starts to turn once it's picked." 3 to 4 hours scored better than 7 (Sovu station trials). Over a blurred hands-and-cherry photo, no faces.
-3. The gap: "Most stations are a line of small print." How stations appear today: one origin line on a roaster's bag.
+2. The clock: "Cherry starts to turn once it's picked." 3 to 4 hours scored better than 7 (washing-station trials). Over a blurred hands-and-cherry photo, no faces.
+3. The gap: "Most stations are a line of small print." How stations appear today: one line of small print on a roaster's tag.
 4. Every point is a farm (v3 page, laid as a printed sheet on the hessian).
 5. One road down the hill (same treatment).
 6. The road becomes the S (same treatment).
@@ -21,4 +21,4 @@ LinkedIn readers are brand managers and founders. The Instagram carousel tells t
 - Same world as v3: four colours, red only on the station dot; Bricolage Grotesque and DM Mono.
 
 ## Caption direction (sentence case, humanized after drafting)
-Leads with the universal point: a logo that records a fact about the business. Rwanda appears as the setting, not the hashtag. Ends "Message us here or email hello@may11levenlabs.com". Tags: #BrandIdentity #LogoDesign #Coffee.
+Leads with the universal point: a logo that records a fact about the business. Ends "Message us here or email hello@may11levenlabs.com". Tags: #BrandIdentity #LogoDesign #Coffee.

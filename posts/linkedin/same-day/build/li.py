@@ -14,17 +14,17 @@ S.append(f'''<section class="s" id="p2" style="background:{HILL}">
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,19,.55) 0%,rgba(14,26,19,0) 22%,rgba(14,26,19,0) 38%,rgba(14,26,19,.94) 74%)"></div>
 {HDR(MIST, 'The clock')}
 <div class="d" style="position:absolute;left:64px;right:64px;bottom:430px;font-size:112px;color:{MIST}">Cherry starts to turn<br>once it's picked.</div>
-<div class="r" style="position:absolute;left:64px;width:950px;bottom:316px;color:{MIST};opacity:.9">In trials at a Rwandan station, faster cherry scored higher in the cup.</div>
+<div class="r" style="position:absolute;left:64px;width:950px;bottom:316px;color:{MIST};opacity:.9">In washing-station trials, faster cherry scored higher in the cup.</div>
 <div style="position:absolute;left:64px;right:64px;bottom:96px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
 {card(MIST, HILL, 'Picked to processed', '3 to 4 hrs', 'Scored higher')}{card('rgba(238,240,236,.14)', MIST, 'Picked to processed', '7 hrs', 'Scored lower')}</div>
-<div class="lab" style="position:absolute;left:64px;bottom:52px;font-size:13px;color:{MIST};opacity:.7">Sovu station trials, Huye · reported by The New Times</div></section>''')
-# 3 the gap: the roaster label as a printed sheet on the hessian (same set as 4 to 6)
-S.append(f'''<section class="s" id="p3" style="background:#3A2A1C">
-<img src="r_label.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
-<div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(24,17,11,0) 0%,rgba(24,17,11,.78) 45%,rgba(24,17,11,.92) 100%)"></div>
-<div class="lab" style="position:absolute;left:64px;bottom:392px;color:{MIST};opacity:.75">The gap</div>
+<div class="lab" style="position:absolute;left:64px;bottom:52px;font-size:13px;color:{MIST};opacity:.7">Washing-station trials · published research</div></section>''')
+# 3 the gap: macro of a kraft tag on the hessian, one tiny printed line
+S.append(f'''<section class="s" id="p3" style="background:#2A1D12">
+<img src="r_tag.png" style="position:absolute;inset:0;width:1080px;height:1350px" alt="">
+<div style="position:absolute;left:0;right:0;bottom:0;height:420px;background:linear-gradient(180deg,rgba(24,17,11,0) 0%,rgba(24,17,11,.7) 60%,rgba(24,17,11,.85) 100%)"></div>
+<div class="lab" style="position:absolute;left:64px;top:58px;color:{MIST};opacity:.8">The gap</div>
 <div class="d" style="position:absolute;left:64px;bottom:150px;font-size:104px;color:{MIST}">Most stations are a line<br>of small print.</div>
-<div class="r" style="position:absolute;left:64px;bottom:72px;color:{MIST};opacity:.82">The station shapes the cup. On the bag, it gets one line.</div></section>''')
+<div class="r" style="position:absolute;left:64px;bottom:72px;color:{MIST};opacity:.85">The station shapes the cup. On the bag, it gets one line.</div></section>''')
 # 4-6 the sheets on hessian
 for i, (img, lab, h, sub) in enumerate([('r_d3', '01 · The points', 'Every point is a farm.', 'Each one labelled with the time its cherry left. Times are illustrative.'),
                                        ('r_d4', '02 · The road', 'One road down the hill.', 'It switches back through every farm to the station.'),

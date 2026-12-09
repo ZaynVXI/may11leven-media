@@ -29,7 +29,7 @@ Fill every line with evidence (a file path in this folder or the repo) or "skipp
 - preflight: `posts/linkedin/same-day/sheet.jpg` checked at 100%: fixed station dot missing on p3, orphan word on p2, R labels colliding on p7, size row touching grid; mark measured before claiming
 - accessibility: headlines 14.1:1, text over hessian 16.3:1, small labels darkened to 5.6:1, subtitles 3.3:1 at 30px (large text); alt text in `posts/linkedin/same-day/alt.txt`
 - photography_direction: one Unsplash photo (Roberto Rentería, hands and cherry, no faces) as atmosphere; the rest is our own render set
-- worldwide: leads with an idea any business can use (a logo built from one fact); Rwanda is the setting with sources, not a hashtag; tags #BrandIdentity #LogoDesign #Coffee
+- worldwide: leads with an idea any business can use (a logo built from one fact); tags #BrandIdentity #LogoDesign #Coffee
 
 ## 6. Zayn
 - shown_to_zayn: plan approved ('Yeah'); finished document approved ('Yeah') and scheduled in Buffer for Thu Dec 17, 10:00 AM (post 6b1029b0077725ee8b8b99d5)
