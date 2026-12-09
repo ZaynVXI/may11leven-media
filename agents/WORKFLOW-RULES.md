@@ -146,3 +146,6 @@ conradhouse.dev, for showing taste openly (a public 'what we're looking at' boar
 
 ## Reference added: x6sense MyNotes (Zayn, 4 Dec)
 Study for one motif carried everywhere (the text cursor), the palette shown with photos, a logomark safety-zone sheet, dot-matrix labels and full-touchpoint presentation. Skip its gradient AI cards and generic copy. Notes: `brand/learning/x6sense.md`.
+
+## Lesson (9 Dec): ship gate before showing, not after
+Try to break it No. 02 was shown to Zayn and its reel scheduled before `shipgate.py` had run; the gate then failed on missing KICKOFF picks, HUMAN.md, JOB.md and one over-saturated slide. Fixed the same day. Rule: run the ship gate before any draft goes to Zayn, and never schedule a post whose folder fails it.
