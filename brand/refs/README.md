@@ -63,3 +63,6 @@ Style systems from real product sites. Notes: brand/learning/refero-styles.md. S
 
 ## Gärde Design (gardedesign.com), Stockholm
 - Brand, type and digital studio; own foundry; Maurten brand, Fuel Planner product and bespoke type. Notes: `learning/garde-and-nels.md` (also covers the black training-app screens Zayn sent: label left, mono figure right, "planned" line under each value).
+
+## maceazy01: Water intake app
+- `maceazy01-water/`: phones (home and custom amount), Apple Watch, settings on orange suede, frame sheets of the reel and the process reel. One liquid metaphor, four inks plus lime, grotesque plus mono. Notes: `learning/maceazy01-water.md`.
