@@ -162,3 +162,15 @@ Diagnosis: posts after Same Day reused one formula (cream or dark page, serif he
 3. Idea before layout: three rough directions that differ in format, not just colour. Zayn picks; the safest is not the default.
 4. Motion first for reels: build the film, then pull stills from it, never the other way round.
 5. Before showing, put the piece beside our last 5 posts and beside Motto. If it reads as ours-as-usual, it goes back.
+
+## Standing method: the maceazy01 water app (Zayn, 10 Dec: "keep it as study and part of the workflow too")
+Source: `brand/learning/maceazy01-water.md`. Applies to every app, product or UI concept and its post. Take the method, never the surface (no teal, lime or orange, no place, no faces).
+1. **Problem with a clock.** Write one real, timed problem in INVENTORY.md first. Screens speak in specifics (times, counts, units), never labels.
+2. **One metaphor owns every control.** Name it before any layout. Number, state and controls all obey it, even a toggle.
+3. **Look, Feel, Respond** is the build brief: Look (match the design file exactly), Feel (how it moves), Respond (sound and haptics). Every motion piece carries a Feel line.
+4. **Design file first, build second.** Figma frames with named colour styles come before code. Feel fixes start as a design change, then the build follows.
+5. **Proof frame.** Post design beside build with a short checklist and one honestly unticked item.
+6. **One question per mockup.** Live moment, input, device, settings, in hand; no filler angles.
+7. **Presentation accent.** The world around the product gets one complement accent that never enters the UI. Choose it by the complement rule, not by copying a colour.
+8. **Native input per device** (dial, Crown, haptic) on any multi-device concept.
+9. **Dim to make room.** When a sheet opens, the figure behind it drops in contrast so the sheet reads first.
