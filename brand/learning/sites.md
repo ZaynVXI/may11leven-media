@@ -154,3 +154,16 @@ Rule: a mockup only *presents* our work. The screens, packaging and type are alw
 - **mesh3d.gallery** (Three.js and WebGPU sites with a short written description, stack and page weight per entry; G. Colombel's portfolio).
 - **bunqlabs.com/insights** (BUNQ LABS' write-ups of their Codrops case studies; Why Zero's engineering numbers).
 - Reachable today: minimal.gallery and curated.design (headless browser), godly.website (plain fetch only; the browser timed out), dribbble.com/PXDX profile (curl; shot pages return an empty 202 bot hold, left alone), cdn.dribbble.com, wearemotto.com/portfolio/protege (after a search returned it). Refused: land-book.com 403, siteinspire.com 429, lapa.ninja 403.
+
+## Nine "Designing with AI" resources (10 Dec, shared by Zayn)
+Read from the live pages today. Study only: nothing installed, nothing paid.
+- **horizonx.so**: paid library (UI kits, shaders, textures, mockups, 3D, cursors, MCP server for agents); $24.99 to $99.99 a month, commercial licence included. Dark, glossy look, so it is not our style. Check any texture or mockup for AI origin before use. Already listed above.
+- **inspora.design**: inspiration archive: Design, Websites, Logos. Filters: web, branding, product, motion, illustration, 3D, print. Sign-in to save. Use for identity and logo research.
+- **affectui.com** (new): 295 React pieces for AI products (approval cards, run timelines, agent trees). 75 free under MIT, the rest a one-off $249 Pro. One .tsx file per item, no dependencies. Use as a reference for agent UI states in the Official checker flow. Read any code before running it.
+- **bencho.dev**: interactive React micro-interactions, copy the code. Pricing and licence are not on the page, so the earlier note (free blocks MIT, Pro paid) stands but is unverified from today's read.
+- **60fps.design**: 2,000+ recorded iOS interaction shots, filtered by gesture, pattern, effect and UI element. Pro tier exists. Use for the feel of sheets, springs and onboarding before any prototype reel.
+- **boardui.com**: now lists 105 components (19 charts), 400+ tokens, React 19, Tailwind v4, React Aria, MCP server. Free starter under MIT. Earlier note said 73 free components, so the page has changed; verify on GitHub before use.
+- **land-book.com**: website gallery, daily. Filters: industry, style, type, typography, colour, platform. Free plan limited to 3 boards. Often refused from the workspace, so use a browser.
+- **saaspo.com** (new): SaaS landing pages by page type and section, tagged by industry and stack. Free to browse. Says it is for inspiration, not copying. Use for pricing and hero structure, then transform.
+- **footer.design**: footer gallery by style (typographic, grid, animated, dark, large type). Use when a site build reaches its footer.
+- **Use order for a site or app job:** Inspora and Land-book for direction, Saaspo for page structure, 60fps for motion feel, affectUI and BoardUI for state patterns, Footer last. Every layout still comes from our moodboard first, never from a gallery.
