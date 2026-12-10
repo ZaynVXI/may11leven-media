@@ -167,3 +167,8 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **saaspo.com** (new): SaaS landing pages by page type and section, tagged by industry and stack. Free to browse. Says it is for inspiration, not copying. Use for pricing and hero structure, then transform.
 - **footer.design**: footer gallery by style (typographic, grid, animated, dark, large type). Use when a site build reaches its footer.
 - **Use order for a site or app job:** Inspora and Land-book for direction, Saaspo for page structure, 60fps for motion feel, affectUI and BoardUI for state patterns, Footer last. Every layout still comes from our moodboard first, never from a gallery.
+
+## Added on the Thursday study run
+- **humaan.com/work** (Perth studio; Marvell Tile & Stone, Surveillance Watch with DAIR): case studies that name each design decision in one sentence. Return for material-business and data sites.
+- **fontsinuse.com** (type credits for real sites, e.g. Shed's Owners, Sequel Sans and Reckless): check what a winning site actually set, with tags like "tight letterspacing" and "borders and rules". Loaded from search links today.
+- **abduzeedo.com** (dated write-ups of Awwwards winners): one of the few pages that dates a Site of the Day; use when Awwwards itself is blocked.

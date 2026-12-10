@@ -318,3 +318,22 @@ Queued on Instagram, in order (Vienna time): Try to break it No. 01 reel (10 Dec
 - **Flag 2, two near-identical tiles in a row:** Christmas and New Year are both a pale grey ground with one red dot as the focal point, a week apart and next to each other on the grid. Suggest a dark ground for New Year (the 365 dots on graphite, the one red dot lit) so the row keeps a dark and light balance.
 - **Flag 3, gap:** nothing is queued on Instagram between 14 and 25 Dec (ten days). Four of the next nine tiles are still open.
 - Covers: each queued cover keeps one focal point; none is loud, so the one-loud-tile-per-row rule holds.
+
+## .raw: the studio as a place where the work shows (rotation)
+Sources: ait-xia-dialog.de PDF "Cafe und Concept Store in Ljubljana von Rob Svensek und Tamir Potokar" (2026, photos by Arin Rapuš); bigsee.eu/?p=200616 (studio profile); retaildesignblog.net/?p=376001 (teaser only, 21 May 2025). rawlab.co was refused from the workspace and their Instagram wasn't reachable; a search for ".raw studio" also returns raw.studio in Sydney, a different studio, which we left out. No images saved.
+- **The newest work we could read:** their own space at Slovenska cesta 58, Ljubljana, completed 2025: coffee bar, showroom (.store), office and workshop in one unit. The text: "Inside, an honest, material-focused atmosphere unfolds" (our translation).
+- **Materials (as stated):** raw concrete ceilings and floors, visible pipes and conduits, unprocessed marble used as abstract display plinths, a massive marble counter, glass and curtains as the only dividers.
+- **Layout idea:** the street-facing showroom shows design objects; the marble counter is the line where the work zone meets the lounge; work and lounge are "separated only by glass and curtains", so the creative work stays visible to whoever comes for coffee.
+- **Colours:** not stated and not measured today. Our earlier measured Bone #ECEAE4 (from their bone and greige) still stands as our reading of their palette.
+- **Typography and grid:** nothing new readable; their earlier note holds (one grotesk, hierarchy by size and position, the grid shown and broken once).
+- **Ideas:** the studio is a place first, and the place is designed to show the work being made, not the finished work on walls. Materials are left as they are, so the craft in the furniture and the counter is the brand.
+- **How they present on Instagram:** not reachable today; earlier note: studio life, events (.hangout) and work in one feed.
+- **Try this week:** on our studio frames (closing cards, services posts), show the work being made: a screen mid-build on a real surface, the Figma frame next to the finished render, under one plain label. Use real material only (stone, wood, paper), left as it is. Today's Bolt practice puts the cloth's fibre and fold on screen for the same reason.
+
+## Feed check (Thu, Buffer "My organization", read only; Metricool not pulled after earlier 403s)
+Queued on Instagram, in order (Vienna time): Same Day reel (12 Dec, 11:00 am), Try to break it No. 02 reel (14 Dec, 10:00 am), Christmas tile (25 Dec, 10:00 am), New Year tile (1 Jan, 10:00 am). Try to break it No. 01's reel went out today as planned. Facebook and LinkedIn: Term document (11 Dec), Mvule Court carousel (15 Dec), Same Day document (17 Dec), Christmas and New Year on both.
+- **Flag 1, still open from yesterday:** Christmas and New Year are both a pale grey ground with one red dot as the focal point, side by side on the grid. Suggest New Year on graphite (dark and light balance).
+- **Flag 2, service rotation:** the four queued Instagram tiles cover 01 brand, 06 AI agents and two studio greetings. Nothing from 02 web, 03 apps, 04 packaging and 3D, 05 automation or 07 social.
+- **Flag 3, new today:** Buffer's queue is at its limit (10 of 10 scheduled posts on this plan), so nothing more can be scheduled until posts go out. A web or app tile for the 14 to 25 Dec gap can't be added until 11 or 12 Dec.
+- **Flag 4, gap:** nothing on Instagram between 14 and 25 Dec. Five of the next nine tiles are open.
+- Covers: one focal point each; no loud tile, so the one-loud-per-row rule holds.

@@ -61,3 +61,7 @@ One principle per study session. Each one is a rule we can check on a frame, not
 15. **Let the object hold the words.** Today's practice put four answers (taste, origin, brewing, what it is) on the four sides of one tea box, and the page beside it kept only a headline, four questions, one figure and the price. PXDX's P58 window does the reverse: a spec panel beside a spinning object. When the product can carry the information (a pack, a label, a plate, a sign), print it there and let the interface only point to it.
    - Check: is any text on the page repeating what the product itself could show? Move it onto the product and keep one way to reach it.
    - Ours: brand/practice/wed-isoko-after.jpg.
+
+16. **Depth is a word, not a decoration.** PXDX's T.029 uses raised and sunk the way a sentence uses verbs and nouns: raised means you can press it, sunk means it holds something. Today's Bolt draft broke this once: the "On your Status" row was raised but did nothing, so it read as a button. It went flat, and the only raised thing in that plate is "Sold 1 yd".
+   - Check: point at every raised or shadowed thing on the screen. If pressing it does nothing, flatten it.
+   - Ours: brand/practice/thu-bolt-after.jpg.
