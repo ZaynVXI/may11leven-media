@@ -82,3 +82,9 @@ Sources: Partech Africa 2025 report via fundsforNGOs News (Feb 2026); TechMoran 
 - Gulf: Egyptian brands ariika and Lychee run five Riyadh stores; Beltone VC increased its stakes (Arab News, Jul 2026).
 - Outside market: Georgia, 7.8M visitors in 2025 (GNTA), 145,513 GCC visits (+3.4%), 300+ hotels expected by 2028 (TradeArabia, Aug 2026).
 - Opportunity: our first and second markets meet where African hospitality sells to Gulf travellers. Bilingual Arabic and English booking pages are the service.
+
+## Nairobi long stay, Tanzania funding, Gulf dining (evening study)
+- **Nairobi, Westlands:** Marriott Executive Apartments Nairobi, Church Road off Rhapta Road, 129 hotel rooms and serviced apartment units (studios to two-bedroom, one four-bedroom duplex penthouse), owner KNP Investments under an agreement with Marriott International; announced 25 Nov 2026, trade coverage expects a December 2026 opening (StreamlineFeed, 2 Dec 2026; check at Marriott's own release). Same article: 11.2 million hotel bed-nights in Kenya in 2025 (KNBS, via Travel and Tour World; check at KNBS). Gap: Westlands' independent serviced apartments now sell long stays beside a global brand; they need weekly rates, a desk and a booking page that answers "can I work here for two weeks".
+- **Tanzania:** US$52 million in startup funding in January–June 2026, fifth-largest destination in Africa, possibly a first US$100 million year (Africa: The Big Deal, via Nation Africa; article date not shown, check before use).
+- **Gulf:** Fundamental Hospitality (Dubai, founded 2011; Gaia, La Maison Ani, Shanghai Me, Kigo, Alaya) plans more than US$200 million (Dh734 million) across 2026 and 2027 and more than 100 restaurants by 2030, up from about 35 (Khaleej Times, 3 Dec 2026). A big group with big agencies; the opening is the smaller Dubai concepts following the same path.
+- **Outside market:** nothing dated and verified tonight.
