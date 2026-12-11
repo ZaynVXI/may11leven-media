@@ -174,3 +174,19 @@ Refs: `brand/refs/pxdx-ai-creator/01-plan-picker.jpg` and `02-upgrade-cards.jpg`
 - **Caption and workflow / how they train Claude:** not readable from here, not shared on this shot.
 - **Imagery:** the portrait and avatars are AI-made faces. We learn the paywall structure only and saved no face.
 - **The one move we transform:** price every plan in one unit, and put the reassurance under the action. Ours goes further: the unit is the buyer's own ("per day you actually come"), the buyer sets their pattern first, the "Cheapest for you" tag moves to whichever plan really is cheapest for that pattern (sometimes not the biggest one), and the sentence above the button compares the month's cost of the best two plans. Built as the Akazi plan sheet (`brand/practice/fri-akazi-*.jpg`, side by side in `fri-akazi-vs-pxdx.jpg`).
+
+## McStar's concept design: the shift is the hero, written as a ruled timetable
+Ref: `brand/refs/pxdx-mcstar/01.jpg` (dribbble.com/shots/24568337, "McStar's concept design"). Today's newest unstudied shot on dribbble.com/PXDX (the profile list loaded; the shot page itself came back empty, so the caption and tags weren't readable). The profile list shows nothing newer than SAMUR.AI that we haven't studied; McStar's sits between Tennis Courts and the audio cards.
+- **Product idea and problem:** a staff planner for a fast-food crew member (a parody brand). The problem it solves: a shift worker needs to know where to stand and when, and everything else (points, pay, reviews, a promo code) is secondary.
+- **Structure (one tablet frame on a starfield):** a purple header card ("Hello Star", "Your McStar's planner", the employee card with role "Manager / Kitchen help"); below it a black half with "Sat 9.08" huge and "Today's plan" on the right, then a ruled timetable; on the right a 2 by 3 bento of tiles (points "+97", reviews "5S", balance "$97.99" with a daily/monthly toggle and a line chart, promo code "MS789#" with Copy, a ride tile with "Order taxi").
+- **UI details (checked against ui-details.md):**
+  - The timetable rows have four parts in a fixed order: icon, task in white, place in grey ("Kitchen station  McStarffin's", "Cash register  Cash 3", "Table cleaning  2nd floor"), time range right-aligned. Two text strengths in one row (detail 11).
+  - Rules under every row and a heavier rule under the "Saturday 6am - 12pm" header: the schedule reads as a printed rota, not as cards.
+  - The break is a row like any other ("Break  Time for you"): one line of warmth, on the least serious item (detail 13).
+  - The daily/monthly toggle nests a light pill in a dark track (details 1 and 3); "Copy" and "Order taxi" are pills inside their tiles (detail 6).
+  - The price tag on the chart ("$56.87") sits on the line it labels. The data and its label are one object.
+  - Weak spots: five loud tiles compete with the timetable (purple, magenta, yellow, violet, two dark); the "5S" rating and points gamify staff; the starfield and the robot avatar are decoration. The hero numeral is the date, which isn't the decision.
+- **Motion:** none (a still).
+- **Caption and workflow / how they train Claude:** not readable from here.
+- **Imagery:** the avatar, the starfield and the "McStarship" are AI-made and the brand is a parody of a real one. We take the timetable structure only, no imagery, no brand.
+- **The one move we transform:** the shift is the hero, written as a ruled timetable (what, where, when), with the break as a row. Ours, in Zamu (brand/practice/fri-zamu-after.jpg): each row is a room, its state in words and the time it should take; done rooms go quiet above; the one big numeral is the next decision (the room number), not the date; and nothing gamified sits beside the work.

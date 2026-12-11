@@ -172,3 +172,8 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **humaan.com/work** (Perth studio; Marvell Tile & Stone, Surveillance Watch with DAIR): case studies that name each design decision in one sentence. Return for material-business and data sites.
 - **fontsinuse.com** (type credits for real sites, e.g. Shed's Owners, Sequel Sans and Reckless): check what a winning site actually set, with tags like "tight letterspacing" and "borders and rules". Loaded from search links today.
 - **abduzeedo.com** (dated write-ups of Awwwards winners): one of the few pages that dates a Site of the Day; use when Awwwards itself is blocked.
+
+## Added on the Friday study run
+- **trends.daisyui.com** (a readable trend index with one page per trend, e.g. "18 UI design trends for 2026", including four kinds of material skeuomorphism). Loads from here when the galleries don't.
+- **muz.li/blog** (Muzli's articles on app patterns with named examples, e.g. glass for temporary overlays only, thumb-zone actions, time-of-day sorting). Dated, readable from here.
+- **hontran.dev/blog** build notes: already listed; today's By-Kin and Iventions notes give exact motion values (expo.inOut 0.9 s cover wipe).

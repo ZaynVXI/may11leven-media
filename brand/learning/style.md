@@ -337,3 +337,27 @@ Queued on Instagram, in order (Vienna time): Same Day reel (12 Dec, 11:00 am), T
 - **Flag 3, new today:** Buffer's queue is at its limit (10 of 10 scheduled posts on this plan), so nothing more can be scheduled until posts go out. A web or app tile for the 14 to 25 Dec gap can't be added until 11 or 12 Dec.
 - **Flag 4, gap:** nothing on Instagram between 14 and 25 Dec. Five of the next nine tiles are open.
 - Covers: one focal point each; no loud tile, so the one-loud-per-row rule holds.
+
+## Nuevo.Tokyo: the name is the chemistry, every option has an edge code (rotation)
+Sources: AgBr on the App Store (apps.apple.com/app/id6701996818, stored copy read 22 Oct 2026), nuevotokyo.squarespace.com/agbr (search result), The Phoblographer review (thephoblographer.com/?p=244720, images dated July 2025). nuevo.tokyo refused the fetch at the permission step, so no colours or type could be measured from the page today; our earlier study (above, "the studio as its own best case study") holds the IG measurements.
+### Colour (measured)
+- Not measured today (no page read). From our earlier contact sheet: near-monochrome with one accent per run.
+### Typography
+- Not measured today. The product name carries the idea: AgBr is the chemical formula for silver bromide, the light-sensitive salt in black-and-white film. The name is the material truth of the product, written in two letters and two letters.
+### Grid and ideas
+- Each of the 19 film emulations has a three-character code beside its full name, the way a film's edge print does: "Friendship Pan 100 (F1P)", "Fujifilm Neopan SS (FNS)", "Konica Infrared 750 (KI7)", "Afgapan 1000 Pro (AP1)", "Aiko Lightpan SS 100 (AL1)". A short code you can scan, a full name you can trust.
+- The controls are few and named in the darkroom's words: push and pull, colour filter, grain density, and film size (35mm, 120, 4x5). A reviewer called the editing controls "limited"; that restraint is the product.
+- The money is stated plainly: free with all tools and 5 exports, then "AgBr For Life" ($14.99) or the full unlock ($29.99). "No subscription, tracking, or ads" is part of the listing.
+- Shipping rhythm: 21 versions between 13 Mar 2025 and 27 May (2026, per the store's undated list), one film added at a time.
+### How they present work on Instagram
+- From our earlier sheet: film frames in black and white, one accent colour per run, device shots on plain grounds, big numerals. Not re-checked today (Instagram blocks us).
+### Try this week
+- Give every option in a product a short edge code beside its full name, set in tabular figures (room "214", tariff "T2", film "F1P"), so the list scans by code and reads by name. Price once, in plain words, under the action. First use: Zamu's rows lead with the room number in the strong weight and the state in words beside it.
+
+## Feed check (Fri, Buffer "My organization", read only; Metricool not pulled after earlier 403s)
+- Instagram queue (4 tiles, not 9): 12 Dec Same Day reel (01 brand), 14 Dec Try to Break It No. 02 reel (06 AI agents), 25 Dec Christmas still (pale grey, one red bauble), 1 Jan New Year still (pale grey, 365 dots, one red). Facebook and LinkedIn carry the same set plus the Same Day LinkedIn document (17 Dec).
+- Clean covers and one focal point: yes on the two stills (one red object on grey). The two reels' covers weren't viewable from here (thumbnails only as links).
+- Dark/light balance: two reels then two pale grey stills back to back; the stills are both quiet, so no row has two loud tiles.
+- Service rotation: brand, agents, then seasonal. No web, app or packaging tile is queued before 1 Jan.
+- Flag 1: the org is at its 10 scheduled-post limit, so nothing more can be queued until a post goes out; Instagram has nothing between 14 Dec and 25 Dec.
+- Flag 2: the two seasonal stills are near-identical in layout (grey field, one red object, text bottom left). Fine as a pair, but the tile after them should be dark and show product work (an app or web piece) to keep the grid from going flat.

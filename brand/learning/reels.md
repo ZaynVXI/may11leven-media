@@ -172,3 +172,18 @@ Frame sheets: `brand/refs/reels/reel-1287c6ee.jpg` and `reel-138de0ba.jpg` (both
   - **Weak spots, honest:** the calendar is shown four times with only the selection changing, which is a slow middle; the "Check availability" button's press is only a soft highlight, hard to see at phone size; the last two frames (empty circle, then a tick) are dark and nearly empty, so the ending is quieter than the start.
   - **Fix next time:** cut the calendar to two states (empty, range picked), make each press visible with the raised-to-sunk depth change we built in Bolt today, and end on the confirm screen with the lake photo back behind it, so the place closes the loop.
 - **External: OpusClip, "Editing aesthetics dominating short-form" (opus.pro/blog/editing-aesthetics-dominating-short-form-2026, 12 May 2026, updated 26 Oct 2026; vendor analysis):** fast "brainrot" stacks cut every 0.6 to 0.8 s with phrase-coloured captions; talking-head captions sit slightly off centre with hard cuts between paragraphs; video essays drop a chart or map every 8 to 10 s; green-screen explainers switch the presenter's side every 4 to 6 s; "two weeks of consistent style is the floor" before judging a format. For us: we choose the slow end on purpose, and we judge a series only after two weeks of the same style.
+
+## Study: a quiet two-frame Swiss reel; a studio site that flies apart as cards (CM 2021, Luminasphere)
+- **reel-18a3858c (CM 2021 site, Swiss grid):** only two small frames on a black field across the sheet: a warm grey page with black label bars and fine diagonal guide lines, then a page with "CM 2021" in a black band.
+  - **Hook:** almost none: the reel opens on the page small in black, so the first second reads as empty. The black is the frame.
+  - **Cut rhythm:** two holds, long. Type in and out: the black label bars carry the text, the "CM 2021" band is the only big type.
+  - **Camera:** none; flat screen captures. **Transitions:** straight cuts. **Sound and cover:** not readable from a sheet.
+  - **Lesson:** a page this quiet needs to fill the frame. Shown small on black it disappears on a phone; crop to the type band for the cover.
+- **reel-2971a176 (Luminasphere studio site):** the site's pages fly in as overlapping cards on black, dozens per second, then settle: an acid-yellow card with a dotted "L" mark opens, a mono caps manifesto ("LUMINASPHERE IS A DIGITAL STUDIO HELPING BRANDS LOOK SHARP..."), product objects (a black speaker, an orange case, a perforated grey case), editorial photos.
+  - **Hook:** the yellow mark card is the first and only saturated frame, so it holds the eye before the cascade.
+  - **Cut rhythm:** a stacked cascade, not cuts: each new card lands on top of the last, so the frame fills edge to edge. Fast, but one movement direction.
+  - **Type in and out:** the manifesto types in as mono caps on white, the only full sentence in the reel.
+  - **Weak spot:** faces appear in several cards (we save none) and the cascade hides any one project.
+  - **Lesson:** a cascade of pages proves volume; one held card proves quality. For us, cascade for 1 s, then hold on one product screen.
+- **External: hontran.dev build note for By-Kin (27 Jun 2026):** the page change is one cover wipe, expo.inOut, 0.9 s, with the new page rising at a 0.05 s stagger. A reel can cut on the same beat: wipe the next screen in over 0.9 s instead of a hard cut, so the reel and the site move the same way.
+- **Applied:** Zamu's loop would be one take on the phone: three presses (start, ready, next) at about 2 s each, the aura colour change as the transition, no cuts. Length follows the three moments, about 6 s.

@@ -65,3 +65,7 @@ One principle per study session. Each one is a rule we can check on a frame, not
 16. **Depth is a word, not a decoration.** PXDX's T.029 uses raised and sunk the way a sentence uses verbs and nouns: raised means you can press it, sunk means it holds something. Today's Bolt draft broke this once: the "On your Status" row was raised but did nothing, so it read as a button. It went flat, and the only raised thing in that plate is "Sold 1 yd".
    - Check: point at every raised or shadowed thing on the screen. If pressing it does nothing, flatten it.
    - Ours: brand/practice/thu-bolt-after.jpg.
+
+17. **Spend the big numeral on the decision, not the date.** PXDX's McStar's planner gives its biggest type to "Sat 9.08", which nobody needs to decide anything. In Zamu the only big numeral is the next room, "214"; the date and clock stay small in the status bar.
+   - Check: cover the biggest number on the screen. If the user can still decide what to do next, that number was decoration; give the size to the number they act on.
+   - Ours: brand/practice/fri-zamu-after.jpg.
