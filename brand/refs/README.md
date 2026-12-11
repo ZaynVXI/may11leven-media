@@ -66,3 +66,6 @@ Style systems from real product sites. Notes: brand/learning/refero-styles.md. S
 
 ## maceazy01: Water intake app
 - `maceazy01-water/`: phones (home and custom amount), Apple Watch, settings on orange suede, frame sheets of the reel and the process reel. One liquid metaphor, four inks plus lime, grotesque plus mono. Notes: `learning/maceazy01-water.md`.
+
+## Serif specimen cards (11 Dec)
+- `serif-specimens/`: ten flat-colour type cards with USE FOR and PAIR WITH footers, plus `sheet.jpg`. Notes: `learning/serif-specimens.md`.
