@@ -69,3 +69,30 @@ One principle per study session. Each one is a rule we can check on a frame, not
 17. **Spend the big numeral on the decision, not the date.** PXDX's McStar's planner gives its biggest type to "Sat 9.08", which nobody needs to decide anything. In Zamu the only big numeral is the next room, "214"; the date and clock stay small in the status bar.
    - Check: cover the biggest number on the screen. If the user can still decide what to do next, that number was decoration; give the size to the number they act on.
    - Ours: brand/practice/fri-zamu-after.jpg.
+18. **A set floats, a single lives somewhere.** On Motto's shelf, the Microsoft Design pieces (a white cover with a pen drawing, a saturated blue spread, a brown cloth hardback with one tipped-in photo) lie top-down on pure black with no table, no shadow play and no props. Three materials make the family; the missing setting makes them read as one set. A single object is different: Aperios' Nomint poster needs its leather chair to feel real. Remove the world only when the objects are the world.
+   - Check: count the objects. More than one? Take the setting away and let the materials differ, with the strong colour on one piece only. Just one? Give it a real place.
+   - Ours: Brand Clinic 01, Homepage Review 02 and Automation Map 03 rendered in Blender top-down on Ink, on three stocks (cotton white, grey board, cloth), the service colour on one cover only.
+
+19. **A big claim can be small.** On Holographik's grid, "Permian, E-Commerce of the Year", the biggest news on the page, sits in tiny centred type on a black tile, while the tiles around it shout "Site of the Day" in giant condensed caps. The neighbours do the shouting, so the quiet tile reads as confidence. Minimal isn't every tile whispering; it's knowing which one doesn't need to raise its voice.
+   - Check: in any row of three, is one tile quiet? If every tile is loud, shrink the one with the strongest fact.
+   - Ours: when a real result lands (a launch, a client number), it goes in 20 px Plex Mono centred on Ink, the only words on the tile, beside a louder neighbour.
+
+20. **One row lit, the rest at rest.** On Satto's Pulvinar index, one black object is cropped huge across the top; below it sits a plain list of films (title, client, type) in one small grotesk, and exactly one row is inverted in white with its thumbnail beside it. There are no cards, no tags and no hover effects. The list is the portfolio; the lit row is the choice. Highlight by inverting one thing, never by decorating many.
+   - Check: in any list or table, is exactly one item highlighted, and by a single change (inversion or colour), not by a badge, an icon and a colour at once?
+   - Ours: a work index on Ink, our concepts as Plex Mono rows (name, service, city), one row inverted in Bone, its Blender crop beside it, no other image.
+
+21. **Show what's next as unfinished.** On Nuevo.Tokyo's grid one tile is an index set like a boot screen: "LOADING…", then numbered rows (01 AGRA, 02 VWFNDR CAMERA, 03 JAPANESE GRADIENTS) and a fourth row that is still a half-filled bar. The unfinished row is the teaser. There is no date, no "coming soon" and no extra graphic; the progress is the promise.
+   - Check: does the frame announce something that isn't ready? Show how far along it truly is (a bar, a stack, a count), never an adjective. If you can't show true progress, don't announce it.
+   - Ours: the freebie index (Brand Clinic 01, Homepage Review 02, Automation Map 03, 04 ▒▒) in Plex Mono on Ink, the next number a bar filled to its real progress.
+
+22. **Swap one letter, never add one.** On Motto's shelf, Jitter's card sets "Design in motion. Now with AI." in one heavy black grotesk on pale grey; the g of "Design" and the A of "AI" are replaced by two small drawn characters. Nothing else is added: no illustration beside the words, no second headline. The swap is the idea, and the sentence still reads at a glance.
+   - Check: can you remove every graphic and keep the idea inside the headline? If one letter can carry it, cut the separate image.
+   - Ours: a real object stands in for one letter, never a cartoon (the o of "booked" as our Bone booking pill seen end-on, the i of "brief" as a pencil on its spec sheet). One swap per headline, the rest set straight.
+
+23. **Show the edge, not the angle.** On Motto's shelf, Pith's Yuzu Planner is shown twice, flat and side by side: the front cover, and beside it the spine on its own, a thin strip where the exposed white stitching shows through the blue. There is no three-quarter view, no shadow play, no hand. The spine proves the object is real (thickness, binding, finish) in one honest strip, so the cover can stay a flat graphic. The cover's headline is the name and the size, "198 x 129 mm", and the year sits tone-on-tone in the blue, almost hidden.
+   - Check: if a mockup needs a tilted angle to feel real, try the front and one edge flat, side by side, instead. If the edge shows nothing (no stitching, no fold, no thickness), the object is too thin to post as an object.
+   - Ours: Brand Clinic 01 rendered flat in Blender, front cover beside its spine on Bone, the spine showing grey board and one copper line; the headline is the title and "210 x 148 mm"; the series number tone-on-tone on the cover.
+
+24. **Let the line breaks do the layout.** On Aperios' Nomint poster, "LESS OF / THE / SAME" is set in one grotesk at one size, and each line starts further right than the one above, so the headline walks down the poster like stairs. Nothing else lives in the lower half except one tiny repeat of the line at the right edge. The steps give the page its diagonal and its rhythm; no rule, shape or image is needed to move the eye.
+   - Check: before adding a line, arrow or shape to guide the eye, try moving the headline's line starts instead. If three steps do the job, the extra element goes.
+   - Ours: "booked / before / the door" in Inter Tight on Bone, each line stepped one column right on our grid, the last line ending above the single Plex Mono label; nothing else on the card.

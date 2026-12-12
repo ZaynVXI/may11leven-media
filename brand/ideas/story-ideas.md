@@ -19,3 +19,27 @@ Ideas from the evening study. Never scheduled from here; each needs Zayn's appro
 - **Frame text:** "11.6 nights. That's how long the average guest now stays in Mauritius. Your website was built for a weekend. Reply 11 for a free long-stay homepage idea."
 - **Sells:** 02 website design (long-stay booking page with weekly rates), with 05 AI automation (WhatsApp concierge) as the second service.
 - **Look:** the number is the hero in Archivo condensed on Bone; under it a row of twelve small squares, eleven full and one at 60%, Lake accent; one source line. No photo.
+
+## A $200M Marriott is going up in Jinja
+
+- **Point:** construction has started on a five-star Marriott in Jinja, valued at US$200 million. Every independent lodge and rafting outfit on that stretch of the Nile now has a few years to become bookable directly, before a global website arrives next door.
+- **Source:** Daily Monitor, republished by ATTA, 1 Dec 2026 (https://atta.travel/resource/construction-starts-on-200m-marriott-hotel-in-jinja.html): "$200 million (Shs740 billion)", developer MMP Group. **Status: not yet checked at the original source.** Open the Daily Monitor article before making frames.
+- **Frame text:** "$200M. A Marriott is being built in Jinja. The lodge next door needs a website that books. Reply 11 for a free homepage idea."
+- **Sells:** 02 website design (booking-first phone homepage), with 05 AI automation (WhatsApp booking for room, rafting and transfer) as the second service.
+- **Look:** the "quiet" rule: $200M in 20 px Plex Mono centred on Ink as the only words on frame 1; frame 2 carries the ask on Bone with the Lake accent.
+
+## Instagram now asks: is this photo real?
+
+- **Point:** Instagram now holds back realistic AI images posted without a label from recommendations, and gives camera-confirmed photos a new "Captured with a camera" label. A business whose product shots are AI fakes risks reach; real photography (or an honest 3D render, labelled as one) becomes a trust mark.
+- **Source:** TechCrunch, 2 Dec 2026 (https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content): unlabelled realistic AI content is "restricted and made ineligible for recommendations to new audiences"; repeat offenders lose recommendation eligibility; labels alone don't affect distribution. **Status: checked at TechCrunch, not yet at Instagram's own announcement.** Open the Instagram/Meta post before making frames.
+- **Frame text:** "Instagram can now tell. Unlabelled AI product photos lose reach. Real ones get a camera label. Reply 11 for a free product shot direction."
+- **Sells:** 04 packaging and 3D (honest renders, labelled) and photography, with 07 social and content as the second service.
+- **Look:** the "pause" rule: question high on Bone ("is this photo real?"), answer low, one Plex Mono label "[ captured with a camera ]" as the only accent; no product image, so we never put a fake beside a real one.
+
+## Rwanda wants $1.1B a year from tourism
+
+- **Point:** Rwanda earned US$685 million from tourism in 2025 and the government now targets US$1.1 billion a year by 2029, said at the opening of Mövenpick Hotel Kigali (124 rooms) on 30 Nov. More money is coming to Kigali stays, and a global brand with a global website just opened next door to the independents.
+- **Source:** KT Press, 1 Dec 2026 (https://www.ktpress.rw/2026/12/rwanda-targets-annual-1-1-billion-in-tourism-revenue-by-2029/): "$1.1 billion" by 2029, up from "$685 million" in 2025, stated by Prime Minister Dr. Justin Nsengiyumva; hotel "adds 124 rooms". **Status: checked at KT Press, not yet at a government or RDB source.** Find the official figure before making frames.
+- **Frame text:** "$685M → $1.1B. Rwanda wants 61% more from tourism by 2029. A Mövenpick just opened in Kigali. Does your guesthouse's website book? Reply 11 for a free homepage idea."
+- **Sells:** 02 website design (booking-first phone homepage), with 01 brand identity (a name that isn't "Hotel + city") as the second service.
+- **Look:** the "numbers" rule: two bars at their true ratio (685 : 1,100) on Bone, the figure in Archivo condensed, one source line; no hotel photo, no brand logos.
