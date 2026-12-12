@@ -190,3 +190,19 @@ Ref: `brand/refs/pxdx-mcstar/01.jpg` (dribbble.com/shots/24568337, "McStar's con
 - **Caption and workflow / how they train Claude:** not readable from here.
 - **Imagery:** the avatar, the starfield and the "McStarship" are AI-made and the brand is a parody of a real one. We take the timetable structure only, no imagery, no brand.
 - **The one move we transform:** the shift is the hero, written as a ruled timetable (what, where, when), with the break as a row. Ours, in Zamu (brand/practice/fri-zamu-after.jpg): each row is a room, its state in words and the time it should take; done rooms go quiet above; the one big numeral is the next decision (the room number), not the date; and nothing gamified sits beside the work.
+
+## TUNE-M audio editor: one rail, one solid tool, the label outside
+Ref: `brand/refs/pxdx-tune-m/01.jpg` (dribbble.com/shots/24566237, "TUNE-M Audio Editor Interface design"). The newest unstudied shot on dribbble.com/PXDX (the profile list loaded from here; the shot page returned an empty 202, so the caption, tags and any other slides weren't readable). Other unstudied shots on the profile: Automotive News web design, Aloha surf camp web design, Trippin in 3D (Blender).
+- **Product idea and problem:** a tool rail for an audio editor. The problem: a creative tool needs many tools in reach without the chrome eating the canvas, and the user must always know which tool is live.
+- **Structure (one tile, 2000 x 1600):** two huge dark textured spheres meet at the centre of a grey grain field; a tall glass capsule rail sits exactly on the seam; one label pill floats to its right. No headline, no logo, no caption on the image.
+- **UI details (checked against ui-details.md):**
+  - The theme switch at the top is a pill inside the capsule: a light circle (sun, selected) over a grey circle (moon) in its own track. Nested corners, one gap (details 1 and 2).
+  - A hairline divider separates settings from tools, the only line in the rail.
+  - Exactly one solid black circle: the selected tool (the bezier pen). Every other tool is a white line icon on the glass. Selection is one change, not a fill plus a colour plus a badge (detail 3, and our principle "one row lit").
+  - The hovered tool (export folder) gets a lighter glass circle and its label, "render", sits outside the rail as a white pill in lowercase. The rail itself never carries text (detail 6, turned: the label lives beside the control because the rail is too narrow to hold it).
+  - One icon set, one stroke, round caps (detail 12). The glass is honest: the sphere's texture shows through it (detail 9).
+  - Weak spots: the label "render" doesn't match the folder-with-arrow icon (export), and white icons on light glass would fail 3:1 in the lighter parts. The spheres are decoration (likely rendered or AI-made).
+- **Motion:** none in the still. The obvious loop: the black selection slides between tools, the label pill fades in beside the hovered one.
+- **Caption and workflow / how they train Claude:** not readable from here.
+- **Imagery:** we take the rail's structure only; no spheres, no glass-over-texture backdrop.
+- **The one move we transform:** a canvas tool rail is icons only, with exactly one solid tool, and the label (with its shortcut) appears outside the rail on hover or keyboard focus. Ours, in Pima (`brand/practice/sat-pima-after.jpg`): a paper-white rail on a drawing grid, the unit switch (m / ft) as the nested pill where they put the theme switch, the live tool in solid ink, "Name a room R" outside the rail, and the one accent colour kept off the rail entirely: it marks only the line being measured.

@@ -124,3 +124,16 @@ Sources: casestudies.com/company/motto/case-study/ia-interior-architects-unifies
   - **How they present it:** the news release leads with the name change and the reason in the leaders' words ("fully communicates our expanded services"), then the new site. The idea is the heading, the logotype the only image.
   - **Watch out:** no results figures, and we haven't seen the visual system itself.
 - **One move we transform:** when a client in our markets has outgrown the descriptive word in its name (a "Kigali Tours" now selling Kenya and Tanzania, a "Nairobi Apartments" now building in Dar), we test dropping the word and keeping the letters before proposing a new name, and we build the system on one relationship from their work (guide to guest, tenant to building), not on a shape. Applied today in Zamu: one colour per room state, shared by the hero, the row dot and the front desk, so the relationship between attendant and front desk is the system.
+
+## Studio DADO: "Form Follows Feeling", the line that flips the old rule (brand refresh)
+Sources: wearemotto.com/portfolio/studio-dado (read today; the page shows only "©2026", no month), casestudies.com write-up of the same project. wearemotto.com/work refused the fetch, so this was the newest project we could reach, not confirmed as their newest.
+- **What they did:** a Flagship brand refresh for Studio DADO, an interior design studio known for cruise-ship interiors that wanted to win land-based hotels: strategy, verbal identity, visual identity (refined logo, colour, type and grid system, art direction, motion), and a new site.
+- **The problem they named:** the work "spoke volumes once they were in the room", but it was "harder to get in the door". A credibility gap in a new sector, not a design gap.
+- **The idea:** "Form Follows Feeling". It takes the most famous rule in design (form follows function) and swaps one word. The insight under it: the studio designs for "how people move, connect and feel". Motto said it was expressing "what had always been there", not reinventing it.
+- **Why it works:**
+  - The line does the positioning in three words, and anyone in the industry recognises the rule it turns over, so it needs no explanation.
+  - The visual system follows the line: a palette that moves between warm and cool, gradients as "emotion in motion", the logo's curves softened for warmth and legibility.
+  - Photography of real people in real spaces, with small details (a shadow on a wall) standing in for the feeling. No renders of empty rooms.
+  - The site's job is the sale: it supports the move into hotels and is written to build credibility, the same "design the sale" thinking as Awwwards rule 1.
+- Not stated on the page: typefaces, hex values, grid sizes.
+- **One move we transform:** take a rule the client's industry already knows by heart and change one word, so the positioning line explains itself. Ours, for a Kigali lodge: "Location, location, location" becomes "Location, location, quiet"; for a Nairobi lettings brand, "Measure twice, cut once" becomes "Measure twice, list once", which is also the honest promise of a tool like Pima. One swap per line, never a pun on the client's name.

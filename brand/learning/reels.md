@@ -187,3 +187,21 @@ Frame sheets: `brand/refs/reels/reel-1287c6ee.jpg` and `reel-138de0ba.jpg` (both
   - **Lesson:** a cascade of pages proves volume; one held card proves quality. For us, cascade for 1 s, then hold on one product screen.
 - **External: hontran.dev build note for By-Kin (27 Jun 2026):** the page change is one cover wipe, expo.inOut, 0.9 s, with the new page rising at a 0.05 s stagger. A reel can cut on the same beat: wipe the next screen in over 0.9 s instead of a hard cut, so the reel and the site move the same way.
 - **Applied:** Zamu's loop would be one take on the phone: three presses (start, ready, next) at about 2 s each, the aura colour change as the transition, no cuts. Length follows the three moments, about 6 s.
+
+## Study: a laptop pan through a whole site; a talking-head studio tour; a 2.5 s flick through a guideline wall (reel-277b93b5, reel-2a8e56ce, Holographik OPEN WORKS)
+Sheets: `brand/refs/reels/reel-277b93b5.jpg`, `brand/refs/reels/reel-2a8e56ce.jpg` (faces in it; structure only, nothing new saved), external: `brand/refs/holographik-open-works/sheet.jpg` from the shot's 2.5 s video on cdn.dribbble.com.
+- **reel-277b93b5 (Holographik DeepBook on a laptop):**
+  - Hook: the laptop already open on a black stage with a floor reflection, the hero ("Where Sui Finance Starts") on screen from frame one. No title card.
+  - Cut rhythm: one locked camera; only the screen changes, about one section per beat (16 sections across two rows of the sheet), dark and light sections alternating so each cut reads.
+  - Camera: static, front-on, the device small in the frame with lots of black. Type in and out: none added; the site's own headlines are the captions ("Battle-Tested Security", "Three primitives. Infinite combinations.").
+  - Transitions: hard cuts on the screen only. Sound and cover: not readable from a sheet; the cover is the hero frame.
+- **reel-2a8e56ce (a creator touring a design studio, talking head):**
+  - Hook: "become a marketing genius (for dummies)" as a top caption over a split frame, a face to camera below and the studio above.
+  - Cut rhythm: a cut every 1 to 2 s between rooms; the face picture-in-picture stays in the same corner throughout. Burned-in subtitles in white at mid-low frame.
+  - Camera: handheld, wide rooms; a named wall ("Cadence") gives each cut a place. Transitions: hard cuts. Sound: voice-led.
+  - What we take: the fixed corner for the constant thing; we never show faces, so for us the constant is the product (a phone in the same corner) while the rooms change.
+- **Holographik OPEN WORKS (2.5 s):**
+  - Hook: the guideline wall already full on frame one. Cut rhythm: three fast views of the system (posters, lockups, applications) in about 2 s, then a hold on the logo alone on white for the last beat.
+  - Type in and out: none added; the identity is the type. Transitions: hard cuts. Cover: the logo on white.
+  - What we take: for an identity reveal, flick through the system fast and hold only on the mark. Length follows the moments: three views and one hold is a 3 s loop, not a 15 s reel.
+- **For Pima:** one locked frame of the tablet screen; the solid tool slides Select, Measure, Name a room; the chalk line draws 5.40 m; the total ticks to 77.4. About 5 s, hard cut to the share sheet, loop.

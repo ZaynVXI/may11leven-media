@@ -177,3 +177,9 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **trends.daisyui.com** (a readable trend index with one page per trend, e.g. "18 UI design trends for 2026", including four kinds of material skeuomorphism). Loads from here when the galleries don't.
 - **muz.li/blog** (Muzli's articles on app patterns with named examples, e.g. glass for temporary overlays only, thumb-zone actions, time-of-day sorting). Dated, readable from here.
 - **hontran.dev/blog** build notes: already listed; today's By-Kin and Iventions notes give exact motion values (expo.inOut 0.9 s cover wipe).
+
+## Added (craft run)
+- **mobbin.com/explore/web/ui-elements/toolbar**: free public list of about 60 shipped toolbars (Krea, Descript, Canva). Browse only; saving needs a login, and we never pay.
+- **dappasol.com/guides/award-winning-websites**: twelve Awwwards Sites of the Month measured live (weight in the first 8 s, draw calls, stack, jury scores). Our best Awwwards-free source for numbers.
+- **brainy.ink/paper**: long essays on interface patterns with named products (the sidebar piece is a good brief for any tool or dashboard).
+- **designrush.com/trends/minimalist-websites**: a dated (updated monthly) list of minimal sites with their accent colours and type, useful as a lead list; open the sites themselves before citing them.

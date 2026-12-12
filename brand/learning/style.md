@@ -361,3 +361,28 @@ Sources: AgBr on the App Store (apps.apple.com/app/id6701996818, stored copy rea
 - Service rotation: brand, agents, then seasonal. No web, app or packaging tile is queued before 1 Jan.
 - Flag 1: the org is at its 10 scheduled-post limit, so nothing more can be queued until a post goes out; Instagram has nothing between 14 Dec and 25 Dec.
 - Flag 2: the two seasonal stills are near-identical in layout (grey field, one red object, text bottom left). Fine as a pair, but the tile after them should be dark and show product work (an app or web piece) to keep the grid from going flat.
+
+## Holographik: OPEN WORKS, the logotype that stretches to fill the space (rotation)
+Sources: dribbble.com/shots/26987475 "OPEN WORKS" (15 Jan 2026, the newest Holographik shot we hadn't studied; the profile shows nothing dated after 29 Jun 2026). The shot page returned an empty 202, so we read the cover still and the 2.5 s video from cdn.dribbble.com: `brand/refs/holographik-open-works/01.jpg`, `sheet.jpg`. On the still: "A Design Week program by Holographik Space", "Sep 15–21, 2025", "hello@openworkszagreb.com". So it's their own Design Week programme in Zagreb.
+### Colour (measured on the still)
+- Paper #FFFFFF, light grey panel #E5E5E5, presentation ground #919191, ink #000000.
+- Sky blue #C1E3FF (and #B1D1EA in the photo rows) for the spacing areas and one poster set; deep blue #1F5488 for its dark twin. One muted pink #EAB7B6 marks the "expandable spacing area" on the lockup page, like a redline.
+### Typography
+- One heavy grotesk (looks like a neo-grotesk at black weight with a slanted P) for the wordmark and the posters ("NETWORKING AND LIVE DJ SETS", "SPEAKERS"), set tight and big. A small regular grotesk for guideline captions and the poster's info bar (dates, hours, Instagram). Two weights, two sizes on most pages.
+### Grid and ideas
+- **The O is a family of shapes.** The letter O is replaced by modular forms: a rounded slot, a scalloped flower with a square hole, a smaller cog. Their note: the shapes "expand, contract, and animate" and are "not decorative but conceptual".
+- **The wordmark stretches.** "OPENWORKS" breaks into OP / EN / W / ORKS, and the gaps between letter groups are marked as "Expandable spacing areas". On posters the logo expands or contracts to fill the full width of the composition, depending on the message.
+- **The construction is shown, not hidden.** The guideline pages draw the spacing areas as blue blocks with dimension ticks, and the pink box marks the stretch. The system is the image.
+- Poster pairs: one light (blue rows, photos in blue duotone) and one dark (navy and black), same structure.
+### How they present it
+- A wall of guideline pages and posters on mid-grey, flat, no mockups, in a 2.5 s cut that ends on the logo alone on white. The video is a quick flick through the system, then one hold.
+### Try this week
+- Give a concept identity one "stretch" rule: one element of the mark that changes length with the space (the gap in a wordmark, the road in a logo, a bar), drawn on the guideline page with its minimum and maximum. First use: the Pima wordmark, where the gap between "Pi" and "ma" holds a dimension line that reads the width it fills.
+
+## Feed check (Sat, Buffer "My organization", read only; Metricool not pulled after earlier 403s)
+Queued on Instagram: only 3 posts, not 9. Mvule Court "try to break it, no. 02" reel (Mon 14 Dec, 10:00 am Vienna), Merry Christmas (25 Dec, 10:00 am), Happy New Year (1 Jan, 10:00 am). Facebook and LinkedIn carry the same set plus Same Day on LinkedIn (17 Dec).
+- **Gap:** nothing on Instagram between 14 and 25 December, so the "next 9 tiles" rule can't be met; the grid will go quiet for ten days.
+- **Two near-twins in a row:** the Christmas and New Year tiles are both pale grey with one red dot. Each is clean with one focal point, but side by side they read as one tile twice. Change one (the New Year tile could go dark, Ink ground with the one lit dot) so the row keeps its dark and light balance.
+- **Service rotation:** every queued Instagram post is either 06 AI agents or seasonal. Nothing from 01 to 05 or 07 before January.
+- **Caption rules:** the Christmas and New Year Instagram captions have no emails and no "comment 11", and they're in sentence case where our Instagram rule is lowercase. The Mvule Court caption follows all three.
+- **Loud tiles:** none; at most one loud tile per row holds.
