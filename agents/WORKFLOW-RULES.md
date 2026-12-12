@@ -174,3 +174,10 @@ Source: `brand/learning/maceazy01-water.md`. Applies to every app, product or UI
 7. **Presentation accent.** The world around the product gets one complement accent that never enters the UI. Choose it by the complement rule, not by copying a colour.
 8. **Native input per device** (dial, Crown, haptic) on any multi-device concept.
 9. **Dim to make room.** When a sheet opens, the figure behind it drops in contrast so the sheet reads first.
+
+## Standing rule: this repo is public, so full product ideas stay private
+- Full detail of a product idea (how it works, flows, data, partners, pricing, scores, test results) lives only in the Claude Project docs (`idea-vault`, `idea-selling-package`). It never goes into this repo.
+- The repo may hold teaser-level text only: the problem, one sourced figure, one line of direction, the services in play. No product name, no mechanism.
+- Public posts follow the same line: show the problem and the proof, hold back the how. A client who wants the idea comes to us for it.
+- Files committed before this rule that still hold full detail: `brand/ideas/weekly-problems-01.md`, `brand/ideas/video-ideas-01.md`, `brand/ideas/idea-scan-2.md`, `brand/ideas/idea-scan-3-creators.md`, `brand/ideas/product-ideas.md`, `brand/ideas/flagship-01.md`. Making the repo private, or moving these out, is the founder's call.
+- Weekly research runs save the full brief to the project only.
