@@ -2,6 +2,10 @@
 
 Ideas from the evening study. Never scheduled from here; each needs Zayn's approval and a figure check at the original source.
 
+## Zanzibar: 1 in 6 hotel websites gone
+
+- **POSTED as a Story (2 frames, stories/posted/zanzibar-1-in-6).** Figure from our own reviewed study (research/zanzibar/FINDINGS.md): 18 of 107 listed websites gone or taken over. Service 02.
+
 ## Kenya is courting Gulf travellers
 
 - **Point:** Kenya wants 50,000 visitors a year from the Middle East and got 20,480 last financial year. A lodge whose booking page only speaks English is missing that guest.
