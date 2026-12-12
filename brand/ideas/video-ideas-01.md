@@ -42,7 +42,7 @@ One written lane for any AI agent, the agent says it is AI, a human signs off an
 - **Why low:** crowded space, legal-advice risk, weak edge for us. Keep it on the watch list.
 
 ## Order
-1. Reply, 2. Claim, 3. Proof cards (costs nothing and markets us), 4. Proof pack, 5. Plain policy, 6. Clause.
+Reply first, then Claim, then Proof cards (costs nothing and markets us), then Proof pack, Plain policy, and Clause last.
 The Official job stays first. None of these starts without Zayn's pick.
 
 ## Sources
