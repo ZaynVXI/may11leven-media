@@ -69,3 +69,6 @@ Style systems from real product sites. Notes: brand/learning/refero-styles.md. S
 
 ## Serif specimen cards (11 Dec)
 - `serif-specimens/`: ten flat-colour type cards with USE FOR and PAIR WITH footers, plus `sheet.jpg`. Notes: `learning/serif-specimens.md`.
+
+## Explainer reel 01 (12 Dec)
+- `explainer-reel-01/sheet.jpg`: frame sheet of a 107 s talking-head news explainer. The face is not for reuse. Notes: `learning/explainer-reel-01.md`.
