@@ -100,3 +100,7 @@ One principle per study session. Each one is a rule we can check on a frame, not
 25. **The label waits outside.** PXDX's TUNE-M rail carries six tools and not one word; the only text, "render", appears in a pill beside the rail for the tool under the cursor. A toolbar with a label on every button is a paragraph; an icon rail with one label on demand is a sentence. Minimal isn't hiding the words, it's showing the one word that's needed now, where it doesn't crowd the control.
    - Check: count the words always visible in the tool area. If more than one, move the labels outside the controls and show them on hover and keyboard focus, with the shortcut, and make sure every control still has an accessible name.
    - Ours: brand/practice/sat-pima-after.jpg (six tools, one solid, "Name a room R" outside the rail).
+
+26. **One colour, one job, the whole way down.** Yogi Suria's One Thread uses black and one red, and the red is the thread you follow; PXDX's HUSH has one green block in a page of black and white. A second accent splits attention; one accent with one meaning becomes a path. Minimal isn't fewer colours, it's no colour without a job.
+   - Check: list every place the accent appears. If they don't all mean the same thing, take it off the ones that don't.
+   - Ours: brand/practice/wed-inanga-after.jpg (imigongo red #A3391D only on tonight's day, tonight's line, tonight's arrow and Book).

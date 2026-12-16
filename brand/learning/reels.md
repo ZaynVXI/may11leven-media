@@ -205,3 +205,28 @@ Sheets: `brand/refs/reels/reel-277b93b5.jpg`, `brand/refs/reels/reel-2a8e56ce.jp
   - Type in and out: none added; the identity is the type. Transitions: hard cuts. Cover: the logo on white.
   - What we take: for an identity reveal, flick through the system fast and hold only on the mark. Length follows the moments: three views and one hold is a 3 s loop, not a 15 s reel.
 - **For Pima:** one locked frame of the tablet screen; the solid tool slides Select, Measure, Name a room; the chalk line draws 5.40 m; the total ticks to 77.4. About 5 s, hard cut to the share sheet, loop.
+
+## Study: a poster that assembles its own logo; a loop of bricks and coins; a studio launch film in one material (reel-2c5b2d36, reel-318cfcc6, Lebedev Le-mma)
+- **reel-2c5b2d36 (frame sheet, 16 frames):** a lightbox poster on a white-tiled subway wall.
+  - Hook: the first frame is already the finished place (the lightbox on the wall), and the camera pushes in until the poster fills the frame.
+  - Cut rhythm: no cuts after the push-in; inside the poster, hardware parts (a fan, a cooler, a board) drift through green light, one part per beat, about a second each.
+  - Camera: one slow dolly in, one dolly out at the end.
+  - Type in and out: none until the end; the parts lock together into a "C" mark, which flattens to a clean green logo, then the camera pulls back to the wall.
+  - Transitions: the parts are the transition; each one exits as the next enters.
+  - Sound: not in the sheet. Cover: the final lightbox on the wall, logo lit.
+  - Take: the product's own parts build the logo. For a Kigali furniture maker, the joints build the mark.
+- **reel-318cfcc6 (frame sheet, 16 frames, Holographik DeepBook):** black ground, isometric bricks and a coin stack, a blue logo top left on every frame.
+  - Hook: one blue brick lifts off a grey baseplate, labelled "Builders".
+  - Cut rhythm: two scenes only (Builders: bricks; Traders: a coin stack that fills and empties), each about half the loop, then back to the first frame. A perfect loop.
+  - Camera: locked isometric; only the objects move.
+  - Type: one tiny label per scene, left edge, never animated.
+  - Transitions: a hard cut on the change of audience. Cover: the blue brick on the plate.
+  - Take: one audience per scene, one label, one object; the loop ends where it starts.
+- **External: Artemii Lebedev, Le-mma Studio Launch Day (dribbble.com/ArtemiyLebedev, 24.5 s, 800 x 600, 60 fps):**
+  - Hook: the site's pages float on black with a halftone field, then the hero "/ˈlɛmə/" lands on a monitor in a steel wall.
+  - Cut rhythm: about 2 s per shot, alternating screen-in-the-room and flat screen on black; a render beat (two chrome hands) at a third and at the end.
+  - Camera: slow push on the steel wall; locked shot on the laptop shelf.
+  - Type: the site's own type does all the talking; mirrored reflections of the headline in the steel ("Clients", "Premise") double it.
+  - Transitions: hard cuts on the beat. Sound: not available. Cover: the dictionary-entry hero.
+  - Take: one material world (steel) for every device shot, so the film reads as one place. Ours: present Inanga Room on one surface from the venue's world (a dark wood bar top), never a mix of mockup scenes.
+- Length check (motion-learnings.md): the poster reel's length follows its parts (one beat per part), the DeepBook loop its two audiences, the launch film its pages.

@@ -112,3 +112,21 @@ Blocked from the workspace this time: godly.website, land-book.com, dribbble.com
    - The move: dimension lines, spacing marks, scale notes and live readouts are left visible, so the system proves itself. Not decoration: each mark measures something real.
    - Fits: 01 brand identity (construction pages), 04 packaging and 3D (dielines and folds shown), 03 apps (live readouts in tools). Visual languages: Swiss data, Technical figure.
    - Ours: Pima shows the plan's outer dimensions, the 1:100 scale and the live "5.40 m" readout on the line being drawn; a brand book page would draw a mark's stretch rule with its minimum and maximum.
+
+## Sweep: the answer inside the row, one thread with no cuts, every page written twice (for people and for agents)
+Galleries (Godly, Land-book, Siteinspire, Minimal Gallery, Refero, Details, Design Spells, Lapa, One Page Love, Mobbin) didn't answer our fetch tool this run, and Dribbble's popular page came back stale, so these come from Dribbble profiles, the Awwwards December listing and Codrops.
+1. **The list row is a sentence, and the slot inside it holds the thing.**
+   - Sources: PXDX HUSH (dribbble.com/shots/24568184): "NEW [photo] TRENDBOOK →" rows as the shop's navigation. Artemii Lebedev's Le-mma launch (dribbble.com/ArtemiyLebedev, 15 Dec 2026): clients as a stack of names with one small square on the active one.
+   - The move: huge type rows replace both the menu and the card grid; one slot per row carries the image, colour or data, and the arrow belongs to the words.
+   - Fits: 02 web (programmes, collections, rooms, price lists), 07 social (a list post). Visual languages: Type poster, Swiss data.
+   - Ours: Inanga Room's programme, where the slot holds time, price and seats left.
+2. **One thread, no cuts.**
+   - Sources: Yogi Suria, One Thread (Awwwards Site of the Day, 14 Dec 2026, awwwards.com/sites/yogi-suria-one-thread): one scroll-driven 3D story, six chapters, one red line, black and #FF3A26. Rose Island (maelruffini.com, via whatifdesign.co's interactions article): scroll turns one camera along a timeline.
+   - The move: instead of sections that cut, one continuous element (a line, a camera, a colour) carries the visitor from start to end, and it's the only accent.
+   - Fits: 02 web and 04 3D (launches, portfolios, a lodge's walk from gate to room), 07 social (a no-cut reel). Visual languages: Technical figure, Tactile object.
+   - Ours: the imigongo red in Inanga Room marks only tonight and Book; for a lodge site, one path line from the gate to the room, drawn as you scroll.
+3. **Every page written twice: for people and for agents.**
+   - Sources: The Content Architecture (Awwwards Site of the Day, 15 Dec 2026; tympanus.net/codrops/discover/the-content-architecture/): generated llms.txt and a Markdown version of every page, AGENTS.md conventions, translation that asks before replacing a hand edit.
+   - The move: the site ships a clean text twin of each page (Markdown plus llms.txt), so AI answer engines and agents quote the real prices, hours and rooms instead of guessing.
+   - Fits: 02 web, 05 AI automation, 06 AI agents, 07 social (AI search visibility). Visual language: any; it's structure.
+   - Ours: every hotel and venue site in Kigali or Nairobi ships with an llms.txt listing rooms, prices in local currency, hours and the booking link, so a guest asking an assistant gets our client's real answer.

@@ -137,3 +137,14 @@ Sources: wearemotto.com/portfolio/studio-dado (read today; the page shows only "
   - The site's job is the sale: it supports the move into hotels and is written to build credibility, the same "design the sale" thinking as Awwwards rule 1.
 - Not stated on the page: typefaces, hex values, grid sizes.
 - **One move we transform:** take a rule the client's industry already knows by heart and change one word, so the positioning line explains itself. Ours, for a Kigali lodge: "Location, location, location" becomes "Location, location, quiet"; for a Nairobi lettings brand, "Measure twice, cut once" becomes "Measure twice, list once", which is also the honest promise of a tool like Pima. One swap per line, never a pun on the client's name.
+
+## Zenarate: "Close the Loop", the idea is the product's cycle said as an order (Flagship rebrand)
+Sources: casestudies.com's summary of Motto's Zenarate case (read), and Motto's own Solidatus page (read; thin). wearemotto.com/portfolio/zenarate itself couldn't be opened from here, so we haven't seen the visuals, type or colour, and nothing below describes them. Date: not stated (the summary's page carries 2026).
+- **What they did:** a Flagship rebrand for Zenarate, AI simulation coaching for customer-service teams: strategy, a new verbal identity, a visual system with a "symbolic logo", a photography library (the summary says AI-generated) and a "confident brand voice".
+- **The problem:** the company had grown from one tool into "a multi-product platform", but the market still saw a point solution. It had to claim a new category, "intelligent frontline performance", without throwing away the equity it had.
+- **Why it works (from what we could read):**
+  - The rallying idea, "Close the Loop", is the product's own cycle written as an instruction: practise, get the insight, get coached, practise again. It explains the platform (every product is one part of the loop) and tells the buyer what they'll do.
+  - A category name is given before the visuals; the identity serves the claim, not the other way round. Same order as Maisa ("Real work ready") and AMP Z ("Proof, not paper").
+  - Solidatus (Motto, Flagship, visual identity) shows the same habit at headline level: "Building trust in your data and confidence in your decisions", a promise in two halves, the first about the product and the second about the buyer.
+- **What we won't take:** the AI-generated photography library. We never use AI imagery.
+- **One move we transform:** when the client's product is a cycle, name the loop as a three-word order and build every product page as one step of it. Ours: for a Nairobi clinic's follow-up app, "Close the loop" is literal (patients lost after the first visit), so we'd say it in the clinic's words, "See them again"; for Inanga Room, the venue's cycle is "Come back Thursday", printed under every programme. Three words, a verb first, and every page answers which step it is.

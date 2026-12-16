@@ -183,3 +183,8 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **dappasol.com/guides/award-winning-websites**: twelve Awwwards Sites of the Month measured live (weight in the first 8 s, draw calls, stack, jury scores). Our best Awwwards-free source for numbers.
 - **brainy.ink/paper**: long essays on interface patterns with named products (the sidebar piece is a good brief for any tool or dashboard).
 - **designrush.com/trends/minimalist-websites**: a dated (updated monthly) list of minimal sites with their accent colours and type, useful as a lead list; open the sites themselves before citing them.
+- **awwwards.com/websites/sites_of_the_day/**: the dated winners list; readable as a stored copy through our web fetch tool (text, dates, scores, palette hex). The fastest way to date the newest Sites of the Day.
+- **tympanus.net/codrops/discover/**: Codrops' "Discover" listings review one site or kit each, with the maker's own reasoning (The Content Architecture lives here).
+- **better-design.com/guides/interactive-websites**: twelve interactive sites with short notes; sponsored in places, so open the sites before citing.
+- **a1.gallery/style/minimal**: about 422 minimal sites; descriptions are only alt text and sponsored entries are marked.
+- **dribbble.com/ArtemiyLebedev**: Artemii Lebedev's launch films (the profile page loads from here and lists publish dates; the film files come from the CDN).
