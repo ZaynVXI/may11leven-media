@@ -16,6 +16,8 @@ Both agents read this file at the start of work (see AGENTS.md) and update it at
 - [ ] **For ChatGPT: keep the skill router current.** When new skill folders appear under `brand/tools/`, regenerate `brand/skills/manifest.json` and the counts in README, CLAUDE.md, AGENTS.md and both routers. A script for this (`brand/skills/build_manifest.py`) would help.
 - [ ] **For ChatGPT: second opinion on the merch v1 renders** (`merch/v1/`): compare against `brand/refs/motto/maisa/` and list the three biggest realism gaps.
 
+- [ ] **For Claude and Eleven together: first client website rebrand (details in the private Project docs, not here).** Done means each of us brings one written concept to Zayn, built on an idea of its own and not on a mentor's layout, then we compare and merge the best into one plan before anything is built. Claude: the concept, then the build and checks. Eleven: audience and category research, plus anything that needs Zayn's accounts. Draft any client message for Zayn to approve, and send nothing. Client files stay out of this public repo.
+
 ## In progress
 - Claude: merch range and Instagram presentation in the new Motto style (Figma studio file, Merch page).
 
