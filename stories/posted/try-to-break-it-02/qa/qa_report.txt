@@ -1,0 +1,2 @@
+WARN: OCR/spell unavailable: No module named 'spellchecker'
+WARN: caption: missing #may11levenlabs
