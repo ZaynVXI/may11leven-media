@@ -1,0 +1,3 @@
+Story: Try to Break It No. 02 pointer + chatbot tip (service 06). From posts/try-to-break-it/02 (our Blender render, concept).
+Skills and tools: stories, preflight, anti-slop, typography, color; HTML + Playwright. No Figma/GIMP: reuses a finished render.
+Checks: preflight.py (no FAIL), slop lint clean, gesso anti-slop (f1 pass, f2 flags only our house label bar), both frames viewed at full size.

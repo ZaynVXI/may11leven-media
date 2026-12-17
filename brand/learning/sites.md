@@ -96,3 +96,97 @@ Zayn: "always go there to find UI/UX resources, like good mockups and motion des
 - **ls.graphics**: high-end device and branding mockups (Figma, Photoshop, Sketch, plus a Figma plugin and an online generator). It has a free set that its own page says can be used commercially; the rest is paid. Use for device scenes (phones in hands, on fabric, on desks) and print. https://www.ls.graphics
 - **ContentCore.xyz**: 3D mockups and 3D motion templates (devices, abstract 3D shapes). I couldn't check its licence or prices from here, so open the site and read its terms before using anything. https://contentcore.xyz
 Rule: a mockup only *presents* our work. The screens, packaging and type are always ours; never let a template's look become a product's look (hero-ledger.md still applies).
+
+### Added from the daily sweep (19 Nov), checked
+- https://content-hub.dribbble.com/agencies/ultimate-dribbble-select-best-shots/ (Dribbble Select "Best Shots of the Year" 2026: curated, grouped by branding, web, apps, product, UI/UX; good for a yearly read of where calm product design is going)
+- https://www.hontran.dev/blog/best-award-winning-websites-2026 (a juror's list of 2026 award winners with the reason each won and its stack)
+- Awwwards Sites of the Day page returned a cached July 2025 list from here, so use web search for current winners.
+
+### Added from Zayn (20–24 Nov), checked (notes in study-backlog-nov-24.md)
+- Study sites, visit often: **nngroup.com** (psychology and usability research; start with the psychology study guide), **ixdf.org** (free UX library; five dimensions of interaction design), **motion.zajno.com** (UI motion guide), **holographik.co** (system identities, numbered principles).
+- Bookmarks: modulify.ai, motionin.design, landdding.com, wonderlist.design, iconly.design, fontinlogo.com, on.design, godly.website, 60fps.design, footer.design.
+- UI/UX: scrolltide.co (3D and scroll components), Navbar Gallery, cta.gallery, Refero Styles (styles.refero.design).
+- Craft tools: Squoosh (squoosh.app), Mockups Design (mockups-design.com), Letterform Archive, Poly Haven, VTracer, ScaryRobot GenFX, UNCUT.wtf (check each font licence).
+- Ideas only, never output (AI-generated): lumalabs.ai, lummi.ai.
+
+## New finds (web day)
+- godly.website/i/... single-interaction posts (Payment Swipe, Cinema Seat Preview, Crypto Transfer Security Checks): best current source for component-level motion. The home feed loads from our workspace.
+- onepagelove.com: each site page has a one-paragraph description of the design (Hoy, Soma, Solea), and section galleries with counts (Pricing Table 340 examples, FAQ 374, Lead Capture 531). Loads from our workspace.
+- zeroframe.framer.website: Satto's template; its CSS is readable, so type and colour can be measured exactly.
+- Blocked or challenged today: land-book.com (403), lapa.ninja (403), siteinspire.com (429), awwwards.com (no response), dribbble shot pages (202 challenge; profile pages and cdn images still load).
+
+## Mockup sources (checked)
+- **June Mockups** (junemockups.com, sent by Zayn). Photoshop PSD mockups photographed in real cities (Amsterdam, Basel, Hannover, Barcelona): wheatpaste posters, city lights, billboards, ad columns, shop windows, tram stops, t-shirts. Single files cost €9–13 and bundles €13.99–25. A free pack of 5 comes with the newsletter, which needs an email signup. The licence isn't on the homepage; read the terms before any commercial use.
+  - **Use:** poster and street placements for identity work ("Built from points", brand case studies). These are real photos, not renders, which suits our no-AI rule.
+  - **Open with:** Photopea (free, opens PSD smart objects). We don't use Photoshop.
+  - **Not done:** signing up for the freebies needs Zayn's email and his OK. Buying needs his OK.
+
+## Added (Thu)
+- **hontran.dev/blog** (build notes by a creative developer behind several Awwwards Sites of the Day: fromanother, Minh Pham, Iventions, By-Kin). Each note gives the brief, the motion tokens (ease, duration, rise) and the performance rules. Use when writing the motion tokens for any site.
+- **metickets.krc.co.ke/faqs.php** (Kenya Railways booking FAQ: fares, times, booking rules). A model of the source we want behind every transport concept: the operator's own rules.
+
+## Added (Fri)
+- **animorio.com/en/journal** (build teardowns of award-winning sites: stack, every motion timing, colours in hex, and an honest list of what's broken: missing alt text, keyboard traps, files left in production). Read Polpharma Biologics today. The best source we have for "what the jury didn't check".
+- **apple.com/newsroom, Apple Design Awards** (yearly winners by category, with one line on why each won; the Inclusivity and Visuals categories are the ones to read for app work).
+- **async.com/blog** (practical short-form video editing guides with dated, specific tips; read "How to edit Instagram Reels: 17 tips", Aug 2026).
+- Blocked today: godly.website, land-book.com, siteinspire.com, minimal.gallery, designspells.com, dribbble.com profile and popular pages (all refused from the workspace).
+
+## Added (Wed)
+- **theblackdial.com** (a product photographer's index: 112 images in one grid, three filters, a ruler. Reference for catalogue and portfolio indexes).
+- **furnitureconnect.com** (furniture catalogue software; read for the problem: missing dimensions and supplier PDFs, and for how AI search changes product pages).
+- **kalyp.so/72pt/** (a case page written as "Some decisions" plus a "Details" list; the model for our case notes).
+- **rebrand.gallery** (rebrand summaries with credits, year, intro film chapters and free shots; reachable from the workspace when wearemotto.com and behance.net are not).
+- Reachable today from the workspace: minimal.gallery and godly.website (both in a browser), dribbble.com/PXDX profile, kalyp.so. Blocked: siteinspire.com (bot checkpoint, left alone), land-book.com, behance.net, wearemotto.com, tympanus.net.
+
+- **chandebootcamp.com** (Site of the Day; a design retreat site: live Hanoi clock in the bar, bracket labels, a pixel-tile field as nature. Reachable from the workspace).
+- **agrumeafarm.it** (Site of the Day; a preserves range on one turning stage. Reachable from the workspace).
+- **betteroff.studio** (the studio's own site: business model as the headline, 456 px action word. Reachable from the workspace, unlike wearemotto.com).
+- Reachable from the workspace today: chandebootcamp.com, agrumeafarm.it, eraresidence.com, betteroff.studio, dribbble.com/PXDX. Blocked: wearemotto.com (403). Gallery fetches were refused at the permission step.
+
+- **dappasol.com/guides/award-winning-websites** (12 Awwwards winners measured live: jury scores, page weight, draw calls, stack; the best way to get recent winners and their data from the workspace, since awwwards.com is never opened).
+- **videinfra.com/blog** (real-estate site case studies with the decisions written out, ERA among them).
+- **theinspirationgrid.com** (identity write-ups with full-size images reachable from the workspace; Obrazur's Helione).
+- **contra.com** project pages (studios post dated projects there; Obrazur's SkillShift, 13 Jun 2026).
+- Reachable from the workspace today: dribbble.com/PXDX (curl), cdn.dribbble.com, theinspirationgrid.com, contra.com, videinfra.com, visie.io, dappasol.com, wearemotto.com/portfolio/* pages. Refused at the permission step: wearemotto.com home and /work, and all the galleries.
+
+- **curated.design** (2,940 sites cut into reusable sections, with an MCP for coding agents; good for seeing what everyone's agent will assemble, so we can avoid it). Home loads in a headless browser.
+- **aperios-design.co.uk** (Aperios Design, Cambridge UK: one blue, PP Editorial Old over PP Neue Montreal, the industries as falling pills). Loads in a headless browser; computed styles readable.
+- **mesh3d.gallery** (Three.js and WebGPU sites with a short written description, stack and page weight per entry; G. Colombel's portfolio).
+- **bunqlabs.com/insights** (BUNQ LABS' write-ups of their Codrops case studies; Why Zero's engineering numbers).
+- Reachable today: minimal.gallery and curated.design (headless browser), godly.website (plain fetch only; the browser timed out), dribbble.com/PXDX profile (curl; shot pages return an empty 202 bot hold, left alone), cdn.dribbble.com, wearemotto.com/portfolio/protege (after a search returned it). Refused: land-book.com 403, siteinspire.com 429, lapa.ninja 403.
+
+## Nine "Designing with AI" resources (10 Dec, shared by Zayn)
+Read from the live pages today. Study only: nothing installed, nothing paid.
+- **horizonx.so**: paid library (UI kits, shaders, textures, mockups, 3D, cursors, MCP server for agents); $24.99 to $99.99 a month, commercial licence included. Dark, glossy look, so it is not our style. Check any texture or mockup for AI origin before use. Already listed above.
+- **inspora.design**: inspiration archive: Design, Websites, Logos. Filters: web, branding, product, motion, illustration, 3D, print. Sign-in to save. Use for identity and logo research.
+- **affectui.com** (new): 295 React pieces for AI products (approval cards, run timelines, agent trees). 75 free under MIT, the rest a one-off $249 Pro. One .tsx file per item, no dependencies. Use as a reference for agent UI states in the Official checker flow. Read any code before running it.
+- **bencho.dev**: interactive React micro-interactions, copy the code. Pricing and licence are not on the page, so the earlier note (free blocks MIT, Pro paid) stands but is unverified from today's read.
+- **60fps.design**: 2,000+ recorded iOS interaction shots, filtered by gesture, pattern, effect and UI element. Pro tier exists. Use for the feel of sheets, springs and onboarding before any prototype reel.
+- **boardui.com**: now lists 105 components (19 charts), 400+ tokens, React 19, Tailwind v4, React Aria, MCP server. Free starter under MIT. Earlier note said 73 free components, so the page has changed; verify on GitHub before use.
+- **land-book.com**: website gallery, daily. Filters: industry, style, type, typography, colour, platform. Free plan limited to 3 boards. Often refused from the workspace, so use a browser.
+- **saaspo.com** (new): SaaS landing pages by page type and section, tagged by industry and stack. Free to browse. Says it is for inspiration, not copying. Use for pricing and hero structure, then transform.
+- **footer.design**: footer gallery by style (typographic, grid, animated, dark, large type). Use when a site build reaches its footer.
+- **Use order for a site or app job:** Inspora and Land-book for direction, Saaspo for page structure, 60fps for motion feel, affectUI and BoardUI for state patterns, Footer last. Every layout still comes from our moodboard first, never from a gallery.
+
+## Added on the Thursday study run
+- **humaan.com/work** (Perth studio; Marvell Tile & Stone, Surveillance Watch with DAIR): case studies that name each design decision in one sentence. Return for material-business and data sites.
+- **fontsinuse.com** (type credits for real sites, e.g. Shed's Owners, Sequel Sans and Reckless): check what a winning site actually set, with tags like "tight letterspacing" and "borders and rules". Loaded from search links today.
+- **abduzeedo.com** (dated write-ups of Awwwards winners): one of the few pages that dates a Site of the Day; use when Awwwards itself is blocked.
+
+## Added on the Friday study run
+- **trends.daisyui.com** (a readable trend index with one page per trend, e.g. "18 UI design trends for 2026", including four kinds of material skeuomorphism). Loads from here when the galleries don't.
+- **muz.li/blog** (Muzli's articles on app patterns with named examples, e.g. glass for temporary overlays only, thumb-zone actions, time-of-day sorting). Dated, readable from here.
+- **hontran.dev/blog** build notes: already listed; today's By-Kin and Iventions notes give exact motion values (expo.inOut 0.9 s cover wipe).
+
+## Added (craft run)
+- **mobbin.com/explore/web/ui-elements/toolbar**: free public list of about 60 shipped toolbars (Krea, Descript, Canva). Browse only; saving needs a login, and we never pay.
+- **dappasol.com/guides/award-winning-websites**: twelve Awwwards Sites of the Month measured live (weight in the first 8 s, draw calls, stack, jury scores). Our best Awwwards-free source for numbers.
+- **brainy.ink/paper**: long essays on interface patterns with named products (the sidebar piece is a good brief for any tool or dashboard).
+- **designrush.com/trends/minimalist-websites**: a dated (updated monthly) list of minimal sites with their accent colours and type, useful as a lead list; open the sites themselves before citing them.
+- **awwwards.com/websites/sites_of_the_day/**: the dated winners list; readable as a stored copy through our web fetch tool (text, dates, scores, palette hex). The fastest way to date the newest Sites of the Day.
+- **tympanus.net/codrops/discover/**: Codrops' "Discover" listings review one site or kit each, with the maker's own reasoning (The Content Architecture lives here).
+- **better-design.com/guides/interactive-websites**: twelve interactive sites with short notes; sponsored in places, so open the sites before citing.
+- **a1.gallery/style/minimal**: about 422 minimal sites; descriptions are only alt text and sponsored entries are marked.
+- **dribbble.com/ArtemiyLebedev**: Artemii Lebedev's launch films (the profile page loads from here and lists publish dates; the film files come from the CDN).
+- **blog.mean.ceo (monthly "Web Design Trends" round-ups)**: a dated monthly list with its sources linked; useful to check what's being named, but open the cited pages before quoting.
+- **wearemotto.com/portfolio/<client>**: Motto's case pages read as text through our web tool (stored copies); each now has a "Visual View" and a "Reading View". Images still need the built-in browser.

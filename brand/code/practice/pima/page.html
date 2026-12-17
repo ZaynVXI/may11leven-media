@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pima: floor plan, Kilimani 2-bed (sample)</title>
+<style>
+@font-face{font-family:Host;src:url(hostgrotesk.ttf) format("truetype");font-weight:300 800}
+@font-face{font-family:Martian;src:url(martianmono.ttf) format("truetype");font-weight:100 800;font-stretch:75% 112.5%}
+:root{
+  --paper:#F5F4F0; --sheet:#FFFFFF; --ink:#151515; --muted:#5E5D59; --rule:#D9D7D0; --dot:#C9C7BF;
+  --chalk:#1D4FBF; /* chalk-line blue: the one colour, only for what is being measured right now */
+  --ease:cubic-bezier(.34,1.32,.64,1); --ease-out:cubic-bezier(.22,1,.36,1); --dur:.28s;
+  --r-rail:40px; --pad-rail:6px; /* nested: knob radius = 40 - 6 = 34 */
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--paper);color:var(--ink);font-family:Host,system-ui,sans-serif;font-size:15px;line-height:1.4;-webkit-font-smoothing:antialiased}
+.mono{font-family:Martian,ui-monospace,monospace;font-stretch:87.5%;font-size:12px;letter-spacing:0;font-variant-numeric:tabular-nums}
+.app{display:grid;grid-template-columns:1fr 360px;grid-template-rows:56px 1fr;height:100dvh;min-height:640px}
+header{grid-column:1/-1;display:flex;align-items:center;gap:16px;padding:0 24px;border-bottom:1px solid var(--rule);background:var(--paper)}
+header .name{font-weight:500}
+header .meta{color:var(--muted)}
+header .saved{margin-left:auto;color:var(--muted);display:flex;align-items:center;gap:8px}
+header .saved i{width:6px;height:6px;border-radius:50%;background:var(--ink);display:block}
+
+.canvas{position:relative;overflow:hidden;background-color:var(--paper);
+  background-image:radial-gradient(var(--dot) 1px,transparent 1.2px);background-size:28px 28px;background-position:14px 14px}
+.canvas svg.plan{position:absolute;left:50%;top:50%;transform:translate(-44%,-50%)}
+
+/* the rail: icon-only, one solid tool, the label lives outside */
+.rail{position:absolute;left:24px;top:50%;transform:translateY(-50%);width:80px;padding:var(--pad-rail);
+  background:var(--sheet);border:1px solid #8A877F;border-radius:var(--r-rail);display:flex;flex-direction:column;align-items:center;gap:2px;
+  box-shadow:0 1px 0 rgba(21,21,21,.04),0 12px 32px -12px rgba(60,56,48,.28)}
+.units{position:relative;display:flex;flex-direction:column;width:68px;padding:4px;border-radius:34px;background:#EEEDE8;margin-bottom:4px}
+.units button{position:relative;z-index:1;height:44px;border:0;background:none;border-radius:30px;font:500 13px/1 Martian,monospace;font-stretch:87.5%;color:var(--muted);cursor:pointer}
+.units button[aria-checked=true]{color:var(--ink)}
+.units .knob{position:absolute;left:4px;right:4px;top:4px;height:44px;border-radius:30px;background:var(--sheet);box-shadow:0 1px 2px rgba(60,56,48,.18),0 0 0 1px #8A877F inset;transition:transform var(--dur) var(--ease)}
+.units[data-u=ft] .knob{transform:translateY(44px)}
+.rail hr{width:44px;border:0;border-top:1px solid var(--rule);margin:6px 0}
+.tools{position:relative;display:flex;flex-direction:column;gap:2px}
+.tool{position:relative;width:68px;height:68px;border:0;border-radius:34px;background:none;color:var(--ink);display:grid;place-items:center;cursor:pointer;z-index:1}
+.tool svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tool[aria-checked=true]{color:#fff}
+.tool:not([aria-checked=true]):hover,.tool:not([aria-checked=true]).hint{background:#EEEDE8}
+.tool:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}
+.sel{position:absolute;left:0;top:0;width:68px;height:68px;border-radius:34px;background:var(--ink);transition:transform var(--dur) var(--ease);z-index:0}
+.tip{position:absolute;left:84px;top:50%;translate:0 -50%;white-space:nowrap;display:flex;align-items:center;gap:10px;
+  padding:9px 14px 9px 16px;border-radius:22px;background:var(--sheet);border:1px solid #8A877F;color:var(--ink);font-size:15px;
+  opacity:0;transform:translateX(-4px);transition:opacity .12s var(--ease-out),transform .12s var(--ease-out);pointer-events:none;
+  box-shadow:0 8px 24px -10px rgba(60,56,48,.3)}
+.tip kbd{font:500 12px/1 Martian,monospace;font-stretch:87.5%;padding:4px 6px;border-radius:6px;background:#EEEDE8;color:var(--muted)}
+.tool:hover .tip,.tool:focus-visible .tip,.tool.hint .tip{opacity:1;transform:none}
+.tools.quiet .tip{opacity:0!important}
+
+/* live readout on the canvas */
+.readout{position:absolute;translate:-50% -50%;padding:6px 10px;border-radius:14px;background:var(--chalk);color:#fff}
+
+aside{border-left:1px solid var(--rule);background:var(--sheet);display:flex;flex-direction:column;padding:28px 28px 24px}
+.label{color:var(--muted)}
+.total{display:flex;align-items:baseline;gap:10px;margin:10px 0 4px}
+.total b{font-weight:400;font-size:88px;line-height:.9;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.total span{font-size:15px}
+.lede{margin:12px 0 22px;max-width:34ch;text-wrap:pretty}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:400;color:var(--muted);padding:0 0 8px}
+th:last-child,td:last-child{text-align:right}
+td{padding:9px 0;border-top:1px solid var(--rule)}
+td.dim{color:var(--muted)}
+tr.out td{color:var(--muted)}
+tr.now td{color:var(--chalk)}
+.empty{margin-top:16px;border:1px dashed #8A877F;border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;color:var(--muted)}
+.empty button{border:0;background:none;color:var(--ink);font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0}
+.act{margin-top:auto;display:flex;gap:8px;padding-top:20px}
+.act button{height:56px;border-radius:28px;font:500 15px/1 Host,sans-serif;cursor:pointer}
+.primary{flex:1;background:var(--ink);color:#fff;border:0}
+.secondary{width:120px;background:var(--sheet);color:var(--ink);border:1px solid #8A877F}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:900px){
+  .app{grid-template-columns:1fr;grid-template-rows:56px minmax(380px,52vh) auto;height:auto;min-height:0}
+  aside{border-left:0;border-top:1px solid var(--rule)}
+  .rail{left:50%;top:auto;bottom:12px;transform:translateX(-50%);flex-direction:row;width:auto;padding:var(--pad-rail)}
+  .units{flex-direction:row;width:auto;margin:0 4px 0 0}.units button{width:44px}.units .knob{right:auto;width:44px;bottom:4px;height:auto}
+  .units[data-u=ft] .knob{transform:translateX(44px)}
+  .rail hr{width:0;height:40px;border-top:0;border-left:1px solid var(--rule);margin:0 4px}
+  .tools{flex-direction:row}.tool,.sel{width:52px;height:52px}
+  .tip{left:50%;top:auto;bottom:62px;translate:-50% 0}
+  .act{position:sticky;bottom:0;background:var(--sheet);padding:12px 0 16px;margin:0}
+}
+@media (max-width:480px){header .meta{display:none}.units button{width:36px}.units .knob{width:36px}.units[data-u=ft] .knob{transform:translateX(36px)}.tool,.sel{width:44px;height:44px}.tool svg{width:22px;height:22px}}
+@media (max-width:420px){.units{padding:0;background:none}.units .knob{display:none}.units button[aria-checked=false]{display:none}.units button{width:42px;height:42px;border:1px solid #8A877F;color:var(--ink)}.rail hr{display:none}.tool,.sel{width:44px;height:44px}.tools{gap:1px}}
+@media (max-width:360px){.tool,.sel{width:40px;height:40px}.units button{width:40px;height:40px}}
+@media (hover:none){.tip{display:none}}
+</style></head>
+<body>
+<div class="app">
+  <header>
+    <span class="name">Kilimani 2-bed</span><span class="meta mono">Sample flat · 1:100</span>
+    <span class="saved mono"><i aria-hidden="true"></i>Saved</span>
+  </header>
+
+  <main class="canvas" aria-label="Floor plan">
+    <nav class="rail" aria-label="Drawing tools">
+      <div class="units" role="radiogroup" aria-label="Units" data-u="m">
+        <span class="knob" aria-hidden="true"></span>
+        <button role="radio" aria-checked="true" data-u="m">m</button>
+        <button role="radio" aria-checked="false" data-u="ft">ft</button>
+      </div>
+      <hr>
+      <div class="tools" role="radiogroup" aria-label="Tool">
+        <span class="sel" aria-hidden="true"></span>
+      </div>
+    </nav>
+    <svg class="plan" id="plan" role="img" aria-labelledby="plantitle"><title id="plantitle">Plan of a two-bedroom flat, seven rooms and a balcony</title></svg>
+    <div class="readout mono" id="readout" aria-hidden="true">5.40 m</div>
+  </main>
+
+  <aside aria-label="Measurements">
+    <div class="label">Floor area, inside</div>
+    <div class="total"><b id="total">77.4</b><span id="unit">m²</span></div>
+    <p class="lede" id="lede">Plus a 5.0 m² balcony, kept out of the total.</p>
+    <table>
+      <thead><tr><th>Room</th><th class="mono">Size</th><th>Area</th></tr></thead>
+      <tbody id="rooms"></tbody>
+    </table>
+    <div class="empty"><span>Ceiling height</span><button type="button">Measure</button></div>
+    <div class="act">
+      <button class="primary" type="button">Share plan</button>
+      <button class="secondary" type="button">PDF</button>
+    </div>
+    <p class="sr" aria-live="polite" id="live"></p>
+  </aside>
+</div>
+<script>
+const S=56; // px per metre at 1:100 on screen
+const rooms=[ // x,y,w,h in metres, measured to the inside face of walls
+ {n:'Living',x:0,y:0,w:5.4,h:4.8},
+ {n:'Kitchen',x:5.4,y:0,w:3.2,h:3.0},
+ {n:'Entry',x:5.4,y:3.0,w:3.2,h:1.8},
+ {n:'Bedroom 1',x:0,y:4.8,w:3.6,h:4.2},
+ {n:'Bath',x:3.6,y:4.8,w:1.8,h:2.4},
+ {n:'En-suite',x:3.6,y:7.2,w:1.8,h:1.8},
+ {n:'Bedroom 2',x:5.4,y:4.8,w:3.2,h:4.2},
+];
+const balcony={n:'Balcony',x:0.6,y:-1.2,w:4.2,h:1.2,out:true};
+const tools=[
+ ['select','Select','V','<path d="M5 3l14 8-6 1.5L10 19z"/>'],
+ ['wall','Draw a wall','W','<path d="M4 20V8h16v12"/><path d="M4 14h16M10 8v6M14 14v6"/>'],
+ ['door','Add a door','D','<path d="M5 20h14"/><path d="M7 20V5h8v15"/><path d="M15 5a10 10 0 0 1-8 15" stroke-dasharray="2 2.5"/>'],
+ ['measure','Measure','M','<path d="M3 16l13-13 5 5-13 13z"/><path d="M7 12l2 2M10 9l2 2M13 6l2 2"/>'],
+ ['room','Name a room','R','<path d="M4 6h16M4 12h10M4 18h7"/>'],
+ ['photo','Pin a photo','P','<path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>'],
+];
+let unit='m', tool='measure';
+const f=(m)=>unit==='m'?m.toFixed(2):(m*3.28084).toFixed(1);
+const fa=(a)=>unit==='m'?a.toFixed(1):(a*10.7639).toFixed(0);
+const U=()=>unit==='m'?'m':'ft', UA=()=>unit==='m'?'m²':'ft²';
+
+// rail
+const tg=document.querySelector('.tools');
+tools.forEach(([id,label,key,path],i)=>{
+  const b=document.createElement('button');
+  b.className='tool';b.setAttribute('role','radio');b.dataset.t=id;b.setAttribute('aria-label',label);
+  b.setAttribute('aria-keyshortcuts',key);
+  b.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${path}</svg><span class="tip" aria-hidden="true">${label}<kbd>${key}</kbd></span>`;
+  b.onclick=()=>setTool(id,true);
+  tg.appendChild(b);
+});
+function setTool(id,announce){
+  tool=id;const btns=[...tg.querySelectorAll('.tool')];
+  btns.forEach((b,i)=>{const on=b.dataset.t===id;b.setAttribute('aria-checked',on);b.tabIndex=on?0:-1;
+    if(on){const row=getComputedStyle(tg).flexDirection==='row';tg.querySelector('.sel').style.transform=row?`translateX(${b.offsetLeft}px)`:`translateY(${b.offsetTop}px)`}});
+  if(announce)document.getElementById('live').textContent=tools.find(t=>t[0]===id)[1]+' tool';
+}
+tg.addEventListener('focusin',()=>tg.classList.remove('quiet'));tg.addEventListener('pointerover',()=>tg.classList.remove('quiet'));
+tg.addEventListener('keydown',e=>{
+  const btns=[...tg.querySelectorAll('.tool')];let i=btns.findIndex(b=>b.dataset.t===tool);
+  if(e.key==='ArrowDown'||e.key==='ArrowRight'){i=(i+1)%btns.length}else if(e.key==='ArrowUp'||e.key==='ArrowLeft'){i=(i-1+btns.length)%btns.length}else return;
+  e.preventDefault();setTool(btns[i].dataset.t,true);btns[i].focus();
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){tg.classList.add('quiet');return}
+  if(e.target.closest('input,textarea')||e.metaKey||e.ctrlKey)return;
+  const t=tools.find(t=>t[2]===e.key.toUpperCase());if(t)setTool(t[0],true);
+});
+document.querySelectorAll('.units button').forEach(b=>b.onclick=()=>{unit=(b.dataset.u===unit&&innerWidth<=420)?(unit==='m'?'ft':'m'):b.dataset.u;render();
+  document.getElementById('live').textContent='Units: '+(unit==='m'?'metres':'feet')});
+
+// plan + list
+const svg=document.getElementById('plan');
+function render(){
+  const pad=56, W=8.6*S+pad*2, H=(9.0+1.2)*S+pad*2, ox=pad, oy=pad+1.2*S;
+  const cv=svg.parentElement, narrow=innerWidth<=900, sc=Math.min(1,(cv.clientWidth-(narrow?16:200))/W,(cv.clientHeight-(narrow?96:24))/H);
+  svg.style.transform=narrow?`translate(-50%,calc(-50% - 40px)) scale(${sc})`:`translate(-44%,-50%) scale(${sc})`;
+  svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const X=m=>ox+m*S, Y=m=>oy+m*S;
+  let g='<title id="plantitle">Plan of a two-bedroom flat, seven rooms and a balcony</title>';
+  // balcony: thin, outside
+  g+=`<rect x="${X(balcony.x)}" y="${Y(balcony.y)}" width="${balcony.w*S}" height="${balcony.h*S}" fill="none" stroke="#5E5D59" stroke-width="1.5"/>`;
+  g+=`<text x="${X(balcony.x+balcony.w/2)}" y="${Y(-0.55)}" text-anchor="middle" font-family="Host" font-size="13" fill="#5E5D59">Balcony</text>`;
+  // floor
+  g+=`<rect x="${X(0)}" y="${Y(0)}" width="${8.6*S}" height="${9*S}" fill="#FFFFFF"/>`;
+  // inner walls
+  rooms.forEach(r=>{g+=`<rect x="${X(r.x)}" y="${Y(r.y)}" width="${r.w*S}" height="${r.h*S}" fill="none" stroke="#151515" stroke-width="3"/>`});
+  // outer wall
+  g+=`<rect x="${X(0)-3}" y="${Y(0)-3}" width="${8.6*S+6}" height="${9*S+6}" fill="none" stroke="#151515" stroke-width="6"/>`;
+  // door gaps + swings (white gaps over walls)
+  const doors=[[5.4,3.6,'v',.8,-1],[1.2,4.8,'h',.8],[4.0,4.8,'h',.7],[7.6,4.8,'h',.8],[3.6,7.9,'v',.7,-1],[8.6,3.2,'v',.9,-1],[1.6,0,'h',1.6]];
+  const openings=[[6.0,3.0,'h',1.2]];
+  openings.forEach(([x,y,o,w])=>{g+=`<line x1="${X(x)}" y1="${Y(y)}" x2="${X(x+w)}" y2="${Y(y)}" stroke="#fff" stroke-width="8"/>`});
+  doors.forEach(([x,y,o,w,dir=1])=>{
+    if(o==='h'){g+=`<line x1="${X(x)}" y1="${Y(y)}" x2="${X(x+w)}" y2="${Y(y)}" stroke="#fff" stroke-width="8"/>`;
+      if(y!==0)g+=`<path d="M${X(x)} ${Y(y)} v${-w*S} A${w*S} ${w*S} 0 0 1 ${X(x+w)} ${Y(y)}" fill="none" stroke="#8A877F" stroke-width="1"/>`;
+      else g+=`<line x1="${X(x)}" y1="${Y(y)}" x2="${X(x+w)}" y2="${Y(y)}" stroke="#151515" stroke-width="1.5"/>`;}
+    else{g+=`<line x1="${X(x)}" y1="${Y(y)}" x2="${X(x)}" y2="${Y(y+w)}" stroke="#fff" stroke-width="${x===8.6?14:8}"/>`;
+      g+=`<path d="M${X(x)} ${Y(y)} h${dir*w*S} A${w*S} ${w*S} 0 0 ${dir>0?1:0} ${X(x)} ${Y(y+w)}" fill="none" stroke="#8A877F" stroke-width="1"/>`;}
+  });
+  // room labels
+  rooms.forEach(r=>{const cx=X(r.x+r.w/2), cy=Y(r.y+r.h/2), a=r.w*r.h;
+    g+=`<text x="${cx}" y="${cy-4}" text-anchor="middle" font-family="Host" font-size="${r.w<2?12:14}" fill="#151515">${r.n}</text>`;
+    g+=`<text x="${cx}" y="${cy+14}" text-anchor="middle" font-family="Martian" font-stretch="87.5%" font-size="12" fill="#5E5D59">${fa(a)} ${UA()}</text>`});
+  // outside dimension lines (muted)
+  const dimT=Y(-1.2)-22, dimL=X(0)-28;
+  g+=`<line x1="${X(0)}" y1="${dimT}" x2="${X(8.6)}" y2="${dimT}" stroke="#8A877F"/><line x1="${X(0)}" y1="${dimT-5}" x2="${X(0)}" y2="${dimT+5}" stroke="#8A877F"/><line x1="${X(8.6)}" y1="${dimT-5}" x2="${X(8.6)}" y2="${dimT+5}" stroke="#8A877F"/>`;
+  g+=`<text x="${X(4.3)}" y="${dimT-8}" text-anchor="middle" font-family="Martian" font-stretch="87.5%" font-size="12" fill="#5E5D59">${f(8.6)} ${U()}</text>`;
+  g+=`<line x1="${dimL}" y1="${Y(0)}" x2="${dimL}" y2="${Y(9)}" stroke="#8A877F"/><line x1="${dimL-5}" y1="${Y(0)}" x2="${dimL+5}" y2="${Y(0)}" stroke="#8A877F"/><line x1="${dimL-5}" y1="${Y(9)}" x2="${dimL+5}" y2="${Y(9)}" stroke="#8A877F"/>`;
+  g+=`<text transform="translate(${dimL-8} ${Y(4.5)}) rotate(-90)" text-anchor="middle" font-family="Martian" font-stretch="87.5%" font-size="12" fill="#5E5D59">${f(9.0)} ${U()}</text>`;
+  // the live measurement, in chalk blue: living room width
+  const my=Y(1.2);
+  g+=`<line x1="${X(0)+2}" y1="${my}" x2="${X(5.4)-2}" y2="${my}" stroke="#1D4FBF" stroke-width="2"/>`;
+  g+=`<line x1="${X(0)+2}" y1="${my-8}" x2="${X(0)+2}" y2="${my+8}" stroke="#1D4FBF" stroke-width="2"/><line x1="${X(5.4)-2}" y1="${my-8}" x2="${X(5.4)-2}" y2="${my+8}" stroke="#1D4FBF" stroke-width="2"/>`;
+  g+=`<circle cx="${X(5.4)-2}" cy="${my}" r="5" fill="#fff" stroke="#1D4FBF" stroke-width="2"/>`;
+  svg.innerHTML=g;
+  // readout pinned beside the end point
+  const rect=svg.getBoundingClientRect(), cr=svg.parentElement.getBoundingClientRect(), k=rect.width/W;
+  const ro=document.getElementById('readout');ro.textContent=`${f(5.4)} ${U()}`;
+  ro.style.left=(rect.left-cr.left+X(2.7)*k)+'px';ro.style.top=(rect.top-cr.top+my*k)+'px';
+  // list + total
+  const tot=rooms.reduce((s,r)=>s+r.w*r.h,0);
+  document.getElementById('total').textContent=fa(tot);
+  document.getElementById('unit').textContent=UA();
+  document.getElementById('lede').textContent=`Plus a ${fa(balcony.w*balcony.h)} ${UA()} balcony, kept out of the total.`;
+  document.getElementById('rooms').innerHTML=[...rooms,balcony].map(r=>
+    `<tr class="${r.out?'out':''}${r.n==='Living'?' now':''}"><td>${r.n}</td><td class="dim mono">${f(r.w)} × ${f(r.h)}</td><td class="mono">${fa(r.w*r.h)}</td></tr>`).join('');
+  document.querySelectorAll('.units button').forEach(b=>b.setAttribute('aria-checked',b.dataset.u===unit));
+  document.querySelector('.units').dataset.u=unit;
+}
+document.fonts.ready.then(()=>{render();setTool(tool)});
+addEventListener('resize',()=>{render();setTool(tool)});
+if(location.hash==='#hint'){setTimeout(()=>document.querySelector('[data-t=room]').classList.add('hint'),50)}
+</script>
+</body></html>

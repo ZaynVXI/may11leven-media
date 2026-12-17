@@ -1,1 +1,4 @@
 concepts/ata3/render.log
+concepts/**/frames_*/
+__pycache__/
+posts/**/reel/frames/

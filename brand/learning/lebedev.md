@@ -98,3 +98,6 @@ Applied in Field study 01 v2 (`concepts/field-study-01/v1–v8.jpg`).
 - **Series:** "Second Thoughts". The doubts a business owner has before hiring a studio, each answered in one line. One service per issue (No. 01 Websites, then Branding, Apps, 3D, Automation, AI agents, Content).
 - **Form:** our own system, not a card on a grid. A full-bleed field, a hairline header with ■ markers, the 26% label column, Instrument Serif for the doubt and Inter Tight for the answer. Cover on Infrared, inside on Ink. No dates.
 - **Last slide** is the only selling slide: the service and "Comment 11".
+
+## Sixth study: Le-mma Studio launch and his own site's Site of the Day
+Full notes in style.md ("Artemii Lebedev: Le-mma Studio"); frames in `brand/refs/lebedev-lemma/`. His portfolio won Awwwards Site of the Day on 22 Nov 2026 (7.27; Webflow and GSAP). New rules from him: set the name as a definition on the first screen; mark the active item in a list with one small square and change nothing else; keep the city and its live time in the header.

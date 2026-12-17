@@ -42,3 +42,35 @@ Zayn pointed out PXDX's hands are completely black. Hero rule: the hand is a sil
 Whenever a skill or learning note is updated, go back over every piece not yet released (scheduled posts, drafts, concepts) and apply the upgrade where it fits. If a scheduled post changes, re-upload with commit-pinned URLs and edit the Buffer post before its slot. Log what changed in this file.
 - 19 Nov, after the PXDX bar: Term deposit loop, Term hero and After hours pay loop moved from ease-in-out to a damped spring (zeta .65, omega 8, about 7% overshoot, settled by the end of each move). In the Term deposit loop the landing KES 750 now nudges the card 10px and it springs back. After hours: the "Check your phone" and "Booked" layers start earlier so the springier box is never shown empty. Loops still close on frame 0. Gotcha: spring values above 1 broke CSS blur (negative radius is ignored, so the old blur stuck); clamp anything that can't go past 1.
 - 19 Nov, same pass: stories f5/f6 and both LinkedIn documents checked against the ui-details checklist; nothing fell short, so no changes. Term s2 already carries a visual (fanned cards), so the "at most one pure-text slide" rule holds; left as is. Buffer: After hours IG and Term IG now point at the spring versions (commit bcfecd1); schedules unchanged.
+
+## Add to the skill: one component, numbered states (PXDX player, 19 Nov)
+For a component study, build a hero state plus a strip of 3 to 5 numbered tiles; each tile changes exactly one thing, and each tile is a real state of the flow (idle, working, done, stopped). State changes cross-dissolve through a dimmed glyph in about 0.5 s; nothing else on the frame moves at the same time. Put the practice count in the caption.
+
+### Upgrade log: Term v3 (before release)
+- Founder: v2 "too generic". The cause was a borrowed fintech pattern (gradient cards, donut, pills) instead of the product's own world.
+- Fix: one world (the exercise book), with primitives from it (name tape, register, red-pen tick, rubber stamp), one signature move (the tick written with a pen-like ease: down-stroke, a beat, long up-stroke) and a "what if" slide for failure modes.
+- Rule: before any product post, name its world and three primitives, and write the "what if it goes wrong" answers. No glossy gradient cards unless the product's world calls for them.
+
+### Rule (24 Nov): every post gets a real reel, usually 20–40 seconds
+This works with the 19 Nov correction above: length still follows the content, so a case study can run to 60 s. Zayn's point is that a 6–8 s loop is a slide, not a reel. Every product or service post gets a real reel, normally 20–40 s: a hook in the first 2 s, a story, the "what if" moment, a payoff that loops. Cut on rhythm with real pages, over B-roll from the client's world (see lebedev-nova.md, motto-maisa.md).
+
+## Add to the skill: values swap inside a sentence (PXDX widgets)
+- When a reading changes, only the lit value moves: the old value fades out in the first 40% of the duration and rises 16 px; the new one starts at 35% and settles from 16 px below. One ease (cubic-bezier(.22,1,.36,1)), 600 ms, never a full crossfade where two numbers sit on top of each other.
+- Change one thing at a time, 0.4 s apart (number, then the sentence value, then the advice line), and loop by playing the same order back, so the seam is invisible. Built in brand/code/practice/mita-widgets/after.html (render(t) is deterministic, captured with capture.py).
+
+## Add to the skill: the agent is drawn as what it knows (PXDX SAMUR.AI)
+- Any AI agent or automation piece (services 05 and 06) gets one canvas frame before any chat frame. Sources sit in a left lane, the agent sits in the middle, and the people it hands to sit in a right lane. Wires are orthogonal on the grid, solid, 1 px. Dashed is never used for a live link.
+- Every source card carries three things: type, name, and "answers: ..." in one line, plus when it last synced. A "never answers" card is solid, in the one warm colour, and its wire ends at a named person with their hours.
+- No bare training percentage. The score is a count over a test set (answered / handed over / made up). In motion, the test run is the reel: each question lights the source it was answered from (0.24 s, cubic-bezier(.22,1,.36,1)), and hand-offs travel the warm wire to the person. Reduced motion shows the final state.
+
+## Add to the skill: the object turns to answer, never on a loop (PXDX VR Interface)
+- A 3D product on a page or in a post never spins on its own. It turns only when a question or option is picked, by the shortest path, and stops square-on to the face that answers, with a fixed rest tilt (about -22 degrees) so one side shows depth. Tokens: --turn 0.9s cubic-bezier(.16,1,.3,1) for the object, --dur 0.24s for the UI around it. Reduced motion: no turn, the face simply changes.
+- The answer is printed on the object (pack, label, plate) and also exists as text in the page, announced through a polite live region. Shade each face from one fixed key light (darkness from the cosine of the face's angle), so the light stays put while the object turns.
+- In a reel: one take, the questions tapped in order, four turns in about 6 s, no cuts.
+
+## Add to the skill: the next decision is the hero, the day is a ruled list under it (PXDX McStar's)
+- For any work or booking app (staff shift, deliveries, classes, check-ins), the top third holds the one next thing as a big numeral plus one sentence saying why now ("The guest left at 10:40. The next guest arrives at 2 pm"). Under it, the day as a ruled timetable: icon or state dot, item, place in the muted strength, time range right-aligned in tabular figures. Done rows go to the muted strength; the current row is the only raised one.
+- Motion: pressing the action changes the state colour behind the hero (--dur 0.6s, --ease cubic-bezier(.22,1,.36,1)), the sentence leaves and returns with an 8 px rise, and the row's dot takes the same colour. Reduced motion: colour and text change instantly. In a reel: one take, three presses (start, ready, next), about 6 s.
+
+## Add to the skill: the slot inside the sentence changes, the words hold still (PXDX HUSH)
+In any list where each row is a sentence (programme, collection, rooms, plans), put the answer inside the line as a slot at cap height (time, price, seats, a swatch), attach the arrow to it, and animate only the slot: on hover or when the data updates, the slot's contents swap (fade 0.12 s, 4 px rise) while the words never move. Reel cut: hold the list still and let the slots tick over one by one. Applied in Inanga Room.

@@ -1,0 +1,1 @@
+WARN: f2.jpg: check spelling ['doesnt']

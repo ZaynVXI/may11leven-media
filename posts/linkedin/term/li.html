@@ -1,0 +1,122 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
+@font-face{font-family:G;font-weight:100 900;src:url(../../../brand/fonts/library/geist/Geist[wght].ttf)}
+@font-face{font-family:PM;src:url(../../../brand/fonts/PlexMono.ttf)}
+@font-face{font-family:PMM;src:url(../../../brand/fonts/PlexMonoMed.ttf)}
+/* Term v3: one world, the exercise book. Paper, blue rules, red margin, red-pen ticks, sewn name tapes. */
+:root{--paper:#F3EFE4;--ink:#1C1A17;--ink2:#67615A;--rule:rgba(52,78,120,.12);--pen:#C23A2B;--maroon:#7A2232;--maroon2:#93303F;--green:#1E5438;--green2:#2B6A49;--thread:#F2DDA9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#777;font-family:G;color:var(--ink);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background-color:var(--paper);
+  background-image:repeating-linear-gradient(transparent 0 53px,var(--rule) 53px 54px);background-position:0 20px}
+.s::before{content:"";position:absolute;top:0;bottom:0;left:96px;width:2px;background:rgba(196,58,43,.32)}
+.lab{position:absolute;font:400 20px/1 PM;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.tl{top:62px;left:132px}.tr{top:62px;right:72px}.bl{bottom:58px;left:132px}.br{bottom:58px;right:72px}
+h2{position:absolute;left:132px;font:500 96px/1 G;letter-spacing:-.045em}
+.sub{position:absolute;left:132px;font:400 32px/1.35 G;color:#4A453E;letter-spacing:-.01em}
+.tape{position:relative;height:72px;border-radius:5px;display:flex;align-items:center;padding:0 26px;gap:18px;font:500 22px PMM;letter-spacing:.16em;text-transform:uppercase;color:var(--thread);box-shadow:0 2px 0 rgba(0,0,0,.12),0 14px 30px rgba(28,26,23,.14)}
+.tape::before{content:"";position:absolute;inset:0;border-radius:5px;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 4px),repeating-linear-gradient(0deg,rgba(0,0,0,.09) 0 1px,transparent 1px 4px)}
+.tape::after{content:"";position:absolute;inset:7px;border:1.5px dashed rgba(242,221,169,.55);border-radius:3px}
+.tape span{position:relative}.tape .x{margin-left:auto;opacity:.75}
+.m{background:linear-gradient(180deg,var(--maroon2),var(--maroon))}.g{background:linear-gradient(180deg,var(--green2),var(--green))}
+.grid{display:grid;border-top:2px solid rgba(28,26,23,.3);border-left:2px solid rgba(28,26,23,.3)}
+.grid i{position:relative;display:block;border-right:2px solid rgba(28,26,23,.3);border-bottom:2px solid rgba(28,26,23,.3)}
+.grid svg{position:absolute;left:50%;top:50%;overflow:visible}
+.grid path{fill:none;stroke:var(--pen);stroke-linecap:round;stroke-linejoin:round}
+.note{position:absolute;font:500 22px/1.3 G;color:var(--pen)}
+.note b{font-weight:600}
+.ln{position:absolute;height:2px;background:var(--pen);transform-origin:0 50%}
+.dot{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--pen);margin:-6px 0 0 -6px}
+.row{display:grid;grid-template-columns:330px 1fr;align-items:start;padding:30px 0;border-bottom:2px solid rgba(28,26,23,.18);font:400 30px/1.3 G}
+.row .k{font:500 30px/1.3 G}
+.stamp{position:absolute;border:4px solid currentColor;border-radius:12px;padding:14px 24px 12px;font:500 30px PMM;letter-spacing:.18em;text-transform:uppercase}
+.stamp::after{content:"";position:absolute;inset:5px;border:2px solid currentColor;opacity:.5;border-radius:8px}
+.ink{filter:url(#rough)}
+
+.card{position:absolute;left:132px;right:72px;background:#FBF9F3;border-radius:36px;padding-top:0 !important;box-shadow:0 2px 0 rgba(28,26,23,.06),0 30px 70px rgba(28,26,23,.16);padding:44px 48px;overflow:hidden}
+.card .top{display:flex;align-items:center;gap:16px;font:400 18px PM;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--maroon);display:flex;align-items:center;justify-content:center}
+.card h3{margin-top:30px;font:600 42px/1.12 G;letter-spacing:-.03em}
+.card p{margin-top:16px;font:400 28px/1.38 G;color:#4A453E}
+.kv{margin-top:30px;border-top:2px solid rgba(28,26,23,.12)}
+.kv div{display:flex;justify-content:space-between;align-items:center;height:64px;border-bottom:2px solid rgba(28,26,23,.12);font:500 26px G}
+.kv span:first-child{font:400 18px PM;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.btns{margin-top:34px;display:flex;gap:14px}
+.btn{flex:1;height:84px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:600 26px G;border:2px solid var(--ink)}
+.btn.p{background:var(--ink);color:var(--paper)}
+.rule{position:absolute;left:132px;right:72px;bottom:118px;font:500 32px/1.3 G;letter-spacing:-.01em;display:flex;gap:22px;align-items:flex-start}
+.rule svg{flex:none;margin-top:2px}
+.src{position:absolute;left:132px;bottom:58px;font:400 17px/1.4 PM;letter-spacing:.04em;color:var(--ink2)}
+.fact{display:grid;grid-template-columns:1fr;padding:30px 0;border-bottom:2px solid rgba(28,26,23,.18)}
+.fact b{font:500 34px/1.25 G;letter-spacing:-.015em}
+.fact small{margin-top:10px;font:400 17px PM;letter-spacing:.05em;text-transform:uppercase;color:var(--ink2)}
+.maroon{color:var(--thread)}
+.maroon::before{display:none}
+.q{display:grid;grid-template-columns:70px 1fr;padding:24px 0;border-bottom:2px solid rgba(28,26,23,.18);font:500 31px/1.3 G}
+.q span{font:400 22px PM;color:var(--pen);padding-top:6px}
+
+.s.blur{background:#2B1A1C url(knit_blur.jpg) center/cover !important;color:#F3EDE4}
+.s.blur::before{display:none}
+.s.blur h2{color:#F5EFE6}.s.blur .lab{color:rgba(245,239,230,.62)}
+.s.blur .rule,.s.blur .q,.s.blur .fact b{color:#F5EFE6}
+.s.blur .sub{color:rgba(245,239,230,.78)}
+.s.blur .fact small,.s.blur .src{color:rgba(245,239,230,.55)}
+.s.blur .fact,.s.blur .q{border-color:rgba(245,239,230,.16)}
+.s.blur .rule path{stroke:#E2574A}
+.s.blur .card,.s.blur .card h3,.s.blur .kv div{color:#1C1A17}.s.blur .card .btn{color:#1C1A17}.s.blur .card .btn.p{color:#F3EFE4}
+.card .tape{height:64px !important;font-size:18px !important;background:#F1ECE4 !important;color:#7A2232 !important;box-shadow:none;border-bottom:1px solid rgba(28,26,23,.08)}
+.card .tape::before,.card .tape::after{display:none}
+.card .tape span:first-child::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#7A2232;margin-right:14px;vertical-align:1px}
+</style></head><body><section class="s maroon" id="p1" style="background:#3E0F18 url(../../../concepts/term/img/knit_maroon.jpg) center/cover">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,8,15,.42),rgba(40,8,15,0) 45%,rgba(40,8,15,.55))"></div>
+<div class="lab tl" style="color:rgba(242,221,169,.8)">Concept · Term</div><div class="lab tr" style="color:rgba(242,221,169,.8)">01 / 08</div>
+<h2 style="top:170px;color:#F7EBD0;font-size:118px;width:900px">Built for the bad day.</h2>
+<div class="sub" style="top:470px;width:780px;color:rgba(247,235,208,.86)">Four things that go wrong in school-fee season, and what Term does.</div>
+<div style="position:absolute;left:132px;right:72px;bottom:190px"><div class="tape m" style="height:96px;font-size:28px"><span>Form 2</span><span>·</span><span>Hill School</span><span class="x">Locked</span></div></div>
+<div class="lab bl" style="color:rgba(242,221,169,.8)">May11Leven Labs</div><div class="lab br" style="color:rgba(242,221,169,.8)">Concept work</div></section><section class="s blur" id="p2" style=""><div class="lab tl">Reopening week</div><div class="lab tr">02 / 08</div><h2 style="top:200px;width:880px">Fee season is fraud season.</h2>
+<div style="position:absolute;left:132px;right:72px;top:470px;border-top:2px solid rgba(28,26,23,.18)">
+<div class="fact"><b>A message says the school changed its number.</b><small>K24 Digital · The Kenya Times</small></div>
+<div class="fact"><b>Scammers know the admission number and the balance.</b><small>The Standard</small></div>
+<div class="fact"><b>KES 810 million lost through mobile banking in 2024.</b><small>Central Bank of Kenya, via The Standard</small></div>
+<div class="fact"><b>M-Pesa went down in the January 2024 back-to-school rush.</b><small>The Standard</small></div></div>
+<div class="lab bl">Sources named · concept work</div></section><section class="s blur" id="p3" style=""><div class="lab tl">01 · A new number</div><div class="lab tr">03 / 08</div><h2 style="top:170px;font-size:84px;width:900px">“The school changed its number.”</h2>
+<div class="card" style="top:385px"><div class="tape m" style="margin:0 -48px;height:104px;border-radius:0;padding:0 48px;font-size:24px"><span>Form 2</span><span>·</span><span>Hill School</span></div><div class="top" style="margin-top:34px">Term · Hill School</div>
+<h3>This number isn't the school's. We haven't paid it.</h3>
+<p>Paybill 880 214 isn't on Hill School's bank letter.</p>
+<div class="kv"><div><span>Checked paybill</span><span>247 247</span></div><div><span>Your savings</span><span>KES 22,300 · still locked</span></div></div>
+<div class="btns"><div class="btn p">Call the school</div><div class="btn">Report it</div></div></div>
+<div class="rule"><svg width="40" height="40" viewBox="0 0 20 20"><path d="M4 10.5 C5.5 12 7 13.5 8 15 C10 11 13 7 16.5 3.5" fill="none" stroke="#C23A2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pays only paybills checked against the school's bank letter.</span></div>
+<div class="src" style="bottom:52px">Paybill numbers are made up for this concept.</div></section><section class="s blur" id="p4" style=""><div class="lab tl">02 · M-Pesa is down</div><div class="lab tr">04 / 08</div><h2 style="top:170px;font-size:84px;width:900px">M-Pesa is down on reopening day.</h2>
+<div class="card" style="top:385px"><div class="tape m" style="margin:0 -48px;height:104px;border-radius:0;padding:0 48px;font-size:24px"><span>Form 2</span><span>·</span><span>Hill School</span><span class="x">Covered</span></div><div class="top" style="margin-top:34px">Term · Monday 8:14 AM</div>
+<h3>Hill School's fees are covered. The payment is waiting.</h3>
+<p>M-Pesa isn't answering. We'll try every 30 minutes and send the receipt.</p>
+<div class="kv"><div><span>To Hill School</span><span>KES 27,500</span></div><div><span>Next try</span><span>8:44 AM</span></div></div>
+<div class="btns"><div class="btn">Show the school this</div></div></div>
+<div class="rule"><svg width="40" height="40" viewBox="0 0 20 20"><path d="M4 10.5 C5.5 12 7 13.5 8 15 C10 11 13 7 16.5 3.5" fill="none" stroke="#C23A2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The money stays locked. It tries again and tells you.</span></div></section><section class="s blur" id="p5" style=""><div class="lab tl">03 · Fees go up</div><div class="lab tr">05 / 08</div><h2 style="top:170px;font-size:84px;width:900px">The school raises the fees.</h2>
+<div class="card" style="top:385px"><div class="tape m" style="margin:0 -48px;height:104px;border-radius:0;padding:0 48px;font-size:24px"><span>Form 2</span><span>·</span><span>Hill School</span></div><div class="top" style="margin-top:34px">Term · Hill School</div>
+<h3>Term 1 is now KES 29,000, up from 27,500.</h3>
+<p>To stay on track, save KES 900 each Friday instead of 750.</p>
+<div class="kv"><div><span>Fridays left</span><span>7</span></div><div><span>Short if unchanged</span><span>KES 1,050</span></div></div>
+<div class="btns"><div class="btn p">Save KES 900</div><div class="btn">Keep KES 750</div></div></div>
+<div class="rule"><svg width="40" height="40" viewBox="0 0 20 20"><path d="M4 10.5 C5.5 12 7 13.5 8 15 C10 11 13 7 16.5 3.5" fill="none" stroke="#C23A2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>It works out the new amount and asks first.</span></div></section><section class="s blur" id="p6" style=""><div class="lab tl">04 · An emergency</div><div class="lab tr">06 / 08</div><h2 style="top:170px;font-size:84px;width:900px">A real emergency.</h2>
+<div class="card" style="top:385px"><div class="tape m" style="margin:0 -48px;height:104px;border-radius:0;padding:0 48px;font-size:24px"><span>Form 2</span><span>·</span><span>Hill School</span><span class="x">Locked</span></div><div class="top" style="margin-top:34px">Term · Unlock request</div>
+<h3>Wanjiru asked to unlock KES 22,300.</h3>
+<p>It unlocks in 48 hours, only if both parents agree.</p>
+<div class="kv"><div><span>Wanjiru</span><span>Agreed</span></div><div><span>Otieno</span><span>Waiting</span></div><div><span>Unlocks</span><span>Wed 6:20 PM</span></div></div>
+<div class="btns"><div class="btn p">Agree</div><div class="btn">Not now</div></div></div>
+<div class="rule"><svg width="40" height="40" viewBox="0 0 20 20"><path d="M4 10.5 C5.5 12 7 13.5 8 15 C10 11 13 7 16.5 3.5" fill="none" stroke="#C23A2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Locked money leaves early only with two yeses and time.</span></div></section><section class="s blur" id="p7" style=""><div class="lab tl">The rule behind it</div><div class="lab tr">07 / 08</div><h2 style="top:170px;font-size:80px;width:900px">Checked places only. Ask before change.</h2>
+<div class="sub" style="top:390px;width:860px">Five questions for anyone building your money app:</div>
+<div style="position:absolute;left:132px;right:72px;top:500px;border-top:2px solid rgba(28,26,23,.18)">
+<div class="q"><span>01</span>Where can money go, and who checked it?</div>
+<div class="q"><span>02</span>What happens when the payment network is down?</div>
+<div class="q"><span>03</span>Who can change an amount, and are you asked?</div>
+<div class="q"><span>04</span>How does locked money leave early?</div>
+<div class="q"><span>05</span>Does it ever fail without telling you?</div></div>
+<div class="lab bl">May11Leven Labs</div></section><section class="s" id="p8" style="background:#3E0F18 url(../../../concepts/term/img/knit_maroon.jpg) center/cover;color:#F7EBD0">
+<div style="position:absolute;inset:0;background:rgba(40,8,15,.78)"></div>
+<div class="lab tl" style="color:rgba(242,221,169,.7)">Term · concept</div><div class="lab tr" style="color:rgba(242,221,169,.7)">08 / 08</div>
+<h2 style="top:300px;color:#F7EBD0">Money apps people trust.</h2>
+<div class="sub" style="top:540px;width:820px;color:rgba(247,235,208,.82)">We design the product, the brand, the site and the AI around it.</div>
+<div style="position:absolute;left:132px;right:72px;top:820px;padding-top:28px;border-top:1px solid rgba(242,221,169,.25);font:400 22px/1.6 PM;letter-spacing:.04em;color:rgba(242,221,169,.7)">BRAND · WEBSITES · APPS · PACKAGING AND 3D · AI AUTOMATION · AI AGENTS · CONTENT</div>
+<div style="position:absolute;left:132px;bottom:150px;font:500 32px G">Message us here or email hello@may11levenlabs.com</div>
+<img src="../../../brand/figma/may11leven-logo-white.svg" style="position:absolute;left:132px;bottom:58px;width:190px" alt="">
+<div class="lab br" style="color:rgba(242,221,169,.7)">may11levenlabs.com</div></section></body></html>

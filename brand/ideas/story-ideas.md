@@ -2,6 +2,10 @@
 
 Ideas from the evening study. Never scheduled from here; each needs Zayn's approval and a figure check at the original source.
 
+## Zanzibar: 1 in 6 hotel websites gone
+
+- **POSTED as a Story (2 frames, stories/posted/zanzibar-1-in-6).** Figure from our own reviewed study (research/zanzibar/FINDINGS.md): 18 of 107 listed websites gone or taken over. Service 02.
+
 ## Kenya is courting Gulf travellers
 
 - **Point:** Kenya wants 50,000 visitors a year from the Middle East and got 20,480 last financial year. A lodge whose booking page only speaks English is missing that guest.
@@ -11,6 +15,8 @@ Ideas from the evening study. Never scheduled from here; each needs Zayn's appro
 - **Look:** split the field: Bone on top carries every word, and a Lake accent field below shows two bars (20,480 and 50,000) at their true ratio, with a source line.
 
 ## Mauritius guests stay almost twelve nights
+
+- **POSTED as a Story (2 frames, stories/posted/mauritius-12-nights).** Figure checked at the original: Statistics Mauritius, Economic and Social Indicators No 1928, Tourism Q1 2026, Table 8: average stay 11.6 nights (11.7 in Q1 2025). Frames say "early 2026", not "now".
 
 - **Point:** Visitors to Mauritius now stay 11.6 nights on average, and more of them come to work, invest or live for a while, not only for a honeymoon resort. A guest who stays twelve nights needs more than a booking button: laundry, groceries, a desk and someone answering on WhatsApp.
 - **Source:** Statistics Mauritius, quoted by Bizcommunity (https://www.bizcommunity.com/article/mauritiuss-evolving-visitor-market-drives-aparthotel-demand-181806a, Oct 2026): 11.6 nights average stay for visitors departing in Q1 2026; record 1.436 million tourists in 2025. Jan–Oct 2026 arrivals 1,191,514, up 4% (Statistics Mauritius via AllAfrica, https://fr.allafrica.com/stories/202611130457.html). **Status: not yet checked at the original source.** Open the Statistics Mauritius release before making frames.

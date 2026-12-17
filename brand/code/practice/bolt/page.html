@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bolt: today's cloth widget (practice concept)</title>
+<style>
+@font-face{font-family:"Schibsted";src:url(schibsted.ttf) format("truetype");font-weight:400 900}
+:root{
+  --field:#DAD6D0; --mat:#E7E4DF; --hi:#F7F5F2; --lo:rgba(110,100,90,.34);
+  --ink:#22201D; --mute:#58534C; --edge:#7F7972;
+  --ease:cubic-bezier(.2,.8,.2,1); --dur:.24s; --rise:6px;
+  --r-out:44px; --pad:14px;
+}
+@media (prefers-reduced-motion:reduce){:root{--dur:0s;--rise:0px}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--field);color:var(--ink);font-family:"Schibsted",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;display:grid;place-items:center;padding:24px 16px}
+.raised{background:var(--mat);box-shadow:-8px -8px 18px var(--hi),10px 12px 24px var(--lo)}
+.sunk{background:#DFDBD5;box-shadow:inset 4px 4px 9px rgba(110,100,90,.30),inset -4px -4px 9px var(--hi)}
+.device{width:min(100%,440px);border-radius:var(--r-out);padding:var(--pad);display:grid;gap:var(--pad)}
+/* top plate */
+.plate{border-radius:calc(var(--r-out) - var(--pad));padding:22px 22px 14px}
+.row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.label{font-size:14px;color:var(--mute);letter-spacing:.01em}
+.yd{display:flex;align-items:baseline;gap:10px;margin:6px 0 18px}
+.yd b{font-weight:400;font-size:104px;line-height:.86;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.yd span{font-size:18px;color:var(--mute)}
+.day{font-size:14px;border:1px solid var(--edge);border-radius:999px;padding:5px 11px;color:var(--ink)}
+.well{border-top:1px solid rgba(127,121,114,.35);padding:14px 0 2px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.well p{margin:0;font-size:15px;line-height:1.3}
+.well small{display:block;font-size:13px;color:var(--mute)}
+.sold{flex:none;height:52px;padding:0 18px;border-radius:999px;background:var(--mat);box-shadow:-5px -5px 12px var(--hi),6px 7px 14px var(--lo);white-space:nowrap;cursor:pointer;border:1px solid var(--edge);display:grid;place-items:center;font:560 14px "Schibsted";color:var(--ink)}
+/* cloth */
+.cloth{display:grid;gap:12px;padding:6px 4px 0}
+.swatch{position:relative;aspect-ratio:16/11;border-radius:26px;overflow:hidden;touch-action:pan-y;outline-offset:4px;box-shadow:10px 12px 22px var(--lo),-6px -6px 14px var(--hi)}
+.swatch svg{position:absolute;inset:0;width:100%;height:100%;transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease)}
+.swatch svg[hidden]{display:block;opacity:0;transform:translateY(var(--rise))}
+.tag{position:absolute;left:10px;bottom:10px;padding:6px 11px;border-radius:999px;background:rgba(247,245,242,.9);font-size:13px;color:var(--ink);backdrop-filter:blur(6px)}
+.side{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 4px 0 8px}
+.count{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.pair{display:flex;border-radius:999px;padding:4px;gap:4px}
+.pair button{width:52px;height:52px;border-radius:50%;border:1px solid var(--edge);background:var(--mat);display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.pair button:active,.sold:active{box-shadow:inset 3px 3px 7px rgba(110,100,90,.3)}
+/* action */
+.act{display:flex;gap:var(--pad);align-items:center}
+.add{flex:1;min-width:0;white-space:nowrap;overflow:hidden;height:64px;border-radius:999px;display:flex;align-items:center;gap:10px;padding:0 22px;font-size:15px;color:var(--mute);cursor:pointer;border:1px dashed var(--edge)}
+.post{flex:none;height:64px;padding:0 clamp(16px,5vw,24px);border-radius:999px;border:1.5px solid var(--ink);background:var(--mat);color:var(--ink);font:560 16px "Schibsted";cursor:pointer;display:flex;align-items:center;gap:10px;box-shadow:-8px -8px 16px var(--hi),10px 12px 22px var(--lo)}
+button,label{transition:transform var(--dur) var(--ease)}
+button:focus-visible,label:focus-within,.swatch:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.note{font-size:12px;color:var(--mute);text-align:center;margin:2px 0 4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:360px){.act{flex-wrap:wrap}.add,.post{flex:1 1 100%}}
+svg.i{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+</style></head>
+<body>
+<main class="device raised" aria-label="Bolt, today's cloth">
+  <section class="plate sunk" aria-label="Yards left">
+    <div class="row"><span class="label" id="bname">Bolt 14 · Indigo wax</span></div>
+    <div class="yd"><b id="yd">6</b><span>yards left</span></div>
+    <div class="well">
+      <p><span id="last">On your Status at 9:12 AM</span><small id="views">38 views · concept number</small></p>
+      <button class="sold" id="sold" aria-label="Sold one yard">Sold 1 yd</button>
+    </div>
+  </section>
+
+  <section class="cloth" aria-roledescription="carousel" aria-label="Today's cloths">
+    <div class="swatch" id="sw" tabindex="0" aria-describedby="hint">
+      <svg viewBox="0 0 200 138" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><filter id="fib"><feTurbulence type="fractalNoise" baseFrequency="1.6 .35" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0"/><feComposite in2="SourceGraphic" operator="in"/></filter><linearGradient id="fold" x1="0" y1="0" x2="1" y2=".6"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#000" stop-opacity=".18"/><stop offset=".78" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs><defs><pattern id="p1" width="44" height="64" patternUnits="userSpaceOnUse"><rect width="44" height="64" fill="#1E3466"/><g fill="none" stroke="#D69A2E" stroke-width="2.6"><circle cx="11" cy="16" r="8.5"/><circle cx="33" cy="48" r="8.5"/></g><circle cx="11" cy="16" r="3.4" fill="#EFE6D6"/><circle cx="33" cy="48" r="3.4" fill="#EFE6D6"/><path d="M33 9l4 5-4 5-4-5zM11 41l4 5-4 5-4-5z" fill="#EFE6D6"/></pattern></defs><rect width="200" height="200" fill="url(#p1)"/><rect width="200" height="200" fill="#000" filter="url(#fib)"/><rect width="200" height="200" fill="url(#fold)"/></svg>
+      <svg viewBox="0 0 200 138" preserveAspectRatio="xMidYMid slice" aria-hidden="true" hidden><defs><pattern id="p2" width="34" height="34" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#C98A2B"/><ellipse cx="14" cy="16" rx="12" ry="5" transform="rotate(-35 14 16)" fill="#3B2416"/><ellipse cx="30" cy="30" rx="9" ry="4" transform="rotate(40 30 30)" fill="#3B2416"/><circle cx="33" cy="9" r="2.4" fill="#EFE6D6"/><circle cx="7" cy="33" r="2.4" fill="#EFE6D6"/></pattern></defs><rect width="200" height="200" fill="url(#p2)"/><rect width="200" height="200" fill="#000" filter="url(#fib)"/><rect width="200" height="200" fill="url(#fold)"/></svg>
+      <svg viewBox="0 0 200 138" preserveAspectRatio="xMidYMid slice" aria-hidden="true" hidden><defs><pattern id="p3" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="36" height="36" fill="#EFE6D6"/><rect x="0" y="0" width="12" height="36" fill="#1E3466"/><rect x="18" y="0" width="2" height="36" fill="#9C3B22"/><rect x="24" y="0" width="2" height="36" fill="#9C3B22"/><circle cx="6" cy="9" r="2" fill="#EFE6D6"/><circle cx="6" cy="27" r="2" fill="#EFE6D6"/></pattern></defs><rect width="200" height="200" fill="url(#p3)"/><rect width="200" height="200" fill="#000" filter="url(#fib)"/><rect width="200" height="200" fill="url(#fold)"/></svg>
+      <span class="tag" id="tag">1 of 3</span>
+    </div>
+    <div class="side">
+      <span class="count" id="count">Swipe or use the arrows</span>
+      <div class="pair sunk">
+        <button id="prev" aria-label="Previous cloth"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button id="next" aria-label="Next cloth"><svg class="i" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <p id="hint" class="sr">Swipe, use the arrow keys, or the previous and next buttons.</p>
+  </section>
+
+  <div class="act">
+    <label class="add sunk"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M9 6l1.5-2h3L15 6"/></svg>Add photo<input type="file" accept="image/*" capture="environment" class="sr"></label>
+    <button class="post" id="post"><svg class="i" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg>Post to Status</button>
+  </div>
+  <p class="note">Concept, not a client. Cloth patterns drawn by us.</p>
+  <p class="sr" aria-live="polite" id="live"></p>
+</main>
+<script>
+const bolts=[{n:14,name:"Indigo wax",yd:6,last:"On your Status at 9:12 AM",views:"38 views · concept number"},
+{n:15,name:"Ochre leaf",yd:11,last:"On your Status yesterday",views:"Post again today"},
+{n:16,name:"Bone stripe",yd:2,last:"Not on your Status yet",views:"New in this morning"}];
+let i=0;const svgs=[...document.querySelectorAll('#sw svg')];const $=id=>document.getElementById(id);
+function show(k){i=(k+bolts.length)%bolts.length;const b=bolts[i];svgs.forEach((s,j)=>s.hidden=j!==i);
+$('bname').textContent=`Bolt ${b.n} · ${b.name}`;$('tag').textContent=`${i+1} of ${bolts.length}`;$('yd').textContent=b.yd;
+$('last').textContent=b.last;$('views').textContent=b.views;
+$('live').textContent=`Bolt ${b.n}, ${b.name}, ${b.yd} yards left`;}
+$('prev').onclick=()=>show(i-1);$('next').onclick=()=>show(i+1);
+$('sw').addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)});
+let x0=null;$('sw').addEventListener('pointerdown',e=>x0=e.clientX);
+$('sw').addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;if(Math.abs(d)>40)show(i+(d<0?1:-1));x0=null});
+$('sold').onclick=()=>{const b=bolts[i];if(b.yd>0)b.yd--;$('yd').textContent=b.yd;$('live').textContent=`${b.yd} ${b.yd===1?'yard':'yards'} left on Bolt ${b.n}`};
+$('post').onclick=()=>{$('live').textContent=`Bolt ${bolts[i].n} ready to post`};
+</script>
+</body></html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zamu, the next room</title>
+<style>
+@font-face{font-family:"Onest";src:url(onest-400.ttf) format("truetype");font-weight:400}
+@font-face{font-family:"Onest";src:url(onest-500.ttf) format("truetype");font-weight:500}
+@font-face{font-family:"Onest";src:url(onest-600.ttf) format("truetype");font-weight:600}
+:root{
+  --field:#E6E1D7; --linen:#F4F1EA; --raised:#FBF9F4; --ink:#1F1D1A; --mute:#615C54; --rule:#D9D3C7;
+  --clay:#9E4F2C; --clay-2:#A9562F; --dusk:#353C73; --dusk-2:#5A63A8; --euc:#285C44; --euc-2:#3C7A5B;
+  --aura:var(--clay); --aura-2:var(--clay-2);
+  --ease:cubic-bezier(.22,1,.36,1); --dur:.6s; --rise:8px;
+}
+@media (prefers-reduced-motion:reduce){:root{--dur:0s;--rise:0px}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--field);color:var(--ink);font-family:"Onest",system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+body{min-height:100vh;display:grid;place-items:center;padding:56px 24px}
+.stage{display:grid;grid-template-columns:auto 390px;gap:72px;align-items:end}
+.caption{max-width:260px;padding-bottom:8px}
+.caption b{display:block;font-weight:600;font-size:15px}
+.caption span{display:block;color:var(--mute);font-size:14px;line-height:1.45;margin-top:4px}
+.phone{position:relative;width:390px;height:844px;border-radius:52px;background:var(--linen);overflow:hidden;
+  box-shadow:0 0 0 10px #191816,0 0 0 11px #3a3833,0 40px 80px -30px rgba(40,30,20,.45)}
+/* aura: the state of the next room */
+.aura{position:absolute;inset:0 0 auto 0;height:400px;background:var(--aura);transition:background var(--dur) var(--ease)}
+.aura::before,.aura::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);transition:background var(--dur) var(--ease)}
+.aura::before{width:300px;height:300px;right:-80px;top:-60px;background:var(--aura-2);opacity:.9}
+.aura::after{width:260px;height:220px;left:-90px;top:180px;background:var(--aura-2);opacity:.55}
+.status{position:relative;display:flex;justify-content:space-between;padding:18px 34px 0;font-size:14px;font-weight:600;color:#fff}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;padding:18px 24px 0;color:#fff}
+.top .name{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.top .where{font-size:14px;opacity:.92}
+.me{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600;background:rgba(255,255,255,.16);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.next{position:relative;padding:34px 24px 0;color:#fff}
+.next .label{font-size:14px;font-weight:500;opacity:.92}
+.next .num{font-size:112px;line-height:.9;font-weight:500;letter-spacing:-.045em;margin:8px 0 0 -4px}
+.next .state{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:15px;font-weight:600}
+.next .state i{width:8px;height:8px;border-radius:50%;background:#fff}
+.next p{margin:8px 0 0;font-size:17px;line-height:1.4;max-width:310px}
+.next .live{transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease)}
+.next .live.out{opacity:0;transform:translateY(var(--rise))}
+/* the day, opaque so it reads */
+.day{position:absolute;left:0;right:0;top:382px;bottom:0;background:var(--linen);border-radius:28px 28px 0 0;padding:22px 24px 140px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 calc(100% - 150px),transparent calc(100% - 96px));mask-image:linear-gradient(#000 calc(100% - 150px),transparent calc(100% - 96px))}
+.day header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.day h2{margin:0;font-size:20px;font-weight:600;letter-spacing:-.01em}
+.day header span{font-size:14px;color:var(--mute)}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:22px 44px 1fr auto;align-items:center;gap:10px;padding:13px 0;border-top:1px solid var(--rule);font-size:15px}
+li .r{font-weight:600}
+li .what{color:var(--mute)} li em{font-style:normal} li .what b{color:var(--ink);font-weight:500}
+li time{font-size:14px;color:var(--ink)}
+li.done{color:var(--mute)} li.done .r,li.done time,li.done .what b{color:var(--mute);font-weight:400}
+li.now{background:var(--raised);margin:0 -12px;padding:13px 12px;border-radius:14px;border-top-color:transparent;box-shadow:0 1px 0 var(--rule),0 6px 16px -10px rgba(60,40,20,.35)}
+li.now + li{border-top-color:transparent}
+.dot{width:10px;height:10px;border-radius:50%;margin-left:4px;box-shadow:0 0 0 2px var(--linen)}
+.d-out{background:var(--clay)} .d-clean{background:var(--dusk)} .d-ready{background:var(--euc)} .d-stay{background:transparent;box-shadow:inset 0 0 0 2px var(--mute)}
+svg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+/* the one glass surface: the sheet that sits over the list */
+.sheet{position:absolute;left:10px;right:10px;bottom:10px;padding:14px;border-radius:36px;
+  background:rgba(251,249,244,.72);backdrop-filter:blur(22px) saturate(1.2);-webkit-backdrop-filter:blur(22px) saturate(1.2);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),0 -1px 0 rgba(31,29,26,.06),0 18px 40px -18px rgba(40,30,20,.4)}
+.row{display:flex;gap:8px}
+.go{flex:1;height:58px;border:0;border-radius:22px;background:var(--ink);color:#fff;font:600 17px/1 "Onest",system-ui;display:flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;
+  transition:transform .16s var(--ease),background var(--dur) var(--ease)}
+.go:active{transform:scale(.98)}
+.go:focus-visible,.ghost:focus-visible{outline:3px solid var(--dusk-2);outline-offset:3px}
+.ghost{height:58px;padding:0 18px;border:0;border-radius:22px;background:rgba(31,29,26,.06);box-shadow:inset 0 0 0 1px #8C857A;color:var(--ink);font:500 15px/1 "Onest",system-ui;cursor:pointer}
+.note{text-align:center;font-size:13px;color:var(--mute);margin:2px 0 10px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:360px){li em{display:none}}
+@media (max-width:760px){
+  body{padding:0;display:block}
+  .stage{display:block}
+  .caption{display:none}
+  .phone{width:100%;height:100vh;height:100dvh;min-height:640px;border-radius:0;box-shadow:none}
+  li{grid-template-columns:18px 34px 1fr auto;gap:8px;font-size:14px} li time{font-size:13px}
+  .next{padding-top:22px} .next .num{font-size:96px} .day{top:352px}
+}
+</style></head>
+<body>
+<main class="stage">
+  <div class="caption"><b>Zamu</b><span>A shift screen for room attendants. The next room is the hero, the day is a ruled list, and the colour is the room's state.</span><span>Concept. Sample hotel, rooms and times.</span></div>
+
+  <section class="phone" aria-label="Zamu, room attendant's shift">
+    <div class="aura" aria-hidden="true"></div>
+    <div class="status" aria-hidden="true"><span id="clock">11:02</span><span>5G</span></div>
+    <div class="top"><div><div class="name">Zamu</div><div class="where">Floor 2, Kilele House</div></div><div class="me" aria-label="Signed in as W. N.">WN</div></div>
+
+    <div class="next">
+      <div class="label"><span id="lab">Next room</span><span class="sr"> 214</span></div>
+      <div class="num" aria-hidden="true">214</div>
+      <div class="live" id="live">
+        <div class="state"><i aria-hidden="true"></i><span id="st">Due out, guest has left</span></div>
+        <p id="say">The guest left at 10:40. The next guest arrives at 2 pm, so it needs to be ready by 1:30.</p>
+      </div>
+    </div>
+
+    <div class="day">
+      <header><h2>Today's rooms</h2><span>6 rooms, 1 break</span></header>
+      <ol>
+        <li class="done"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="r">212</span><span class="what"><b>Ready</b> <em>Double</em></span><time>10:00–10:40</time></li>
+        <li class="now" id="row214"><span class="dot d-out" id="dot214" aria-hidden="true"></span><span class="r">214</span><span class="what"><b id="rs214">Due out</b> <em>Twin</em></span><time>11:00–11:40</time></li>
+        <li><span class="dot d-stay" aria-hidden="true"></span><span class="r">216</span><span class="what"><b>Stay-over</b> <em>Towels</em></span><time>11:45–12:05</time></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h10v4a5 5 0 0 1-10 0z"/><path d="M16 11h1.5a2 2 0 0 1 0 4H16"/><path d="M9 6c0-1 1-1 1-2M12 6c0-1 1-1 1-2"/></svg><span class="r"></span><span class="what"><b>Lunch</b> <em>Staff room</em></span><time>12:30–13:00</time></li>
+        <li><span class="dot d-out" aria-hidden="true"></span><span class="r">209</span><span class="what"><b>Due out</b> <em>Double</em></span><time>13:00–13:40</time></li>
+        <li><span class="dot d-out" aria-hidden="true"></span><span class="r">210</span><span class="what"><b>Due out</b> <em>Suite</em></span><time>13:45–14:45</time></li>
+      </ol>
+    </div>
+
+    <div class="sheet">
+      <div class="note" id="note">Front desk sees what you press.</div>
+      <div class="row"><button class="go" id="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path id="goic" d="M8 5.5v13l10-6.5z"/></svg><span id="golab">Start room 214</span></button>
+      <button class="ghost">Report</button></div>
+    </div>
+    <div class="sr" role="status" aria-live="polite" id="sr"></div>
+  </section>
+</main>
+<script>
+const R=document.documentElement.style,$=id=>document.getElementById(id);
+const S=[
+ {aura:'--clay',a2:'--clay-2',lab:'Next room',st:'Due out, guest has left',say:'The guest left at 10:40. The next guest arrives at 2 pm, so it needs to be ready by 1:30.',row:'Due out',dot:'d-out',go:'Start room 214',clock:'11:02',note:'Front desk sees what you press.',ic:'M8 5.5v13l10-6.5z'},
+ {aura:'--dusk',a2:'--dusk-2',lab:'Now cleaning',st:'Cleaning, started 11:02',say:'Front desk can see you are in 214. Press below when the room is ready.',row:'Cleaning',dot:'d-clean',go:'Room 214 is ready',clock:'11:02',note:'Front desk sees what you press.',ic:'M5 12.5l4.5 4.5L19 7.5'},
+ {aura:'--euc',a2:'--euc-2',lab:'Done',st:'Ready, 11:38',say:'Front desk was told at 11:38. Next is 216, a stay-over: towels only.',row:'Ready',dot:'d-ready',go:'Go to room 216',clock:'11:38',note:'Finished 2 minutes inside the plan.',ic:'M5 12h13M13 6.5l5.5 5.5-5.5 5.5'}];
+let i=0;
+function show(n){const s=S[n],live=$('live');live.classList.add('out');
+ setTimeout(()=>{R.setProperty('--aura',`var(${s.aura})`);R.setProperty('--aura-2',`var(${s.a2})`);
+  $('lab').textContent=s.lab;$('st').textContent=s.st;$('say').textContent=s.say;$('rs214').textContent=s.row;
+  $('dot214').className='dot '+s.dot;$('golab').textContent=s.go;$('clock').textContent=s.clock;$('note').textContent=s.note;$('goic').setAttribute('d',s.ic);
+  live.classList.remove('out');$('sr').textContent='Room 214: '+s.st+'. '+s.say;},
+  matchMedia('(prefers-reduced-motion: reduce)').matches?0:180);}
+$('go').addEventListener('click',()=>{i=(i+1)%S.length;show(i)});
+</script>
+</body></html>
