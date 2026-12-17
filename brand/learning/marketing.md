@@ -54,3 +54,14 @@
 - **Africa (Kenya):** DataReportal Digital 2026 (data as of Oct 2025) still puts TikTok's ad reach at 18.4M and Facebook at 17.0M against Instagram's 3.95M. Angle: the same honest process piece cut vertically for TikTok and Facebook, captioned in plain English, with "concept, not a client" on screen, since TikTok Kenya is actively teaching users to spot edited media.
 - **Gulf:** no new dated figures today; January's We Are Social numbers hold (about half of UAE and 60% of Saudi internet users research brands on social, WhatsApp over 80%). Angle: proof posts with a WhatsApp contact route, and the AI agents work shown with its limits ("it can't add a payment number"), which is what a careful buyer there is checking.
 - **Rest of world:** with "more/fewer" controls, series beat one-offs. Angle: name and number our series on the first frame ("Try to break it, No. 02", "Practice 18") so a viewer can choose more of it.
+
+## Thursday deep dive: what changed in November and December, and where each market actually is
+- **What changed (read, blog.chatplace.io/en/instagram-update-what-changed, 10 Dec 2026):**
+  - Nov 5: the Edits editor arrived on desktop, Mac only, free.
+  - Nov 18: Stories can be edited for 15 minutes after going live (text, music, stickers, drawings).
+  - Nov 24: Muse, Meta's AI agent, started rolling out in DMs (US, Canada, Mexico, Japan, Singapore); "None of Meta's announcements describe it answering customers on behalf of a business."
+  - Dec 2: "Realistic AI content without an AI label can't be recommended to new people until the creator adds the label."
+- **What it means for us:** our no-AI-imagery rule now protects reach as well as trust. Realistic renders get "3D render" in the caption so nobody mistakes them. Muse doesn't answer for businesses, so "comment 11" and the DM reply stay human-written by us. Use the 15-minute Story edit window to check links and spelling right after posting.
+- **Africa (Rwanda, read):** DataReportal Digital 2026 (data as of Oct to late 2025): 5.01M internet users (34.2%), 1.35M social media user identities, Facebook ad reach 1.35M, Instagram 576K, LinkedIn 570K registered members. Angle: in Rwanda, LinkedIn's reach is close to Instagram's, so the B2B pieces (agents, automation, hotel sites) go to LinkedIn in full, not as an afterthought; Facebook carries the widest reach.
+- **Gulf:** no new dated figures read today; earlier numbers hold (marketing.md above). Angle: the AI agents work, shown with people and proof first (Ethiack's pattern), suits Gulf B2B buyers.
+- **Rest of world:** product links in posts drew "about 2 times as many clicks as bio links" (US creators with Amazon links only, same source). We can't use that feature, but the lesson holds: put the one link where the post is (a Story link sticker, a LinkedIn first comment), not only in the bio.

@@ -221,3 +221,18 @@ Ref: `brand/refs/pxdx-hush/` (dribbble.com/shots/24568184, "HUSH - Jewelery e-co
 - **Caption and workflow / how they train Claude:** not readable from here.
 - **Imagery:** we take the row structure only. No model photos, no chrome-and-slime renders, no AI imagery.
 - **The one move we transform:** the list row is a sentence with a slot inside it, but our slot holds the answer, not a picture. Ours, in Inanga Room (`brand/practice/wed-inanga-after.jpg`): "SABA STRINGS [20:30 · 8,000 · 14 of 60 left] →", with the time, the price and the seats inside the line and the arrow attached to the slot. Tonight's slot is the only solid block, the way their green block is the only colour.
+
+## Trippin' in 3D: the colour set chosen first, then handed out part by part
+Ref: `brand/refs/pxdx-trippin-in-3d/01.jpg` (dribbble.com/shots/24549838, "Trippin' in 3D Blender", 2000 x 2500). The newest shot on dribbble.com/PXDX we hadn't studied (the profile list loaded; the shot page returned an empty 202, so the caption, tags and any other slides weren't readable). Still unstudied on the profile: Aloha surf camp web design (tile saved to `brand/refs/pxdx-aloha-surf-camp/01.jpg`), Automotive News, Cannabis Lab, the Bento Box series.
+- **Product idea and problem:** a studio poster, not a product: their own name on a set ("TRIPPIN'", "PXDX STUDIO EST.2020"), with a 1950s gull-wing coupé loaded for a trip. The problem it solves is the studio's own: show that they can build a whole world in Blender, materials, light and all, in one frame.
+- **Structure (one 4:5 frame):** a room set built from flat planes: a fluted pink wall, an arched cream panel with one sage disc like a porthole, an olive block, a gold sphere cut by the left edge. The car fills the lower right, cropped at the back; luggage and a speaker stacked on the roof rack. The type is a small museum label on the arch: the word in a green slab serif, two tiny lines under it.
+- **UI and craft details (checked against ui-details.md):**
+  - The palette is chosen first and then handed out to parts: dusty pink, sage blue, olive green, butter yellow, gold, leather brown. Each colour appears in at least three places (the bumper alone is pink, yellow and green segments; the tyres are pink, the hubs yellow, the lamp rims green), so the set and the object read as one family.
+  - Real light does the mood: low sun through leaves throws dappled shadows across the wall, the car and the floor. Without it the flat pastel set would look like a toy.
+  - The label sits where a museum would put it, on the architecture, small, centred, with lots of air; the car is the focal point and the type never competes.
+  - Small truths sell it: a Michelin sidewall, the "Cool!" signature and smiley sticker, worn leather, the PXDX plate.
+  - Weak spots: real-brand marks (Mercedes star, Michelin) on a studio piece; the "x" sticker and gold sphere are decoration.
+- **Motion:** still. The obvious loop: the leaf shadows drift across the car while nothing else moves.
+- **Caption and workflow / how they train Claude:** not readable from here.
+- **Imagery:** we take the palette method and the light only. No real car brands, no copy of the set.
+- **The one move we transform:** pick the colour set before anything else, then give each colour a job on the one object. Theirs is decoration; ours makes it information. In Paa Safaris (`brand/practice/thu-paa-after.jpg`), the whole fleet is sand and the pop-up roof is the only coloured part, one colour per car, named after a park, so a guest finds "the Manyara pink roof, door 04" in a car park.

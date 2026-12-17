@@ -188,3 +188,5 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **better-design.com/guides/interactive-websites**: twelve interactive sites with short notes; sponsored in places, so open the sites before citing.
 - **a1.gallery/style/minimal**: about 422 minimal sites; descriptions are only alt text and sponsored entries are marked.
 - **dribbble.com/ArtemiyLebedev**: Artemii Lebedev's launch films (the profile page loads from here and lists publish dates; the film files come from the CDN).
+- **blog.mean.ceo (monthly "Web Design Trends" round-ups)**: a dated monthly list with its sources linked; useful to check what's being named, but open the cited pages before quoting.
+- **wearemotto.com/portfolio/<client>**: Motto's case pages read as text through our web tool (stored copies); each now has a "Visual View" and a "Reading View". Images still need the built-in browser.

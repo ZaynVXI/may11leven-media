@@ -130,3 +130,21 @@ Galleries (Godly, Land-book, Siteinspire, Minimal Gallery, Refero, Details, Desi
    - The move: the site ships a clean text twin of each page (Markdown plus llms.txt), so AI answer engines and agents quote the real prices, hours and rooms instead of guessing.
    - Fits: 02 web, 05 AI automation, 06 AI agents, 07 social (AI search visibility). Visual language: any; it's structure.
    - Ours: every hotel and venue site in Kigali or Nairobi ships with an llms.txt listing rooms, prices in local currency, hours and the booking link, so a guest asking an assistant gets our client's real answer.
+
+## Sweep: the rulebook as a text file, AI clients sold with human ideas, colour as the one variable
+Blocked or unreadable from the workspace this time: dribbble.com/shots/popular (empty 202), godly.website, land-book.com, siteinspire.com, minimal.gallery and satto.studio (refused by our web tool; not retried, no bypass). Mobbin not opened. Read instead: one December trend round-up, Awwwards' stored page for Fine Acts, Ethiack's own site and Motto's homepage.
+1. **The brand rulebook ships as a text file.**
+   - Sources: blog.mean.ceo/web-design-trends-december-2026 (December 2026) lists "text-first design systems" first: brand behaviour kept as "a written operating document", often a design.md file, and "reusable AI design skills". The Content Architecture (Awwwards Site of the Day, 15 Dec 2026) ships AGENTS.md, llms.txt and a Markdown copy of every page.
+   - The move: the identity's rules (colours with their jobs, type sizes, words we use and don't) live in one plain file next to the files, readable by people and by agents.
+   - Fits: 01 brand identity (the handover), 02 web, 06 AI agents. Visual languages: all; the file is the system behind them.
+   - Ours: every brand book we hand over gets a `BRAND.md` with each colour's job in one line, the way Paa's colour page says "the roof is the only coloured part".
+2. **AI companies are the new flagship clients, and their brands talk about people and trades, not machines.**
+   - Sources: wearemotto.com (homepage "Selected work": Ivo, contract intelligence; Impel, automotive; Cresta, enterprise CX; Betr) and wearemotto.com/portfolio/impel-ai ("Drive the future"); ethiack.com/about (made by Büro, Site of the Day 12 Dec 2026): founders' friendship, T.E.S.T. values, "1,000+ teams secured".
+   - The move: the idea is borrowed from the customer's trade and proven on that trade's objects (a car sticker, a lanyard, a sign), with the people and the proof before the agent.
+   - Fits: 05 AI automation, 06 AI agents, 01 brand identity. Visual languages: Warm editorial or Technical figure, never Terminal-and-ops by default.
+   - Ours: when we pitch an agent to a Kigali hotel or an Arusha operator, the first frame shows their world (a key, a roof hatch), not a chat window.
+3. **Colour becomes the one thing that changes.**
+   - Sources: awwwards.com/sites/fine-acts (Holographik, Site of the Day 13 Dec 2026): "bold type and a shifting palette give activism a playful, confident voice"; PXDX Trippin' (a palette handed out part by part on one object).
+   - The move: fix the type, grid and material; let colour vary by campaign, product or unit, and give each colour one job.
+   - Fits: 01 brand identity, 04 packaging (one colour per flavour or size), 07 social (one colour per series). Visual languages: Bright consumer, Type poster.
+   - Ours: Paa Safaris (practice) keeps the whole fleet sand and lets the roof colour change per car, named and numbered.

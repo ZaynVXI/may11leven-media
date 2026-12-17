@@ -230,3 +230,22 @@ Sheets: `brand/refs/reels/reel-277b93b5.jpg`, `brand/refs/reels/reel-2a8e56ce.jp
   - Transitions: hard cuts on the beat. Sound: not available. Cover: the dictionary-entry hero.
   - Take: one material world (steel) for every device shot, so the film reads as one place. Ours: present Inanga Room on one surface from the venue's world (a dark wood bar top), never a mix of mockup scenes.
 - Length check (motion-learnings.md): the poster reel's length follows its parts (one beat per part), the DeepBook loop its two audiences, the launch film its pages.
+
+## Study: a cascade of site pages; a bento grid where every cell loops on its own
+- **Sheet 1, `brand/refs/satto-reel-2971a176.jpg` (Satto, eight frames):** a studio's site shown as a column of page screenshots that cascades down the centre of a black field, frame by frame: about page (mono paragraph, "LUMINASPHERE IS A DIGITAL STUDIO…"), an index with one inverted row, a product shot, a work grid, a logo page ("LUMA"). Some screens show faces; no frames are reused.
+  - Hook: the first frame is already full of work; no title card.
+  - Cut rhythm: each frame adds a new stack; the column never stops falling, so the cut is the scroll.
+  - Camera: locked, top-down, centred; everything moves inside the frame.
+  - Type in and out: none on top; the only type is the site's own.
+  - Transitions: the stack itself (each new page slides in over the last).
+  - Sound and cover: not available; the cover would be the densest stack.
+  - Take: when the subject is a whole site, the reel is the site falling past, not a tour of one page. Ours would keep fewer pages (four), slower, with one inverted row as the only colour change.
+- **Sheet 2, `brand/refs/reels/reel-31ae5934.jpg` (Holographik CoMinVi, sixteen frames):** a fixed bento of four cells: a type specimen ("AaBb", then "12345") that scrolls sideways, an aerial mine photo with "Your underground mining partner · Cominvi · 1934–2026", a rock that turns and changes mineral (grey, then green), and a stats strip ("+15k", "5.1k", "+18") above an orange icon tile.
+  - Hook: the grid is complete from frame one; the motion is inside the cells.
+  - Cut rhythm: no cuts. Each cell changes on its own beat (the specimen every frame, the photo every four, the rock every two), so the eye keeps finding something new without the layout moving.
+  - Camera: none; it's a screen recording of a brand board.
+  - Type in and out: the specimen slides through; the numbers swap in place.
+  - Transitions: in-cell swaps only.
+  - Sound and cover: not available; the cover is any frame, because every frame is a full board.
+  - Take: a brand-book reel can be one fixed grid where each cell is one rule of the brand moving on its own beat. Ours for Paa: four cells (the roof colour cycling through seven, the door number counting, the guest message typing, the sand swatch still), about 8 s, so its length follows the seven roofs.
+- **External: Instagram's November and December changes (blog.chatplace.io/en/instagram-update-what-changed, 10 Dec 2026).** Stories can now be edited (text, music, stickers, drawings) for 15 minutes after going live; and from 2 Dec, "Realistic AI content without an AI label can't be recommended to new people until the creator adds the label." For us: check the Story's text in the first minutes, and since we use no AI imagery, keep it that way; our renders and code drawings are not photorealistic AI content, but a realistic Blender render should still say "3D render" in the caption.
