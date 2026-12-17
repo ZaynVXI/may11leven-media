@@ -104,3 +104,7 @@ One principle per study session. Each one is a rule we can check on a frame, not
 26. **One colour, one job, the whole way down.** Yogi Suria's One Thread uses black and one red, and the red is the thread you follow; PXDX's HUSH has one green block in a page of black and white. A second accent splits attention; one accent with one meaning becomes a path. Minimal isn't fewer colours, it's no colour without a job.
    - Check: list every place the accent appears. If they don't all mean the same thing, take it off the ones that don't.
    - Ours: brand/practice/wed-inanga-after.jpg (imigongo red #A3391D only on tonight's day, tonight's line, tonight's arrow and Book).
+
+27. **Put the depth in the letters, not the scene.** On Aperios' Nomint wordmark, the letters are chunky white shapes with a stepped black extrusion, tilted on one diagonal, sitting on a single flat mint field. There is no shadow on the ground, no texture, no second object and no label. All the depth lives inside the mark, so it reads as a thing you could pick up while the frame stays as flat as a page.
+   - Check: if a frame needs a 3D scene (a floor, a light, props) to feel solid, try giving the depth to the one object that matters and flattening everything else. One deep thing on a flat field beats a deep room.
+   - Ours: the 11 mark or a client's wordmark extruded in Blender in one material, on one flat field in the series colour, with nothing else on the card.
