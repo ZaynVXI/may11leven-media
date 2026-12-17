@@ -1,0 +1,4 @@
+Story: WhatsApp Business holiday away message tip (service 05 AI automation). Example chat, not a client.
+Steps checked at WhatsApp Help Centre: https://faq.whatsapp.com/2565868990219715/?cms_platform=android (Android path; internet needed to send).
+Unposted idea "Instagram now asks: is this photo real?" skipped: Instagram's own announcement could not be verified.
+Checks: preflight.py (only a spelling warn on "WhatsApp"), webaudit clean, slop lint, gesso anti-slop (flags house label bar and italic accent), both frames viewed at full size.

@@ -1,0 +1,2 @@
+WARN: f1.jpg: check spelling ['whatsapp']
+WARN: f2.jpg: check spelling ['whatsapp']
