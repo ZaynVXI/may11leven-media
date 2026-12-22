@@ -32,3 +32,9 @@ Take-apart frames are 880 x 660 placeholders (sharp set still rendering). Model 
 Side-by-side with .raw, Obys, Kopetzki and Lebedev found a store template with card shadows, glass blur, icon list, 3-up cards, slogan copy and a texture background. Rebuilt: flat bone ground, huge headline with the object overlapping it, small quiet controls (radius 10, 44 px high), no card shadows, no icons, plain copy, no texture except none. Objects re-rendered in soft studio light (seam line, printed label, softbox and strip light, smoked-to-clear glass), cropped and sized so Pocket, Bench and Lab are believable next to each other; take-apart frames re-rendered in the same light.
 Checks run: axe-core WCAG 2.2 A and AA, 0 violations (whole page, desktop); pear reading settles to 178.20 g; resolution 12.35 g; add to cart updates header; tsc and build; anti-slop 0 occurrences, 4 density advisories; no console errors; phone screenshots.
 Not run: real phone, Lighthouse, frame rate on a mid-range phone, reduced-motion on this build, interrupt-ui.
+
+## Round 3 (Dec 22, 10:50 PM): finishing
+Entrance motion (headline lines rise, object pulls into focus, reading and controls rise; transform, opacity and one 0.7 s blur; off for reduced motion), favicon, meta and Open Graph tags, robots.txt, subset woff2 fonts (582 KB TTF down to 27 KB), responsive hero images with preload, scroll scene code-split and its frames loaded only near the viewport.
+Lighthouse (mobile, throttled, production build): performance 92, accessibility 100, best practices 100, SEO 100; LCP 3.3 s, CLS 0, TBT 40 ms. Before the work: performance 69, LCP 8.1 s.
+Also run: axe 0 violations, keyboard order (skip link, logo, five nav links, cart, then the page), reduced motion shows the settled state, cart and pear reading, no console errors.
+Not run: real phone, frame rate on a mid-range phone, VoiceOver or NVDA pass.

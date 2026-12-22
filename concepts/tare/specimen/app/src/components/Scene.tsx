@@ -23,14 +23,15 @@ export function Scene() {
       x.clearRect(0, 0, c.width, c.height); x.drawImage(im, 0, 0)
     }
     const load = (i: number) => { const im = new Image(); im.decoding = "async"; im.onload = () => { if (i === cur) draw(cur) }; im.src = src(i); imgs[i] = im }
-    for (let i = 0; i < FRAMES; i += 8) load(i); load(FRAMES - 1)
-    const t = window.setTimeout(() => { for (let i = 0; i < FRAMES; i++) if (!imgs[i]) load(i) }, 300)
-    if (reduce) { cur = FRAMES - 1; draw(cur); setOn(3); return () => clearTimeout(t) }
+    let started = false, t = 0
+    const start = () => { if (started) return; started = true; for (let i = 0; i < FRAMES; i += 8) load(i); load(FRAMES - 1); t = window.setTimeout(() => { for (let i = 0; i < FRAMES; i++) if (!imgs[i]) load(i) }, 300) }
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { start(); io.disconnect() } }, { rootMargin: "1800px 0px" }); io.observe(sec.current!)
+    if (reduce) { start(); cur = FRAMES - 1; draw(cur); setOn(3); return () => { clearTimeout(t); io.disconnect() } }
     const o = { f: 0 }
     const tween = gsap.to(o, { f: FRAMES - 1, snap: "f", ease: "none",
       scrollTrigger: { trigger: sec.current, start: "top top", end: "+=240%", scrub: .4, pin: true, onUpdate: s => setOn(Math.min(3, Math.floor(s.progress * 4))) },
       onUpdate: () => { cur = Math.round(o.f); draw(cur) } })
-    return () => { clearTimeout(t); tween.scrollTrigger?.kill(); tween.kill() }
+    return () => { clearTimeout(t); io.disconnect(); tween.scrollTrigger?.kill(); tween.kill() }
   }, [])
   return (
     <section ref={sec} id="parts" className="relative h-svh overflow-hidden bg-background" aria-labelledby="parts-h">
