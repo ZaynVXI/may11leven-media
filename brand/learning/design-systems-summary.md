@@ -12,7 +12,7 @@ Reference engineering only, never the visible surface. Brand overrides every sys
 | Material Design 3 | Adaptive product UI | Role pairs (primary/on-primary/container) so contrast holds by construction | Apache-2.0 code and tokens |
 | Apple HIG | Platform behaviour | Name colours by job, semantic colours, Dynamic Type thinking | Guidelines, not a component licence |
 | IBM Carbon | Dense enterprise UI | Productive versus expressive type sets | Apache-2.0 |
-| Shopify Polaris | Commerce admin | Every component documents do and do not | MIT code, brand assets restricted |
+| Shopify Polaris | Commerce admin | Every component documents do and do not | Custom licence based on MIT: use only in apps that integrate or interoperate with Shopify; icons and images under separate Polaris guidelines licence |
 | Atlassian Design System | Collaboration tools | Tokens named by role across themes | Atlassian terms, check before reuse |
 | GOV.UK Design System | Accessible services | Research-led patterns, plain language first | MIT code, content Open Government Licence |
 | Microsoft Fluent 2 | Cross-platform product | Named motion tokens, duration and curve by name | MIT code, brand assets restricted |
