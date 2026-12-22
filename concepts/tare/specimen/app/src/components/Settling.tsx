@@ -48,7 +48,7 @@ export function Settling({ value, digits = 2, unit = "g", className, watchScroll
 
   return (
     <div ref={box} className={cn("num", className)} style={{ minWidth: `${value.toFixed(digits).length + 1}ch` }}>
-      <span aria-hidden="true">{(stable ? value : shown).toFixed(digits)}<small className="mono ml-[.2em] text-[.18em] tracking-normal">{unit}</small></span>
+      <span aria-hidden="true">{(stable ? value : shown).toFixed(digits)}<small className="ml-[.2em] font-sans text-[.16em] font-medium tracking-normal">{unit}</small></span>
       <span className="sr-only">Reading: {value.toFixed(digits)} {unit === "g" ? "grams" : unit}, stable.</span>
     </div>
   )

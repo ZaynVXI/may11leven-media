@@ -8,9 +8,9 @@ const Q = [
 ]
 export function Faq() {
   return (
-    <section id="faq" className="px-5 py-24 md:px-12 md:py-32" aria-labelledby="faq-h">
+    <section id="faq" className="px-5 py-24 md:px-10 md:py-40" aria-labelledby="faq-h">
       <div className="mx-auto grid max-w-[1440px] gap-10 md:grid-cols-[4fr_6fr]">
-        <div><p className="mono">Questions</p><h2 id="faq-h" className="mt-4 text-[clamp(44px,6vw,96px)] font-semibold leading-[.92] tracking-[-.045em]">Asked, and answered.</h2></div>
+        <div><h2 id="faq-h" className="max-w-[10ch] text-[clamp(36px,4.6vw,72px)] font-semibold leading-[.95] tracking-[-.045em]">Questions.</h2></div>
         <Accordion defaultValue={["q0"]}>
           {Q.map(([q, a], i) => (
             <AccordionItem key={q} value={"q" + i} className="border-foreground/30"><AccordionTrigger className="py-6 text-xl font-semibold tracking-[-.02em] md:text-2xl">{q}</AccordionTrigger><AccordionContent className="max-w-[60ch] text-base text-muted-foreground">{a}</AccordionContent></AccordionItem>

@@ -18,7 +18,7 @@ export function CartDrawer() {
             <ul className="grid gap-4">{lines.map(l => { const m = MODELS.find(x => x.id === l.id)!; return (
               <li key={l.id} className="grid grid-cols-[88px_1fr] gap-4 rounded-2xl border border-border bg-card p-3">
                 <div className="plate grid aspect-square place-items-center overflow-hidden rounded-xl"><img src={m.img} alt="" className="w-[130%] max-w-none" /></div>
-                <div className="flex flex-col justify-between"><div className="flex items-start justify-between gap-2"><div><p className="font-semibold">Tare {m.name}</p><p className="mono mt-1 text-muted-foreground">{eur(m.price)}</p></div><p className="font-semibold tabular-nums">{eur(m.price * l.qty)}</p></div>
+                <div className="flex flex-col justify-between"><div className="flex items-start justify-between gap-2"><div><p className="font-semibold">Tare {m.name}</p><p className="text-[13px] mt-1 text-muted-foreground">{eur(m.price)}</p></div><p className="font-semibold tabular-nums">{eur(m.price * l.qty)}</p></div>
                   <div className="flex items-center gap-1" role="group" aria-label={`Quantity for Tare ${m.name}`}>
                     <Button variant="outline" size="icon" className="size-11" aria-label="Decrease quantity" onClick={() => setQty(l.id, l.qty - 1)}><Minus /></Button>
                     <span className="w-10 text-center font-semibold tabular-nums" aria-live="polite">{l.qty}</span>
@@ -31,7 +31,7 @@ export function CartDrawer() {
           <SheetFooter className="border-t border-border p-6">
             <div className="flex items-baseline justify-between"><span className="text-muted-foreground">Subtotal</span><span className="text-3xl font-semibold tracking-[-.03em] tabular-nums">{eur(total)}</span></div>
             <Button size="lg" className="w-full" onClick={() => toast("There is no checkout", { description: "Tare is a concept by May11Leven Labs. Nothing was ordered." })}>Checkout</Button>
-            <p className="mono text-center text-muted-foreground">Concept, not a client</p>
+            <p className="text-[13px] text-center text-muted-foreground">Concept, not a client</p>
           </SheetFooter>
         )}
       </SheetContent>

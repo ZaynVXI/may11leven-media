@@ -9,18 +9,17 @@ export function Resolution() {
   const d = STEPS.find(s => s[0] === pick[0])![1]
   const shown = Number(TRUE_WEIGHT.toFixed(d))
   return (
-    <section id="resolution" className="mx-auto max-w-[1440px] px-5 py-16 md:px-12 md:py-24" aria-labelledby="res-h">
-      <div className="plate grid gap-10 rounded-[32px] p-8 ring-1 ring-foreground/10 md:grid-cols-[1fr_1fr] md:items-end md:p-14">
+    <section id="resolution" className="mx-auto max-w-[1440px] px-5 py-24 md:px-10 md:py-40" aria-labelledby="res-h">
+      <div className="grid gap-10 border-t border-foreground/25 pt-10 md:grid-cols-[1fr_1fr] md:items-end">
         <div>
-          <p className="mono">Resolution</p>
-          <h2 id="res-h" className="mt-4 text-[clamp(44px,7vw,110px)] font-semibold leading-[.92] tracking-[-.045em]">Down to a hundredth of a gram.</h2>
-          <p className="mt-6 max-w-[40ch] text-lg text-muted-foreground">The same object, three ways. Pick how finely the scale reads it.</p>
+          <h2 id="res-h" className="max-w-[12ch] text-[clamp(36px,4.6vw,72px)] font-semibold leading-[.95] tracking-[-.045em]">Down to a hundredth of a gram.</h2>
+          <p className="mt-6 max-w-[40ch] text-lg text-muted-foreground">The same object, read three ways. Choose how fine the scale is.</p>
           <ToggleGroup value={pick} onValueChange={(g: string[]) => setPick([g.filter(x => x !== pick[0])[0] ?? pick[0]])} aria-label="Resolution" className="mt-8">
             {STEPS.map(([l]) => <ToggleGroupItem key={l} value={l} variant="outline" className="mono">{l}</ToggleGroupItem>)}
           </ToggleGroup>
         </div>
         <div>
-          <div className="num text-[clamp(88px,15vw,240px)]" aria-live="polite" aria-label={`${shown.toFixed(d)} grams`}><NumberTicker key={d} value={shown} decimalPlaces={d} startValue={0} className="text-foreground" /><small className="mono ml-2 text-[.14em] tracking-normal">g</small></div>
+          <div className="num text-[clamp(88px,15vw,240px)]" aria-live="polite" aria-label={`${shown.toFixed(d)} grams`}><NumberTicker key={d} value={shown} decimalPlaces={d} startValue={0} className="text-foreground" /><small className="text-[13px] ml-2 text-[.14em] tracking-normal">g</small></div>
           <div className="mt-6 flex h-10 items-end justify-between border-b border-foreground/50" aria-hidden="true">{Array.from({ length: 41 }, (_, i) => <i key={i} className={"w-px bg-foreground " + (i % 10 === 0 ? "h-10" : i % 5 === 0 ? "h-6" : "h-3")} />)}</div>
         </div>
       </div>

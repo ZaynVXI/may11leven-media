@@ -136,7 +136,7 @@
   --background:#ECEAE4;--foreground:#141213;--card:#F3F1EC;--card-foreground:#141213;--popover:#F3F1EC;--popover-foreground:#141213;
   --primary:#141213;--primary-foreground:#ECEAE4;--secondary:#E2DFD7;--secondary-foreground:#141213;
   --muted:#E2DFD7;--muted-foreground:#5b574f;--accent:#E2DFD7;--accent-foreground:#141213;
-  --border:#bdb9b0;--input:#a9a59b;--ring:#141213;--radius:.25rem;--led:#C8E85A;
+  --border:#bdb9b0;--input:#a9a59b;--ring:#141213;--radius:.625rem;--led:#C8E85A;
 }
 .dark{
   --background:#141213;--foreground:#ECEAE4;--card:#1d1b1c;--card-foreground:#ECEAE4;--popover:#1d1b1c;--popover-foreground:#ECEAE4;
@@ -148,7 +148,7 @@ html{scroll-behavior:smooth}
 body{font-family:var(--font-sans);background:var(--background);color:var(--foreground);-webkit-text-size-adjust:100%}
 .mono{font-family:var(--font-mono);font-size:12px;line-height:1;letter-spacing:.08em;text-transform:uppercase}
 .num{font-family:var(--font-sans);font-weight:600;letter-spacing:-.045em;line-height:.9;font-variant-numeric:tabular-nums;white-space:nowrap}
-.plate{background:url(/img/stone_t.jpg) center/cover}
-.plate-dark{background:url(/img/stone_d.jpg) center/cover}
+.plate{background:#E2DFD7}
+.plate-dark{background:#141213}
 .led{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--led);margin-right:10px;vertical-align:1px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}

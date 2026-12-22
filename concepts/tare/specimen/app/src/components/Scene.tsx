@@ -33,16 +33,15 @@ export function Scene() {
     return () => { clearTimeout(t); tween.scrollTrigger?.kill(); tween.kill() }
   }, [])
   return (
-    <section ref={sec} id="parts" className="plate relative h-svh overflow-hidden" aria-labelledby="parts-h">
+    <section ref={sec} id="parts" className="relative h-svh overflow-hidden bg-background" aria-labelledby="parts-h">
       <div className="absolute left-5 top-28 max-w-[80vw] md:left-12">
-        <p className="mono">Parts</p>
-        <h2 id="parts-h" className="mt-4 text-[clamp(40px,6vw,88px)] font-semibold leading-[.95] tracking-[-.04em]">Four parts.<br />One number.</h2>
+        <h2 id="parts-h" className="text-[clamp(36px,4.6vw,72px)] font-semibold leading-[.95] tracking-[-.045em]">What is inside.</h2>
       </div>
       <canvas ref={cv} width={880} height={660} role="img" aria-label="The scale lifts apart into its pan, load cell, circuit board and base."
         className="absolute left-1/2 top-1/2 h-auto w-[130vw] -translate-x-1/2 -translate-y-[52%] md:w-[min(96vw,1200px)]" />
-      <ol className="mono absolute bottom-6 left-5 right-5 grid gap-2 md:left-auto md:right-12 md:min-w-[300px]">
+      <ol className="absolute bottom-6 left-5 right-5 grid gap-2 md:left-auto md:right-12 md:min-w-[300px]">
         {PARTS.map(([a, b], i) => (
-          <li key={a} className={"flex justify-between gap-5 border-t border-foreground/40 pt-2 transition-opacity " + (i === on ? "opacity-100" : "opacity-60")}><span>{a}</span><span>{b}</span></li>
+          <li key={a} className={"text-[13px] flex justify-between gap-5 border-t border-foreground/40 pt-2 transition-opacity " + (i === on ? "opacity-100" : "opacity-70")}><span>{a}</span><span>{b}</span></li>
         ))}
       </ol>
     </section>

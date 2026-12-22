@@ -27,3 +27,8 @@ Type check and production build; desktop and phone screenshots through the full 
 Real phone, Lighthouse or axe, numeric contrast check, interrupt-ui on the scroll sequence, frame budget on a mid-range phone, reduced-motion on this React build.
 ## Known gaps
 Take-apart frames are 880 x 660 placeholders (sharp set still rendering). Model images are sharp 2000 px renders with feathered edges; the Pocket image is an upscaled earlier render. All specifications are invented and labelled concept.
+
+## Round 2 (Dec 22, 10:30 PM): flat, type-led, against the mentors
+Side-by-side with .raw, Obys, Kopetzki and Lebedev found a store template with card shadows, glass blur, icon list, 3-up cards, slogan copy and a texture background. Rebuilt: flat bone ground, huge headline with the object overlapping it, small quiet controls (radius 10, 44 px high), no card shadows, no icons, plain copy, no texture except none. Objects re-rendered in soft studio light (seam line, printed label, softbox and strip light, smoked-to-clear glass), cropped and sized so Pocket, Bench and Lab are believable next to each other; take-apart frames re-rendered in the same light.
+Checks run: axe-core WCAG 2.2 A and AA, 0 violations (whole page, desktop); pear reading settles to 178.20 g; resolution 12.35 g; add to cart updates header; tsc and build; anti-slop 0 occurrences, 4 density advisories; no console errors; phone screenshots.
+Not run: real phone, Lighthouse, frame rate on a mid-range phone, reduced-motion on this build, interrupt-ui.
