@@ -27,8 +27,8 @@ export function Ask({ trigger }: { trigger: ReactElement }) {
           <div className="grid gap-2"><Label htmlFor="site">Your website</Label><Input id="site" required placeholder="yourbusiness.com" value={site} onChange={e => setSite(e.target.value)} /></div>
           <div className="grid gap-2"><Label htmlFor="email">Your email</Label><Input id="email" type="email" required autoComplete="email" placeholder="you@yourbusiness.com" value={email} onChange={e => setEmail(e.target.value)} /></div>
           <div className="flex flex-wrap gap-2">
-            <Button type="submit" className="rounded-sm">Open email</Button>
-            <Button type="button" variant="outline" className="rounded-sm" onClick={() => { navigator.clipboard?.writeText(MAIL); toast("Copied", { description: MAIL }) }}>Copy address</Button>
+            <Button type="submit" >Open email</Button>
+            <Button type="button" variant="outline"  onClick={() => { navigator.clipboard?.writeText(MAIL); toast("Copied", { description: MAIL }) }}>Copy address</Button>
           </div>
         </form>
       </DialogContent>

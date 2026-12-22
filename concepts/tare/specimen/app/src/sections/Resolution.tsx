@@ -9,14 +9,14 @@ export function Resolution() {
   const d = STEPS.find(s => s[0] === pick[0])![1]
   const shown = Number(TRUE_WEIGHT.toFixed(d))
   return (
-    <section id="resolution" className="plate relative px-5 py-24 md:px-12 md:py-32" aria-labelledby="res-h">
-      <div className="mx-auto grid max-w-[1440px] gap-10 md:grid-cols-[1fr_1fr] md:items-end">
+    <section id="resolution" className="mx-auto max-w-[1440px] px-5 py-16 md:px-12 md:py-24" aria-labelledby="res-h">
+      <div className="plate grid gap-10 rounded-[32px] p-8 ring-1 ring-foreground/10 md:grid-cols-[1fr_1fr] md:items-end md:p-14">
         <div>
           <p className="mono">Resolution</p>
           <h2 id="res-h" className="mt-4 text-[clamp(44px,7vw,110px)] font-semibold leading-[.92] tracking-[-.045em]">Down to a hundredth of a gram.</h2>
           <p className="mt-6 max-w-[40ch] text-lg text-muted-foreground">The same object, three ways. Pick how finely the scale reads it.</p>
           <ToggleGroup value={pick} onValueChange={(g: string[]) => setPick([g.filter(x => x !== pick[0])[0] ?? pick[0]])} aria-label="Resolution" className="mt-8">
-            {STEPS.map(([l]) => <ToggleGroupItem key={l} value={l} variant="outline" className="mono h-11 rounded-sm px-5 data-[pressed]:bg-foreground data-[pressed]:text-background">{l}</ToggleGroupItem>)}
+            {STEPS.map(([l]) => <ToggleGroupItem key={l} value={l} variant="outline" className="mono">{l}</ToggleGroupItem>)}
           </ToggleGroup>
         </div>
         <div>

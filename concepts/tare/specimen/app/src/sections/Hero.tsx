@@ -1,41 +1,65 @@
 import { useState } from "react"
+import { Timer, Usb, Wind } from "lucide-react"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { Button } from "@/components/ui/button"
+import { Badge } from "@/components/ui/badge"
 import { Settling } from "@/components/Settling"
+import { Ask } from "@/components/Ask"
+import { useCart } from "@/lib/cart"
+import { MODELS, eur, type ModelId } from "@/lib/data"
 
 const OBJECTS = [["Empty", 0], ["Coffee", 18], ["Pear", 178.2], ["Phone", 187]] as const
 
 export function Hero() {
-  const [v, setV] = useState<number>(205.43)
-  const [pick, setPick] = useState<string[]>(["Empty"])
+  const [id, setId] = useState<ModelId>("lab"), [pick, setPick] = useState("Empty")
+  const { add } = useCart()
+  const m = MODELS.find(x => x.id === id)!
+  const w = OBJECTS.find(o => o[0] === pick)![1]
   return (
-    <section id="weigh" className="plate relative flex min-h-svh flex-col overflow-hidden pt-16 md:h-svh md:min-h-[760px]" aria-labelledby="h1">
-      <div className="pointer-events-none absolute inset-y-0 left-[16%] w-px bg-foreground/40" /><div className="pointer-events-none absolute inset-y-0 right-[8%] hidden w-px bg-foreground/40 md:block" />
-      <div className="pointer-events-none absolute inset-x-0 top-[24%] h-px bg-foreground/40" />
-      <div className="relative mx-auto grid min-h-0 w-full max-w-[1440px] flex-1 gap-2 px-5 md:grid-cols-[5fr_6fr] md:px-12">
-        <div className="z-10 flex flex-col justify-center gap-5 py-4 md:py-8">
-          <p className="mono">Tare, precision scales</p>
-          <h1 id="h1" className="text-[clamp(48px,6.6vw,104px)] font-semibold leading-[.92] tracking-[-.045em]">Weight,<br />settled.</h1>
-          <p className="max-w-[34ch] text-lg text-foreground/80">A scale that shows its number only once it has stopped moving. Put something on the pan.</p>
-          <ToggleGroup value={pick} onValueChange={(g: string[]) => { const n = g.filter(x => x !== pick[0])[0] ?? pick[0]; setPick([n]); setV(OBJECTS.find(o => o[0] === n)![1]) }} aria-label="Place on the pan" className="flex-wrap">
-            {OBJECTS.map(([n, w]) => (
-              <ToggleGroupItem key={n} value={n} variant="outline" className="mono h-11 rounded-sm px-4 data-[pressed]:bg-foreground data-[pressed]:text-background">{n}{w ? ` ${w} g` : ""}</ToggleGroupItem>
-            ))}
-          </ToggleGroup>
-          <div className="flex flex-wrap gap-3"><Button render={<a href="#models" />} className="h-12 rounded-sm px-6 text-base">See the models</Button><Button render={<a href="#resolution" />} variant="outline" className="h-12 rounded-sm px-6 text-base">How fine is a hundredth?</Button></div>
-        </div>
-        <div className="relative order-first h-[34vh] md:order-none md:h-full">
-          <div className="absolute left-1/2 top-1/2 aspect-[1600/1100] w-[125%] -translate-x-1/2 -translate-y-[42%] md:left-[46%] md:w-[112%] md:-translate-y-[46%]">
-            <div className="absolute left-[12%] top-[66%] h-[11%] w-[78%] rounded-full bg-black/45 blur-[14px]" aria-hidden="true" />
-            <img src="/img/hero.webp" alt="A black precision scale with a brushed steel pan on a concrete surface." className="absolute inset-0 h-full w-full" width={1600} height={1100} />
+    <section id="weigh" className="mx-auto max-w-[1440px] px-5 pb-16 pt-[120px] md:px-12 md:pb-24 md:pt-[136px]" aria-labelledby="h1">
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-14">
+        {/* media */}
+        <div className="plate relative isolate aspect-[4/3.4] overflow-hidden rounded-[32px] shadow-[0_1px_2px_rgba(20,18,19,.08),0_24px_48px_-24px_rgba(20,18,19,.35)] ring-1 ring-foreground/10 sm:aspect-[4/3]">
+          <img key={m.id} src={m.img} alt={m.alt} width={2000} height={1500} className="absolute inset-x-0 top-[2%] mx-auto w-[92%] animate-in fade-in zoom-in-[.985] duration-500 md:top-0 md:w-[88%]" />
+          <div className="absolute inset-x-5 bottom-5 flex items-end justify-between gap-4 md:inset-x-8 md:bottom-7">
+            <div className="rounded-2xl bg-background/90 px-5 py-4 shadow-[0_8px_24px_-12px_rgba(20,18,19,.4)] backdrop-blur-md">
+              <Settling value={w || 0} digits={m.digits} className="text-[clamp(44px,5.4vw,84px)]" />
+              <p className="mono mt-2"><span className="led" />Stable &middot; Net</p>
+            </div>
+            <Badge variant="outline" className="mono hidden h-8 rounded-full bg-background/85 px-4 backdrop-blur-md sm:inline-flex">Concept, not a client</Badge>
           </div>
         </div>
+        {/* buy box */}
+        <div className="flex flex-col gap-6 lg:py-4">
+          <div>
+            <p className="mono text-muted-foreground">Precision scales</p>
+            <h1 id="h1" className="mt-3 text-[clamp(44px,5.2vw,80px)] font-semibold leading-[.95] tracking-[-.045em]">Tare {m.name}</h1>
+            <p className="mt-4 max-w-[38ch] text-lg text-foreground/80">{m.tagline}</p>
+          </div>
+          <div className="flex items-center gap-3"><p className="text-4xl font-semibold tracking-[-.03em] tabular-nums">{eur(m.price)}</p><Badge variant="secondary" className="mono h-7 rounded-full px-3">Concept price</Badge></div>
+          <div className="grid gap-3">
+            <p id="model-l" className="mono text-muted-foreground">Model</p>
+            <ToggleGroup value={[id]} onValueChange={(g: string[]) => { const n = g.find(x => x !== id) as ModelId | undefined; if (n) setId(n) }} aria-labelledby="model-l" className="w-full">
+              {MODELS.map(x => <ToggleGroupItem key={x.id} value={x.id} variant="outline" className="mono flex-1">{x.name}</ToggleGroupItem>)}
+            </ToggleGroup>
+          </div>
+          <div className="grid gap-3">
+            <p id="pan-l" className="mono text-muted-foreground">Place on the pan</p>
+            <ToggleGroup value={[pick]} onValueChange={(g: string[]) => { const n = g.find(x => x !== pick); if (n) setPick(n) }} aria-labelledby="pan-l" className="flex-wrap">
+              {OBJECTS.map(([n, g]) => <ToggleGroupItem key={n} value={n} variant="outline" className="mono">{n}{g ? ` ${g} g` : ""}</ToggleGroupItem>)}
+            </ToggleGroup>
+          </div>
+          <div className="grid gap-3 pt-2">
+            <Button size="lg" className="w-full" onClick={() => add(id)}>Add to cart <span aria-hidden="true">&middot;</span> {eur(m.price)}</Button>
+            <Ask trigger={<Button size="lg" variant="outline" className="w-full">Ask for a first look</Button>} />
+          </div>
+          <ul className="grid gap-4 border-t border-border pt-6">
+            {([[Timer, "Shows its number only when still", "About 40 readings a second; ten that agree."], [Wind, "Reads in still air", m.id === "lab" ? "A glass shield keeps drafts off the pan." : "Place it away from open windows."], [Usb, "Powered over USB-C", "No batteries to find."]] as const).map(([I, a, b]) => (
+              <li key={a} className="grid grid-cols-[40px_1fr] gap-4"><span className="grid size-10 place-items-center rounded-full bg-secondary"><I className="size-[18px]" aria-hidden="true" /></span><div><p className="font-semibold">{a}</p><p className="text-muted-foreground">{b}</p></div></li>
+            ))}
+          </ul>
+        </div>
       </div>
-      <div className="relative z-10 mx-auto flex w-full max-w-[1440px] items-end justify-between gap-4 px-5 pb-5 md:px-12">
-        <div><Settling value={v} digits={2} className="text-[clamp(56px,8vw,120px)]" /><p className="mono mt-3"><span className="led" />Stable &middot; Net &middot; Lab 0.01 g</p></div>
-        <p className="mono hidden pb-1 md:block">Concept, not a client</p>
-      </div>
-      <p aria-hidden="true" className="pointer-events-none absolute -bottom-[.2em] right-[2vw] hidden select-none text-[clamp(120px,17vw,270px)] font-bold leading-[.8] tracking-[-.045em] md:block">Tare</p>
     </section>
   )
 }
