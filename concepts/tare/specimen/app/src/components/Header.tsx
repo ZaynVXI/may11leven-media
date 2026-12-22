@@ -19,11 +19,11 @@ export function Header() {
   return (
     <header className={cn("fixed inset-x-0 top-0 z-40 transition-colors duration-200", scrolled ? "bg-background" : "bg-transparent")}>
       <div className="mx-auto flex h-[68px] max-w-[1440px] items-center justify-between px-5 md:px-10">
-        <a href="#top" className="rounded-md py-2 text-[22px] font-semibold tracking-[-.05em] outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background" aria-label="Tare, home">Tare</a>
-        <nav className="hidden items-center gap-1 rounded-[12px] bg-foreground px-1.5 py-1.5 md:flex" aria-label="Sections">
+        <a href="#top" className="inline-flex min-h-11 min-w-11 items-center rounded-md text-[22px] font-semibold tracking-[-.05em] outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background" aria-label="Tare, home">Tare</a>
+        <nav className="hidden items-center gap-0.5 rounded-[14px] bg-foreground p-1 md:flex" aria-label="Sections">
           {LINKS.map(([l, id]) => (
             <a key={id} href={"#" + id} aria-current={active === id ? "location" : undefined}
-              className={cn("flex h-9 items-center rounded-[8px] px-3.5 text-[13px] font-medium text-background/70 outline-none transition-colors duration-150 hover:text-background focus-visible:ring-2 focus-visible:ring-background", active === id && "bg-background text-foreground hover:text-foreground")}>{l}</a>
+              className={cn("flex h-11 items-center rounded-[8px] px-3.5 text-[13px] font-medium text-background/70 outline-none transition-colors duration-150 hover:text-background focus-visible:ring-2 focus-visible:ring-background", active === id && "bg-background text-foreground hover:text-foreground")}>{l}</a>
           ))}
         </nav>
         <div className="flex items-center gap-1">
