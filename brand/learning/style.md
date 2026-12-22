@@ -413,3 +413,24 @@ Sources: our refs `satto-01.jpg` and `satto-09.jpg` (never studied before) besid
   - Filters are plain words in a list, the selected one on a grey bar; no chips, no dropdowns. The view switch is two words.
 - **How they present it on Instagram:** paired states in one tile (index view over the player view), or the logo alone on black, so a viewer sees the system before any project.
 - **Try this week:** build a client's wordmark from the unit their grid already uses (a dot, a square, a stitch), and make any index a table where exactly one row is inverted and its picture floats over the list. Applied today in Paa: the roof list is seven equal cells and the chosen one is the only white cell.
+
+## Qclay: the newest shots, and proof written as a before and after (rotation)
+Sources: dribbble.com/qclay (profile list, a stored copy), and three new tiles saved to `brand/refs/qclay/`: `qclay-dec-bloomstay.png` (Bloomstay, boutique hotel platform), `qclay-dec-restaurant-cert.png` (ERRA, restaurant certification) and `qclay-dec-dial-plus.png` (Dial.Plus, AI call management). qclay.design was refused by our web tool. The Bloomstay tree is very likely generated imagery and ERRA has hands and a head seen from above: structure only, nothing reused.
+- **What they posted lately (newest first):** Crypto Presale Campaign, Restaurant Certification (ERRA), Dial.Plus, Bloomstay, Ostremwood (architecture), Axion Capital, a Forex and crypto platform, a crypto wallet app, an AI museum guide, Vornholt and Orion (architecture) and their own studio site. Half are finance, a third architecture: they post in clusters by sector.
+- **Measured colour (6-colour quantise):** Bloomstay: slate #3E3F46, sky #E1EBF2, white #FFFFFF, steel #778A9C, warm white #FAF8F6, stone #BAB3A8. ERRA: oat #E8E5E1, forest #2D3A33, olive grey #62605A, clay #847869, paper #F2F0EE, ash #C7C3BD. Both are two neutrals plus one deep colour from the sector (sky for travel, forest for food and health).
+- **Typography:** one neo-grotesk at one weight for headlines, with the second half of a sentence greyed ("ERRA is the first independent, nonprofit certification *for restaurant and food service health*"); small mono labels in brackets ("[ 1.0 ]", "[ HOTELS & RESIDENCES ]", "[ CASE STUDY 01 ]"); huge numerals with a raised small "%" (75, 45, 60).
+- **Grid:** a 12-column web grid with very wide margins; headlines centred, body set narrow under them; the giant wordmark (BLOOMSTAY) runs edge to edge and is cut by the frame's bottom.
+- **Ideas:**
+  - Proof as a sentence with its before and after: "At Casa Lumen, a 19th-century townhouse became a 42-room hotel. Occupancy rose from 61% to 88% in two seasons." Then a bar list of revenue per room by property with the change (+31%, +24%, +18%, +12%).
+  - The hard fact sits in the header: "hello@bloomstay.co · Lisbon 14:48:32", an "EN / PT" switch.
+  - ERRA says what it does not do, next to its claim: "We have no financial stake in what passes."
+  - The product is shown in use inside the page (a guest app card "Welcome back… Tap to unlock your room").
+- **How they present it on Dribbble:** a collage of five or six crops at different scales, one phone among them, the hero repeated at desktop and phone size, so the system reads before any single screen.
+- **Try this week:** every proof line we write gets its before, its after and its period in one sentence ("from 61% to 88% in two seasons"), and every claim of independence gets the sentence that says what we don't gain. Applied today in Binyebwa: "Parts in 100, by weight" sits under the lids, and the photo says "Stand-in photo".
+
+## Feed check (Tue, Buffer "My organization", read only; Metricool not pulled after earlier 403s)
+- **Instagram queue:** only three tiles are scheduled: the Tare reel (today, 6:00 PM Vienna), the Christmas still (25 Dec, 10:00 AM) and the New Year still (1 Jan, 10:00 AM). Nothing after 1 Jan, so the next nine tiles can't be checked; six slots are open.
+- **Flag 1:** the Christmas and New Year tiles share the same device and palette (pale grey field, one red dot, small type bottom left). Back to back on the grid they read as one tile twice. Keep one of them light and give the other a dark field (the 365-dot grid would read well as black dots on near-black with one red), or move one to Stories.
+- **Flag 2:** service rotation: after the Tare reel (02 web), both seasonal tiles are studio brand. The first January tiles should be 04 packaging (Binyebwa is a candidate, as a concept with a native-speaker check on the name) and 05/06 AI.
+- **One focal point and clean covers:** both seasonal stills pass (one object each). The Tare cover wasn't visible from the queue data.
+- **LinkedIn and Facebook:** five LinkedIn documents and posts through 7 Jan rotate 05 AI automation, 06 AI agents and 02 web; Facebook carries the two seasonal posts. No breaks found.

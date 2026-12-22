@@ -190,3 +190,5 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **dribbble.com/ArtemiyLebedev**: Artemii Lebedev's launch films (the profile page loads from here and lists publish dates; the film files come from the CDN).
 - **blog.mean.ceo (monthly "Web Design Trends" round-ups)**: a dated monthly list with its sources linked; useful to check what's being named, but open the cited pages before quoting.
 - **wearemotto.com/portfolio/<client>**: Motto's case pages read as text through our web tool (stored copies); each now has a "Visual View" and a "Reading View". Images still need the built-in browser.
+- **dribbble.com/qclay**: Qclay's recent shots load as a stored copy (titles, shot links, CDN tiles); tiles download from cdn.dribbble.com at 1600 px. They post in sector clusters (finance, architecture), useful for sector research before a pitch.
+- **wearemotto.com/work**: the full list of Motto's case studies (62 links) with a sector tag each; read as a stored copy. The fastest way to find an unstudied case.

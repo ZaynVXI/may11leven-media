@@ -74,3 +74,5 @@ This works with the 19 Nov correction above: length still follows the content, s
 
 ## Add to the skill: the slot inside the sentence changes, the words hold still (PXDX HUSH)
 In any list where each row is a sentence (programme, collection, rooms, plans), put the answer inside the line as a slot at cap height (time, price, seats, a swatch), attach the arrow to it, and animate only the slot: on hover or when the data updates, the slot's contents swap (fade 0.12 s, 4 px rise) while the words never move. Reel cut: hold the list still and let the slots tick over one by one. Applied in Inanga Room.
+
+- Add to the skill (from PXDX Ramu, studied in pxdx.md): on any packaging or food brand page, the mark is the part of the product people look at first (the lid, the cap, the seal), drawn as one letter of the name, and that part carries the product's one fact in numbers. Motion follows: the only thing that moves is that part (the lid turns a quarter, 0.42 s, one ease), and nothing moves under reduced motion.

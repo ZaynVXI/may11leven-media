@@ -236,3 +236,18 @@ Ref: `brand/refs/pxdx-trippin-in-3d/01.jpg` (dribbble.com/shots/24549838, "Tripp
 - **Caption and workflow / how they train Claude:** not readable from here.
 - **Imagery:** we take the palette method and the light only. No real car brands, no copy of the set.
 - **The one move we transform:** pick the colour set before anything else, then give each colour a job on the one object. Theirs is decoration; ours makes it information. In Paa Safaris (`brand/practice/thu-paa-after.jpg`), the whole fleet is sand and the pop-up roof is the only coloured part, one colour per car, named after a park, so a guest finds "the Manyara pink roof, door 04" in a car park.
+
+## Ramu, culinary web design: the brand page is a framed sheet, and the mark is one letter of the name
+Ref: `brand/refs/pxdx-ramu/01.jpg` (dribbble.com/shots/24549725, "Ramu - culinary web design", 2000 x 1600). Picked as the newest unstudied shot on dribbble.com/PXDX (the profile list loaded as a stored copy; the shot page itself was refused by our web tool, so the caption, tags and any other slides weren't readable). Still unstudied on the profile: Bento Box (record label, ramen delivery, antivirus, film fest) and Aloha. The ramen-delivery tile is saved too (`brand/refs/pxdx-bento-ramen/01.jpg`, 3D food under three UI cards), for later.
+- **Product idea and problem:** a homepage for an invented Japanese food company (instant noodles and home sushi kits, "founded in 1999"). The problem a page like this solves: a packaged-food brand needs to feel like a maker with a home, not a supermarket shelf.
+- **Structure (one 5:4 frame):** a pink page set as a sheet on a red-orange mat (#C9462A mat, #F4C3CC sheet, ink #371C13 measured). Header: a round mark (a lower-case "ā" in an outlined capsule), five nav words in caps, one black pill "SHOP". A huge wordmark "RāMU®" in a heavy grotesk, one caps paragraph under it, two photo cards with a "NEW IN" pill each, labelled "NOODLES +" and "RECIPES +". A ruled footer: "Shipping worldwid[e]" with a box icon, a Japanese phrase in the centre ("とてもおいしい", very tasty), the company address on the right.
+- **UI details (checked against ui-details.md):**
+  - The mark is cut from the wordmark: the "ā" with its macron is both the logo and the pronunciation (detail 6, labels live inside the control, in brand form).
+  - Category labels are a word and a plus, set in a condensed heavy cut, so the card's caption is also its button.
+  - Two photos, both with real hard light (low sun across a table, a window shadow on a wall). The light is the warmth; the type stays cold.
+  - The footer carries three truths in three columns: how it ships, a line in the brand's language, where the maker is.
+  - Weak spots: a real Nissin cup sits in the hero photo; "NEW IN" says nothing; "WORLDWILD" is a typo; the caps paragraph is hard to read at length.
+- **Motion:** still. The obvious loop: the plus on a card turns to a cross when its card opens.
+- **Caption, workflow, how they train Claude:** not readable from here.
+- **Imagery:** their photos may be stock or generated; we take the structure only. No real-brand products in our frames.
+- **The one move we transform:** the mark is the one thing on the product a buyer looks at first, drawn as one letter of the name. Ramu's is the accented "ā"; ours, in today's Binyebwa practice (`brand/practice/tue-binyebwa-after.jpg`), is the jar lid seen from above, with the "b" inside the knurled rim. The same lid carries the mix in numbers (100 groundnut, 0 simsim, 0 flour), so the logo, the favicon and the truth are one object.

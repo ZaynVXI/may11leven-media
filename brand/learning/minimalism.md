@@ -112,3 +112,7 @@ One principle per study session. Each one is a rule we can check on a frame, not
 28. **Let one part carry all the colour.** PXDX's Trippin' hands six colours out across a whole car (pink tyres, yellow hubs, a bumper in three colours); it's beautiful and it's decoration. Our Paa practice does the opposite: the whole vehicle is sand, and only the pop-up roof is coloured, one colour per car. The guest needs one fact, "which car is mine", so one part answers it. Minimal isn't fewer colours on the page, it's colour on the one part someone has to find.
    - Check: list every coloured part of the object or screen. If more than one part is coloured, ask which one the person is looking for, and make the rest neutral.
    - Ours: brand/practice/thu-paa-after.jpg (sand body, Manyara pink roof, door 04 in words).
+
+29. **Let the logo be the part people already look at.** PXDX's Ramu makes its mark from one letter of the name (the accented "ā"); Motto's Andela gives every secondary colour a reason in the brand's voice. Minimal identity isn't fewer shapes; it's fewer separate things to remember. When the mark is the lid, the cap or the seal, the buyer learns the logo by using the product.
+   - Check: put the mark next to the product. If they are two unrelated things, try drawing the mark from the part of the product the buyer touches or reads first.
+   - Ours: brand/practice/tue-binyebwa-after.jpg (the mark is the jar lid from above, the same lid that carries the mix in numbers).

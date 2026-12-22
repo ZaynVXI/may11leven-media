@@ -148,3 +148,21 @@ Blocked or unreadable from the workspace this time: dribbble.com/shots/popular (
    - The move: fix the type, grid and material; let colour vary by campaign, product or unit, and give each colour one job.
    - Fits: 01 brand identity, 04 packaging (one colour per flavour or size), 07 social (one colour per series). Visual languages: Bright consumer, Type poster.
    - Ours: Paa Safaris (practice) keeps the whole fleet sand and lets the roof colour change per car, named and numbered.
+
+## Sweep: two neutrals for money, proof as a before and after, food trust told as a standard
+Read this time: Awwwards' Sites of the Day listing and two /sites/ pages (stored copies), dribbble.com/qclay and dribbble.com/PXDX (profile lists, stored copies), three Qclay tiles from the CDN. Refused by our web tool and not retried (no bypass): the live Autopilot and Baseline sites, Dribbble popular, godly.website, land-book.com, siteinspire.com, minimal.gallery, refero.design, designspells.com, Behance, httpster, lapa.ninja, onepagelove. Mobbin not opened.
+1. **Money products win on two neutrals.**
+   - Sources: awwwards.com/sites/autopilot (OFF+BRAND, Site of the Day 21 Dec 2026): palette #FCFCFC and #0D0D0D only, for a copy-investing platform; awwwards.com/sites/baseline-studio (20 Dec 2026): #FFFFFF and #131313. Qclay's newest ten shots are half finance, and the best of them keep colour for the data.
+   - The move: chrome in white and near-black; colour appears only where the data has a meaning (gain, loss, the chosen fund).
+   - Fits: 02 web, 03 app (fintech, savings groups, mobile money). Visual languages: Swiss data, Terminal and ops.
+   - Ours: a chama (savings group) app where the only colour on the screen is the week's contribution, green when paid, and nothing else is tinted.
+2. **Proof is a sentence with its before, its after and its period.**
+   - Sources: dribbble.com/shots/27988930 (Qclay, Bloomstay): "Occupancy rose from 61% to 88% in two seasons", then revenue per room by property with the change (+31% to +12%); dribbble.com/shots/27997103 (Qclay, ERRA): three giant figures (75, 45, 60) each with its population in small type under it.
+   - The move: no bare percentage; every number carries what it measured, from when to when, and of whom.
+   - Fits: 02 web, 05 AI automation, 06 AI agents (results pages), 07 social (proof posts). Visual languages: Warm editorial, Swiss data.
+   - Ours: a Kigali hotel case page says "direct bookings from 18% to 31% of nights, Jan to Jun" or it doesn't use the number (and only with the client's data).
+3. **Food trust is told as a standard you can read.**
+   - Sources: dribbble.com/shots/27997103 (Qclay, ERRA): "We have no financial stake in what passes", "Looked at: sourcing, heavy metals, microplastics and food colorants", a step called "Assessment"; foodnavigator.com, "Scan it, savour it, save it: 2027's packaging trends" (Dec 2026; title only, not read): packs that answer a scan.
+   - The move: the pack or page says what was checked and what wasn't, in plain numbers, where the buyer looks first.
+   - Fits: 04 packaging, 01 brand identity, 02 web. Visual languages: Warm editorial, Tactile object.
+   - Ours: Binyebwa (practice) prints the mix on the lid in parts per 100; the next step is a scan on the lid that opens the batch's test sheet.

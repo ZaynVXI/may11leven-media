@@ -249,3 +249,20 @@ Sheets: `brand/refs/reels/reel-277b93b5.jpg`, `brand/refs/reels/reel-2a8e56ce.jp
   - Sound and cover: not available; the cover is any frame, because every frame is a full board.
   - Take: a brand-book reel can be one fixed grid where each cell is one rule of the brand moving on its own beat. Ours for Paa: four cells (the roof colour cycling through seven, the door number counting, the guest message typing, the sand swatch still), about 8 s, so its length follows the seven roofs.
 - **External: Instagram's November and December changes (blog.chatplace.io/en/instagram-update-what-changed, 10 Dec 2026).** Stories can now be edited (text, music, stickers, drawings) for 15 minutes after going live; and from 2 Dec, "Realistic AI content without an AI label can't be recommended to new people until the creator adds the label." For us: check the Story's text in the first minutes, and since we use no AI imagery, keep it that way; our renders and code drawings are not photorealistic AI content, but a realistic Blender render should still say "3D render" in the caption.
+
+## Study: a specimen sheet that turns; a laptop that scrolls once and then holds (reel-32fe667f, reel-33f52d12)
+- **reel-32fe667f (mineral specimens):**
+  - **Hook:** frame one is already full: a white field with stones laid out like a museum tray, each with a tiny two-line label at its top right. Nothing to wait for.
+  - **Cut rhythm:** no cuts. Every stone turns in place on its own axis at a slow rate, so the sheet "breathes"; the frame sheet shows the same frames twice, so it is a seamless loop.
+  - **Camera:** locked off, top-down, flat light, no shadow; the stones are 3D scans (photogrammetry), the only colour is one green mineral among greys.
+  - **Type in and out:** none moves; the labels are fixed and tiny. The type is a caption, not a hook.
+  - **Transitions and sound:** none visible; sound not readable from a frame sheet.
+  - **Cover:** any frame works, because nothing changes but the angle.
+- **reel-33f52d12 (laptop on taupe, a furniture site):**
+  - **Hook:** a centred laptop, dark hero "New: SQ Oval Coffee Table." on a warm taupe field.
+  - **Cut rhythm:** one pass in the first half (hero, product page, product list, an Instagram-style profile, a dark overlay, back to the hero), then the hero holds for the whole second half. The hold is half the reel.
+  - **Camera:** locked, front-on, a soft contact shadow; the laptop never moves, the screen does.
+  - **Type, transitions, sound:** only the site's own type; page changes are straight cuts with one dim-to-dark step; sound not readable.
+  - **Cover:** the dark hero, which is also the last frame, so the loop and the cover are one image.
+- **External: Instagram limits reach for unlabelled realistic AI content (online-tech-tips.com, from 2 Dec 2026):** realistic AI photos, video and audio without an AI label stop being recommended to non-followers (posts stay up; repeat accounts can lose recommendations for the whole profile). The test is whether a viewer could take it for a real recording. Our rule (no AI imagery, real or rendered only) now protects reach as well as truth; a Blender render that could pass for a photo should still say "Render" on the tile.
+- **For us:** a product range reel can be a specimen sheet: every item on one white tray, each turning in place, one labelled, no cuts (fits a packaging range, like Binyebwa's two lids turning a quarter). A site reel can do one honest pass and then hold the hero; the held frame is the cover.
