@@ -55,3 +55,6 @@ Known: the Lab shield still reads a little floaty (grounding proof from Eleven p
 Scored 7.8 by Eleven on captures. Fixed: Pocket and Bench now pictured in the compare table and phone cards, to scale (104, 152, 230 mm); take-apart canvas larger; hero stacks on tablets under 1280 px so the reading and buy box sit together; Lab hero with the shield seated in channels (collars at the post feet).
 Checks run: tsc, build, axe WCAG 2.2 A and AA, Lighthouse mobile, overflow at 1440, 1280, 1024, 820, 390. Clarified for Eleven: the "empty run" in full-page captures is the scroll-pin spacer; real scroll is pinned, reduced motion shows the end frame.
 Not run: real phone, VoiceOver/NVDA, mid-range frame rate.
+
+## Round 7 (Dec 23, 3:00 PM): premium posture
+Zayn: "We're a premium brand so from now on only premium products." Concept prices raised to premium: Pocket 149, Bench 289, Lab 489 (euros, incl. VAT, invented). No discount or value framing anywhere on the page.
