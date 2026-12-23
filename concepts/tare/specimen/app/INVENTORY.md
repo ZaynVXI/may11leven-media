@@ -50,3 +50,8 @@ Lab, Bench and Pocket rebuilt in Blender from one script (concepts/tare/render/l
 Copy humanized (FAQ, feature heading, care text). Checks run: tsc, build, axe WCAG 2.2 A and AA 0 violations, Lighthouse mobile 100 / 100 / 100 / 100 (LCP 0.8 s, CLS 0, TBT 60 ms), pear reading 178.2 g, no horizontal overflow at 390 px, no console errors.
 Not run: real phone, VoiceOver, frame rate on a mid-range phone, reduced motion on this build.
 Known: the Lab shield still reads a little floaty (grounding proof from Eleven pending).
+
+## Round 6 (Dec 23, 2:50 PM): Eleven's QA fixes
+Scored 7.8 by Eleven on captures. Fixed: Pocket and Bench now pictured in the compare table and phone cards, to scale (104, 152, 230 mm); take-apart canvas larger; hero stacks on tablets under 1280 px so the reading and buy box sit together; Lab hero with the shield seated in channels (collars at the post feet).
+Checks run: tsc, build, axe WCAG 2.2 A and AA, Lighthouse mobile, overflow at 1440, 1280, 1024, 820, 390. Clarified for Eleven: the "empty run" in full-page captures is the scroll-pin spacer; real scroll is pinned, reduced motion shows the end frame.
+Not run: real phone, VoiceOver/NVDA, mid-range frame rate.
