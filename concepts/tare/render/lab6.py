@@ -1,0 +1,101 @@
+import bpy,sys,math,os
+from mathutils import Vector
+out=sys.argv[-4];W=int(sys.argv[-3]);H=int(sys.argv[-2]);S=int(sys.argv[-1])
+TXT=os.environ.get('TXT','0.000');PEAR=os.environ.get('PEAR')=='1';EL=float(os.environ.get('EL','17'));AZ=float(os.environ.get('AZ','-28'));LENS=float(os.environ.get('LENS','85'));OPEN=float(os.environ.get('OPEN','5'));E=float(os.environ.get('EXPL','0'));DD=float(os.environ.get('D','62'));TGT=[float(x) for x in os.environ.get('TGT','0,0,3.3').split(',')]
+def lin(h):
+    h=h.lstrip('#');c=[int(h[i:i+2],16)/255 for i in (0,2,4)]
+    return tuple((x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4) for x in c)+(1,)
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc=bpy.context.scene;sc.render.engine='CYCLES';sc.cycles.samples=S;sc.cycles.use_denoising=True;sc.cycles.device='CPU'
+sc.render.resolution_x=W;sc.render.resolution_y=H;sc.render.film_transparent=True
+sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast'
+sc.cycles.max_bounces=12;sc.cycles.glossy_bounces=6;sc.cycles.transmission_bounces=10;sc.cycles.transparent_max_bounces=10
+def P(m):return m.node_tree.nodes['Principled BSDF']
+def mat(name,col,rough=.5,metal=0,coat=0):
+    m=bpy.data.materials.new(name);m.use_nodes=True;b=P(m)
+    b.inputs['Base Color'].default_value=lin(col);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal
+    if coat:b.inputs['Coat Weight'].default_value=coat;b.inputs['Coat Roughness'].default_value=.1
+    return m
+def bump(m,tex,strength):
+    nt=m.node_tree;bm=nt.nodes.new('ShaderNodeBump');bm.inputs['Strength'].default_value=strength;nt.links.new(tex,bm.inputs['Height']);nt.links.new(bm.outputs['Normal'],P(m).inputs['Normal'])
+# machined aluminium, anodised graphite: fine grain, satin
+alu=mat('alu','#666B70',.3,.95)
+nt=alu.node_tree;n=nt.nodes.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=1200;n.inputs['Detail'].default_value=2;bump(alu,n.outputs['Fac'],.05)
+alu2=mat('alu2','#5A5F63',.42,.92)
+# brushed steel pan with concentric turning marks
+steel=mat('steel','#EEF0EF',.24,1)
+nt=steel.node_tree;wv=nt.nodes.new('ShaderNodeTexWave');wv.wave_type='RINGS';wv.rings_direction='Z';wv.inputs['Scale'].default_value=70;wv.inputs['Distortion'].default_value=1.5;wv.inputs['Detail'].default_value=3
+tc=nt.nodes.new('ShaderNodeTexCoord');nt.links.new(tc.outputs['Object'],wv.inputs['Vector']);bump(steel,wv.outputs['Fac'],.08)
+rr=nt.nodes.new('ShaderNodeMapRange');rr.inputs['To Min'].default_value=.2;rr.inputs['To Max'].default_value=.42;nt.links.new(wv.outputs['Fac'],rr.inputs['Value']);nt.links.new(rr.outputs['Result'],P(steel).inputs['Roughness'])
+rubber=mat('rub','#0B0C0D',.7)
+dglass=mat('dglass','#030404',.04,0,coat=1)
+lime=mat('lime','#D3F05A',.5);b=P(lime);b.inputs['Emission Color'].default_value=lin('#D3F05A');b.inputs['Emission Strength'].default_value=8
+dim=mat('dim','#D3F05A',.5);b=P(dim);b.inputs['Emission Color'].default_value=lin('#D3F05A');b.inputs['Emission Strength'].default_value=1
+glass=bpy.data.materials.new('glass');glass.use_nodes=True;nt=glass.node_tree
+for n in list(nt.nodes):nt.nodes.remove(n)
+tr=nt.nodes.new('ShaderNodeBsdfTransparent');tr.inputs['Color'].default_value=lin('#FBFDFC')
+gl=nt.nodes.new('ShaderNodeBsdfGlossy');gl.inputs['Roughness'].default_value=0.0;gl.inputs['Color'].default_value=(1,1,1,1)
+fr=nt.nodes.new('ShaderNodeFresnel');fr.inputs['IOR'].default_value=1.5
+mx=nt.nodes.new('ShaderNodeMixShader');ot=nt.nodes.new('ShaderNodeOutputMaterial')
+sc_=nt.nodes.new('ShaderNodeMath');sc_.operation='MULTIPLY';sc_.inputs[1].default_value=.3;nt.links.new(fr.outputs['Fac'],sc_.inputs[0]);nt.links.new(sc_.outputs['Value'],mx.inputs['Fac']);nt.links.new(tr.outputs['BSDF'],mx.inputs[1]);nt.links.new(gl.outputs['BSDF'],mx.inputs[2]);nt.links.new(mx.outputs['Shader'],ot.inputs['Surface'])
+mark=mat('mark','#9A9EA0',.55)
+def bev(o,w,seg=4):
+    md=o.modifiers.new('b','BEVEL');md.width=w;md.segments=seg;md.limit_method='ANGLE';md.angle_limit=math.radians(30)
+    bpy.ops.object.shade_smooth()
+def box(name,w,d,h,x,y,z0,m,b,seg=4):
+    bpy.ops.mesh.primitive_cube_add(size=1,location=(x,y,z0+h/2));o=bpy.context.object;o.name=name;o.scale=(w,d,h);bpy.ops.object.transform_apply(scale=True)
+    bev(o,b,seg);o.data.materials.append(m);return o
+def cyl(name,r,h,x,y,z0,m,b,v=160):
+    bpy.ops.mesh.primitive_cylinder_add(radius=r,depth=h,location=(x,y,z0+h/2),vertices=v);o=bpy.context.object;o.name=name;bev(o,b,4);o.data.materials.append(m);return o
+# --- Tare Lab, cm. footprint 15.2 x 15.2, 78 mm with the shield
+for sx in(-1,1):
+  for sy in(-1,1):cyl('foot',.5,.15,sx*6.2,sy*6.2,0,rubber,.03,48)
+box('base',15.2,15.2,1.1,0,0,.15,alu,.16,4)
+pcbm=mat('pcb','#1E4D3A',.45)
+box('pcb',11,11,.18,0,0,.55+E*4.5,pcbm,.03,2)
+box('cell',9,2.6,1.2,0,0,.7+E*8.5,steel,.1,4)
+box('plate',14.9,14.9,.5,0,0,1.25+E*13,alu2,.1,4)
+# front display strip and two touch zones
+box('bezel',6.6,.1,.62,-1.4,-7.62,.42,rubber,.04,2)
+box('disp',6.3,.08,.5,-1.4,-7.66,.48,dglass,.03,2)
+bpy.ops.object.text_add(location=(1.6,-7.72,.5),rotation=(math.pi/2,0,0));t=bpy.context.object;t.data.body=TXT;t.data.size=.42;t.data.align_x='RIGHT';t.data.materials.append(lime)
+bpy.ops.object.text_add(location=(-4.5,-7.72,.78),rotation=(math.pi/2,0,0));t=bpy.context.object;t.data.body='STABLE  g';t.data.size=.14;t.data.materials.append(dim)
+for i,xx in enumerate((4.6,5.9)):cyl('touch',.32,.06,xx,-7.62,.72,mark,.015,48).rotation_euler=(math.pi/2,0,0)
+bpy.ops.object.text_add(location=(-6.9,-7.72,1.9),rotation=(math.pi/2,0,0));t=bpy.context.object;t.data.body='TARE';t.data.size=.34;t.data.materials.append(mark);t.location=(-6.9,-7.43,1.38)
+# pan on a stand
+cyl('stand',.7,.55,0,0,1.75+E*17,alu,.05,64)
+cyl('pan',5.0,.2,0,0,2.3+E*19,steel,.05,200)
+# draft shield: thin glass in a slim frame
+gx=6.2;gz=1.75+E*26;gh=6.0;t=.3
+for (w,d,x,y) in [(12.4,t,0,-gx),(12.4,t,0,gx),(t,12.4,-gx,0),(t,12.4,gx,0)]:
+    box('pane',w,d,gh-.2,x,y,gz+.1,glass,.025,2)
+for sx in(-1,1):
+  for sy in(-1,1):box('post',.5,.5,gh,sx*gx,sy*gx,gz,alu,.04,3)
+box('toppane',13.0,13.0,t,0,OPEN,gz+gh,glass,.025,2)
+if PEAR:
+    pm=mat('pear','#C7CF4A',.45)
+    prof=[(0,0),(1.2,.08),(2.0,.8),(2.3,1.7),(2.05,2.7),(1.55,3.6),(1.2,4.5),(1.05,5.5),(.8,6.2),(.3,6.5),(0,6.45)]
+    import bmesh
+    me=bpy.data.meshes.new('pear');bm_=bmesh.new();pts=[bm_.verts.new((x,0,z)) for x,z in prof]
+    for i in range(len(pts)-1):bm_.edges.new((pts[i],pts[i+1]))
+    bmesh.ops.spin(bm_,geom=bm_.verts[:]+bm_.edges[:],axis=(0,0,1),cent=(0,0,0),angle=math.pi*2,steps=64);bmesh.ops.remove_doubles(bm_,verts=bm_.verts,dist=.001);bm_.to_mesh(me);bm_.free()
+    po=bpy.data.objects.new('pear',me);sc.collection.objects.link(po);po.location=(0,0,2.5+E*19);po.scale=(.75,.75,.75)
+    bpy.context.view_layer.objects.active=po;po.select_set(True);bpy.ops.object.shade_smooth();po.data.materials.append(pm)
+bpy.ops.mesh.primitive_plane_add(size=600,location=(0,0,0));f=bpy.context.object;f.is_shadow_catcher=True
+w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;bg=w.node_tree.nodes['Background'];bg.inputs[0].default_value=lin('#D4D6D1');bg.inputs[1].default_value=float(os.environ.get('WORLD','.5'))
+def area(loc,size,energy,rot,sy=None,col=(1,1,1)):
+    bpy.ops.object.light_add(type='AREA',location=loc);a=bpy.context.object;a.data.energy=energy;a.data.size=size
+    if sy:a.data.shape='RECTANGLE';a.data.size_y=sy
+    a.data.color=col;a.rotation_euler=tuple(math.radians(r) for r in rot)
+area((-38,-30,38),40,26000,(58,0,-40),26)
+area((46,-6,16),5,9000,(80,0,62),60,(.93,.97,1))
+area((6,38,24),30,5200,(-72,0,0),9)
+area((0,-44,5),34,1400,(84,0,0),5)
+area((0,-6,46),34,22000,(0,0,0),34)
+D=DD+E*55;az=math.radians(AZ);el=math.radians(EL);tgt=Vector((TGT[0],TGT[1],TGT[2]+E*13))
+cam=bpy.data.cameras.new('c');cam.lens=LENS;cam.dof.use_dof=True;cam.dof.aperture_fstop=8
+co=bpy.data.objects.new('c',cam);sc.collection.objects.link(co);sc.camera=co
+co.location=tgt+Vector((D*math.sin(az)*math.cos(el),-D*math.cos(az)*math.cos(el),D*math.sin(el)))
+cam.dof.focus_distance=(co.location-tgt).length;co.rotation_euler=(tgt-co.location).to_track_quat('-Z','Y').to_euler()
+sc.render.filepath=out;sc.render.image_settings.file_format='PNG';sc.render.image_settings.color_mode='RGBA'
+bpy.ops.render.render(write_still=True)
