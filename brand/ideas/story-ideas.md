@@ -41,3 +41,11 @@ Ideas from the evening study. Never scheduled from here; each needs Zayn's appro
 - **Frame text:** "$685M → $1.1B. Rwanda wants 61% more from tourism by 2029. A Mövenpick just opened in Kigali. Does your guesthouse's website book? Reply 11 for a free homepage idea."
 - **Sells:** 02 website design (booking-first phone homepage), with 01 brand identity (a name that isn't "Hotel + city") as the second service.
 - **Look:** the "numbers" rule: two bars at their true ratio (685 : 1,100) on Bone, the figure in Archivo condensed, one source line; no hotel photo, no brand logos.
+
+## Creative leaders agree: craft is the 2027 edge
+
+- **Point:** Creative Boom asked creative leaders for their 2027 predictions and every one gave the same answer: craft will be the competitive edge. When anyone can generate an image, the hand-made decision is what a client pays for. This is our "crafted, not prompted" line, said by others.
+- **Source:** Creative Boom, Tom May, 7 Dec 2026 (https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/). Brendán Murphy (Lippincott): "For designers, 2027 will bring the opposite of AI and the return of the human." Thomas Lichtblau (Wild): "In 2027, studios will become toolmakers." **Status: checked at Creative Boom, the original interviews.** Quotes are opinions, not data; credit the speaker and the publication on the frame.
+- **Frame text:** frame 1: "2027 predictions. Everyone gave the same answer." frame 2: "craft. (Creative Boom asked the studios.)" frame 3: "we build the tools and make the decisions by hand. Reply 11 for a first look at your brand."
+- **Sells:** 01 brand identity, with 04 packaging and 3D (our own Blender renders as the proof) as the second service.
+- **Look:** the "pause" rule: question high on Bone, the one word "craft." low and large in Inter Tight, nothing between; a scanned pen underline as the single human mark (never drawn in code). No outside images, so nothing needs crediting beyond the quote line.
