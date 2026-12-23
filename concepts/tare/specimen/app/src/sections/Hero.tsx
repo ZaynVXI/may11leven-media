@@ -18,7 +18,7 @@ export function Hero() {
     <section id="weigh" className="relative mx-auto flex min-h-svh max-w-[1440px] flex-col px-5 pt-[68px] md:px-10" aria-labelledby="h1">
       <h1 id="h1" className="relative z-0 mt-6 text-[clamp(64px,13vw,204px)] font-semibold leading-[.84] tracking-[-.055em] md:mt-8"><span className="rise block">Weight,</span><span className="rise block" style={{ "--d": ".08s" } as React.CSSProperties}>settled.</span></h1>
       <div className="relative z-10 -mt-6 md:absolute md:inset-x-0 md:bottom-[7vh] md:top-[18vh] md:mt-0 md:pointer-events-none">
-        <img key={m.id} src={m.img.replace(".webp", "-1200.webp")} srcSet={`${m.img.replace(".webp", "-1200.webp")} 1200w, ${m.img} 2000w`} sizes="(min-width: 768px) 62vw, 112vw" fetchPriority="high" decoding="async" alt={m.alt} width={2000} height={1500} style={{ "--iw": `${m.iw}vw`, "--d": ".15s" } as React.CSSProperties} className="pull mx-auto w-[112%] max-w-none -translate-x-[6%] md:absolute md:right-[26%] md:top-[14vh] md:mx-0 md:w-[var(--iw)] md:max-w-none md:translate-x-0" />
+        <img key={m.id} src={m.img.replace(".webp", "-1200.webp")} srcSet={`${m.img.replace(".webp", "-1200.webp")} 1200w, ${m.img} 2000w`} sizes="(min-width: 768px) 62vw, 112vw" fetchPriority="high" decoding="async" alt={m.alt} width={2000} height={1500} style={{ "--iw": `${m.iw}vw`, "--d": ".15s" } as React.CSSProperties} className="pull mx-auto w-[112%] max-w-none -translate-x-[6%] md:absolute md:right-[34%] md:top-[14vh] md:mx-0 md:w-[var(--iw)] md:max-w-none md:translate-x-0" />
       </div>
       <div className="relative z-20 mt-auto grid gap-8 pb-8 pt-4 md:grid-cols-[1fr_minmax(340px,430px)] md:items-end md:pb-10">
         <div>

@@ -44,3 +44,9 @@ Added: quantity stepper in the buy box, a Details section (specifications, in th
 Lighthouse mobile after removing the entrance animation from the reading (the LCP element): performance 100 (two runs), LCP 0.8 s, TBT 50 to 60 ms (before: 92, 3.3 s). Accessibility 100, best practices 100, SEO 100 on the earlier run.
 Also run: axe 0 violations, quantity 2 plus add gives 3 in the cart, no horizontal overflow at 390 px, no console errors.
 Not done from Eleven's list: Lab object refine, detail crops and an in-use scene (needs Blender time), and the specimen-label device on every section (declined on purpose: the mentors keep one device and empty space).
+
+## Round 5 (Dec 23, 12:05 PM): new Blender set, one look for all three models
+Lab, Bench and Pocket rebuilt in Blender from one script (concepts/tare/render/lab7.py on branch tare-renders): low machined aluminium base with a parting line, brushed steel pan with turning marks, thin glass shield on the Lab, recessed display and touch zones. Displays match the spec (Lab 0.00 and 178.20, Bench and Pocket 0.0). 16 take-apart frames (shield, pan, plate, load cell, board, base) replace the placeholders. Specs aligned to the models: Lab 152 x 152 x 78 mm, pan 100 mm; Bench 230 x 160 x 24 mm, pan 190 x 124 mm; Pocket 104 x 86 x 14 mm, pan 72 mm.
+Copy humanized (FAQ, feature heading, care text). Checks run: tsc, build, axe WCAG 2.2 A and AA 0 violations, Lighthouse mobile 100 / 100 / 100 / 100 (LCP 0.8 s, CLS 0, TBT 60 ms), pear reading 178.2 g, no horizontal overflow at 390 px, no console errors.
+Not run: real phone, VoiceOver, frame rate on a mid-range phone, reduced motion on this build.
+Known: the Lab shield still reads a little floaty (grounding proof from Eleven pending).

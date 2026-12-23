@@ -39,7 +39,7 @@ export function Scene() {
         <h2 id="parts-h" className="text-[clamp(36px,4.6vw,72px)] font-semibold leading-[.95] tracking-[-.045em]">What is inside.</h2>
       </div>
       <canvas ref={cv} width={880} height={660} role="img" aria-label="The scale lifts apart into its pan, load cell, circuit board and base."
-        className="absolute left-1/2 top-1/2 h-auto w-[130vw] -translate-x-1/2 -translate-y-[52%] md:w-[min(96vw,1200px)]" />
+        className="absolute left-1/2 top-1/2 h-auto w-[130vw] -translate-x-1/2 -translate-y-[52%] md:w-[min(70vw,880px)] md:top-[54%]" />
       <ol className="absolute bottom-24 left-5 right-5 grid gap-2 md:bottom-6 md:left-auto md:right-12 md:min-w-[300px]">
         {PARTS.map(([a, b], i) => (
           <li key={a} className={"text-[13px] flex justify-between gap-5 border-t border-foreground/40 pt-2 transition-opacity " + (i === on ? "opacity-100" : "opacity-70")}><span>{a}</span><span>{b}</span></li>

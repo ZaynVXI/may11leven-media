@@ -1,10 +1,10 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 const Q = [
-  ["How does it know it has stopped moving?", "It reads the load cell about 40 times a second. When ten readings in a row agree to within one count, it shows the number. Until then it shows a dash."],
-  ["What does tare mean?", "It is the weight of the container. Put the empty bowl on the pan, press Tare, and the display goes to zero, so you weigh only what you add."],
-  ["Why wait for the number?", "A number that jumps around is not a measurement. Tare would rather show nothing than show something wrong."],
-  ["Can I buy one?", "No. Tare is a concept made by May11Leven Labs to show our work. The scale, its specifications and every figure here are invented."],
-  ["Who made this site?", "May11Leven Labs, a design and technology studio. If you want a site like this for your own business, write to hello@may11levenlabs.com."],
+  ["How does it know it has stopped moving?", "It reads the load cell about 40 times a second. When ten readings in a row land within one count of each other, it shows the number. Until then you get a dash."],
+  ["What does tare mean?", "It's the weight of the container. Put the empty bowl on the pan, press Tare, and the display goes to zero. After that you only weigh what you add."],
+  ["Why wait for the number?", "Because a number that keeps changing isn't a measurement. If the pan is still moving, the display stays blank."],
+  ["Can I buy one?", "No. Tare is a concept we made to show our work. The scale, its specs and every price on this page are invented."],
+  ["Who made this site?", "May11Leven Labs, a small design and tech studio. If you want a site like this for your own business, write to hello@may11levenlabs.com."],
 ]
 export function Faq() {
   return (
