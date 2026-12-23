@@ -166,3 +166,21 @@ Read this time: Awwwards' Sites of the Day listing and two /sites/ pages (stored
    - The move: the pack or page says what was checked and what wasn't, in plain numbers, where the buyer looks first.
    - Fits: 04 packaging, 01 brand identity, 02 web. Visual languages: Warm editorial, Tactile object.
    - Ours: Binyebwa (practice) prints the mix on the lid in parts per 100; the next step is a scan on the lid that opens the batch's test sheet.
+
+## Sweep: the visitor runs the product, one pure colour and white, the loader says the idea
+Read this time: Awwwards' Sites of the Day listing and the /sites/ pages for Dwell and booleanSequence (stored copies), dribbble.com/PXDX (profile list, stored copy), awwwards.com/betteroff.studio (stored copy), and minimal.gallery's homepage list (read by a helper; names and links only, no visuals). Godly, Land-book, Siteinspire, Design Spells and Refero weren't reached this run (fetches refused or not tried; no bypass). Mobbin: free web only, not opened.
+1. **The visitor runs the product on the page.**
+   - Sources: awwwards.com/sites/dwell-a-new-way-home (Uncommon Design Group, Site of the Day 19 Dec 2026): highlighted parts "Build your home", "Comparison table", "Stats block" before "Register interest"; awwwards.com/sites/booleansequence (niceunderground, 18 Dec): "Playground: choose your two values"; PXDX SAFE·CORE on dribbble.com/PXDX: "Run a test" beside a live 57%.
+   - The move: one input the visitor sets, one result computed live, a comparison with what they do now.
+   - Fits: 02 web, 03 app, 05 AI automation, 06 AI agents (a demo the visitor drives). Visual languages: Soft glass and aura, Swiss data.
+   - Ours: Urugo (today's practice), years lived in a Kigali rent-to-own home on a slider, the share owned as the hero number; next, a hotel site where the guest's dates set the price before any form.
+2. **One pure colour and white, no neutrals.**
+   - Sources: awwwards.com/sites/booleansequence: #0000FF and #FFFFFF only; awwwards.com/sites/dwell-a-new-way-home: #161605 and #F5F4ED (a coloured black and a warm paper, still two).
+   - The move: the whole page in two values; hierarchy comes from size, weight and space, never a third colour.
+   - Fits: 01 brand identity (launch pages, generative systems), 07 social (a two-value series is instantly recognisable in a grid). Visual languages: Type poster, Swiss data.
+   - Ours: a festival or gallery identity in Kigali where the page is one owned colour and white, and the programme is the only content.
+3. **The loading state says the idea.**
+   - Sources: awwwards.com/sites/booleansequence: "Boot: false becomes true" (Loading) and a 404 that is "One rule, one page."; PXDX SAFE·CORE: "57% / LOADING" set as the hero, the number repeated huge.
+   - The move: the wait, the empty state and the error are written in the product's own language, not a spinner.
+   - Fits: 02 web, 03 app, 06 AI agents (an agent's "thinking" state). Visual languages: Terminal and ops, Technical figure.
+   - Ours: a mobile-money app whose loader counts the shillings being checked; an agent page whose wait state lists the documents it is reading, by name.

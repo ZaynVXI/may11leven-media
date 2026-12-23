@@ -251,3 +251,17 @@ Ref: `brand/refs/pxdx-ramu/01.jpg` (dribbble.com/shots/24549725, "Ramu - culinar
 - **Caption, workflow, how they train Claude:** not readable from here.
 - **Imagery:** their photos may be stock or generated; we take the structure only. No real-brand products in our frames.
 - **The one move we transform:** the mark is the one thing on the product a buyer looks at first, drawn as one letter of the name. Ramu's is the accented "ā"; ours, in today's Binyebwa practice (`brand/practice/tue-binyebwa-after.jpg`), is the jar lid seen from above, with the "b" inside the knurled rim. The same lid carries the mix in numbers (100 groundnut, 0 simsim, 0 flour), so the logo, the favicon and the truth are one object.
+
+## SAFE·CORE antivirus: the demo is a test you run, and one number is shown at two sizes
+Ref: `brand/refs/pxdx-dribbble/13.jpg` (saved earlier from their Dribbble profile, never studied). Nothing new on dribbble.com/PXDX today: the profile list (a stored copy read through our web tool) still opens on SAMUR.AI, which we've studied, so this is a deep read of a saved shot. pxdx.pl, Instagram and Pinterest weren't reachable from here.
+- **Product idea and problem:** a security product ("SAFE·CORE© SET 02") whose problem is trust: protection is invisible, so the buyer can't see what they pay for. The shot answers with a test the visitor runs ("Test Our Antivirus Protection / Witness real-time demonstrations ... / Run a test") and a live reading of it.
+- **Structure (one 5:4 frame, three cards):** left, a frosted login card (name and set number with an arrow, one caps line of what it does, two underlined fields, "LOG IN" as plain text); bottom left, a black proof card (a photo of the material, "Customer satisfaction / Safety and security / 99.8%"); right, a tall light card: the test prompt on top in a sunk inner panel, then "57%" small above a thin progress line and "LOADING", then the same 57% again, huge, in a squared display numeral, with a big arrow in the opposite corner.
+- **UI details (checked against ui-details.md):**
+  - The inner panel sits inside the tall card with its radius reduced by the gap (detail 1, corners nest).
+  - Glass only where something real is behind it: the login card is frosted over the quilted material, the light card is solid (detail 9).
+  - "Run a test" is the one outlined pill; everything else is text. One control per card.
+  - The numerals are a drawn, squared display face; that face is the brand, the rest is a plain grotesk.
+  - Weak spots: "Customer satisfaction 99.8%" has no source or period; the caps paragraph is hard to read; "LOG IN" as unboxed text is a weak target.
+- **Motion (inferred, still shot):** the obvious loop is the progress line filling while both 57s count together, the small one exact and the big one following, then the arrow turns.
+- **Caption, workflow, how they train Claude:** not readable from here. The quilted 3D backdrop and the photo look generated: we take the structure only.
+- **The one move we transform:** let the visitor run the product's own check on the page, and show its one result twice: exact and small beside the control, rounded and huge as the picture. In today's Urugo practice (`brand/practice/wed-urugo-after.jpg`) the slider is the test (years you live there), "48.0% yours" sits under it, and the giant "48%" is the only image on the right. Ours adds what theirs doesn't: the number says what it's a share of, and the footer says what isn't counted.

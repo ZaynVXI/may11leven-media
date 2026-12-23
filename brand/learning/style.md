@@ -434,3 +434,9 @@ Sources: dribbble.com/qclay (profile list, a stored copy), and three new tiles s
 - **Flag 2:** service rotation: after the Tare reel (02 web), both seasonal tiles are studio brand. The first January tiles should be 04 packaging (Binyebwa is a candidate, as a concept with a native-speaker check on the name) and 05/06 AI.
 - **One focal point and clean covers:** both seasonal stills pass (one object each). The Tare cover wasn't visible from the queue data.
 - **LinkedIn and Facebook:** five LinkedIn documents and posts through 7 Jan rotate 05 AI automation, 06 AI agents and 02 web; Facebook carries the two seasonal posts. No breaks found.
+
+## Feed check (Wed, Buffer "My organization", read only; Metricool not pulled after earlier 403s)
+- **Instagram queue:** one tile scheduled in the next 20 posts: the Christmas still (25 Dec, 10:00 AM Vienna; pale grey field, one red bauble). Clean cover and one focal point. Nothing else is queued for Instagram, so the next nine tiles still can't be checked.
+- **Flag 1, repetition on X:** the prompt-injection story runs three times in six days (24 Dec dark slide, 27 Dec terminal log, 29 Dec result slide, plus LinkedIn on the 29th). Keep the 29 Dec result post and move one of the other two into January.
+- **Flag 2, service rotation:** 24 to 31 Dec on X covers 06 AI agents (three), 05 automation (two), 01 brand (two), 04 packaging, 02 web and 07 social; 03 apps is missing. Add one app post (Mita or Pima) in the first week of January.
+- **Dark and light balance:** fine on X (two dark tiles, 24 and 27 Dec, among light ones). The 31 Dec "365 dots tomorrow" has no image; if it goes to Instagram it needs a still.

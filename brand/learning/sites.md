@@ -192,3 +192,6 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **wearemotto.com/portfolio/<client>**: Motto's case pages read as text through our web tool (stored copies); each now has a "Visual View" and a "Reading View". Images still need the built-in browser.
 - **dribbble.com/qclay**: Qclay's recent shots load as a stored copy (titles, shot links, CDN tiles); tiles download from cdn.dribbble.com at 1600 px. They post in sector clusters (finance, architecture), useful for sector research before a pitch.
 - **wearemotto.com/work**: the full list of Motto's case studies (62 links) with a sector tag each; read as a stored copy. The fastest way to find an unstudied case.
+- **awwwards.com/websites/sites_of_the_day/ and /inspiration_search/sites_of_the_day/**: the dated list of winners reads as a stored copy through our web tool (31 entries per page with studio and /sites/ link); open a /sites/ page only after it appears in a search result.
+- **awwwards.com/<studio-slug>/ (e.g. /betteroff.studio/)**: a studio's Awwwards profile lists every award with its date, a fast way to find a mentor's newest work.
+- **minimal.gallery leads to open next time (names only so far):** Vaadigm (vaadigm.studio), Studio Yann Do (yanndo.com), Atmos (atmos.earth), Nick Fouquet (nickfouquet.com), mathi Inc. (mathi.jp).

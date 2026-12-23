@@ -266,3 +266,25 @@ Sheets: `brand/refs/reels/reel-277b93b5.jpg`, `brand/refs/reels/reel-2a8e56ce.jp
   - **Cover:** the dark hero, which is also the last frame, so the loop and the cover are one image.
 - **External: Instagram limits reach for unlabelled realistic AI content (online-tech-tips.com, from 2 Dec 2026):** realistic AI photos, video and audio without an AI label stop being recommended to non-followers (posts stay up; repeat accounts can lose recommendations for the whole profile). The test is whether a viewer could take it for a real recording. Our rule (no AI imagery, real or rendered only) now protects reach as well as truth; a Blender render that could pass for a photo should still say "Render" on the tile.
 - **For us:** a product range reel can be a specimen sheet: every item on one white tray, each turning in place, one labelled, no cuts (fits a packaging range, like Binyebwa's two lids turning a quarter). A site reel can do one honest pass and then hold the hero; the held frame is the cover.
+
+## Study: a genome report that says its line between two words; a .raw pop-up poster film in one blue (reel-3564519d, reel-3575f4c8, plus booleanSequence's listing)
+- **reel-3564519d (a white web UI, browser frames on light grey; "Genome Coherence Report", ANI·AI):**
+  - **Hook:** a plain report screen with one circle diagram; within a beat the two words "Feels" and "Alive" slide in from the edges and meet in the middle.
+  - **Cut rhythm:** no cuts; one long move. The browser frames sit side by side like a filmstrip and the camera pans across them, so each frame is a step (diagram, "Feels Alive", dots appearing, "Coherence Mapped").
+  - **Camera:** flat, straight on, a steady horizontal pan; frames enter and leave at the edges.
+  - **Type in and out:** two words at a time, split apart and closed together across the frame; the small UI text never animates.
+  - **Transitions:** the dots of the map scatter in and settle on a grid; one phrase replaces the other in the same place.
+  - **Sound:** not in the sheet.
+  - **Cover:** the "Feels Alive" frame, two words and air.
+  - **For us:** a calm data product's reel can be one pan across five frames of the same screen, each frame one step of the story; two words meeting is enough of a title.
+- **reel-3575f4c8 (.raw x TRANSPARENT pop-up poster film):**
+  - **Hook:** a blurred speaker cone in cold blue with pixel icons (flask, cross, sound bars) flashing at the centre.
+  - **Cut rhythm:** fast, about two frames per idea, eight shots looped twice; on the beat.
+  - **Camera:** macro on speakers and turntables, a DJ shot with motion blur; all tinted one blue with grain.
+  - **Type in and out:** small pixel-mono notes in the corners ("GOOD VIBES WITH GOOD BEATS!", "DRINKS ON US!", "DON'T MISS OUT. SAVE THE DATE.", "LIMITED EDITION ITEMS.", "SEE YOU AT .RAW") that stay put while the picture changes under them; the ".raw x TRANSPARENT" lock-up and the date block sit centre.
+  - **Transitions:** hard cuts and blur smears; the colour never changes, so the cuts don't feel jumpy.
+  - **Sound:** music-led (inferred from the subject).
+  - **Cover:** the speaker cone with the lock-up and date.
+  - **For us:** an event film holds together with one tint and fixed corner type while the shots change fast; the info (date, place) never moves. A person appears in this film, so no frame of it goes into our work.
+- **External: booleanSequence (Awwwards listing, 18 Dec):** its loader "Boot: false becomes true" and "Click, wave, swap" suggest the loop for a two-value film: one state flips to the other on a beat. Read about, not watched.
+- **Length:** the genome pan runs as long as its five steps; the poster film as long as its five lines of info. The product's moments set the length (motion-learnings.md). Urugo's reel: the slider moves 1 to 20 years, the big number follows, about 6 s, then holds on 48%.
