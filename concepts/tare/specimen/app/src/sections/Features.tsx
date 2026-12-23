@@ -1,7 +1,7 @@
 const F = [
-  ["It waits until the pan is still", "The display stays blank until ten readings in a row agree. You never read a number that is still moving."],
-  ["Air stays off the pan", "On the Lab a glass shield keeps drafts out, so a hundredth of a gram stays a hundredth."],
-  ["One steel pan", "Brushed in one direction. Wipes clean, does not mark easily."],
+  ["It waits until the pan is still", "The display shows a dash until ten readings in a row agree to within one count, about a quarter of a second."],
+  ["Air stays off the pan", "On the Lab a 78 mm glass shield keeps air off the pan, so 0.01 g stays 0.01 g."],
+  ["One steel pan", "304 steel, brushed in one direction. Wipes clean with a damp cloth."],
 ] as const
 export function Features() {
   return (

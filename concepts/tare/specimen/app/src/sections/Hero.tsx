@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { Minus, Plus } from "lucide-react"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { Button } from "@/components/ui/button"
 import { Settling } from "@/components/Settling"
@@ -9,7 +10,7 @@ import { MODELS, eur, type ModelId } from "@/lib/data"
 const OBJECTS = [["Empty", 0], ["Coffee", 18], ["Pear", 178.2], ["Phone", 187]] as const
 
 export function Hero() {
-  const [id, setId] = useState<ModelId>("lab"), [pick, setPick] = useState("Empty")
+  const [id, setId] = useState<ModelId>("lab"), [pick, setPick] = useState("Empty"), [qty, setQty] = useState(1)
   const { add } = useCart()
   const m = MODELS.find(x => x.id === id)!
   const w = OBJECTS.find(o => o[0] === pick)![1]
@@ -19,12 +20,12 @@ export function Hero() {
       <div className="relative z-10 -mt-6 md:absolute md:inset-x-0 md:bottom-[7vh] md:top-[18vh] md:mt-0 md:pointer-events-none">
         <img key={m.id} src={m.img.replace(".webp", "-1200.webp")} srcSet={`${m.img.replace(".webp", "-1200.webp")} 1200w, ${m.img} 2000w`} sizes="(min-width: 768px) 62vw, 112vw" fetchPriority="high" decoding="async" alt={m.alt} width={2000} height={1500} style={{ "--iw": `${m.iw}vw`, "--d": ".15s" } as React.CSSProperties} className="pull mx-auto w-[112%] max-w-none -translate-x-[6%] md:absolute md:right-[26%] md:top-[14vh] md:mx-0 md:w-[var(--iw)] md:max-w-none md:translate-x-0" />
       </div>
-      <div style={{ "--d": ".3s" } as React.CSSProperties} className="rise relative z-20 mt-auto grid gap-8 pb-8 pt-4 md:grid-cols-[1fr_minmax(340px,430px)] md:items-end md:pb-10">
+      <div className="relative z-20 mt-auto grid gap-8 pb-8 pt-4 md:grid-cols-[1fr_minmax(340px,430px)] md:items-end md:pb-10">
         <div>
           <Settling value={w || 0} digits={m.digits} className="text-[clamp(64px,9vw,136px)]" />
           <p className="mt-3 flex items-center text-[13px] text-foreground/80"><span className="led" />Stable. Net weight, {m.rows[1][1]} steps.</p>
         </div>
-        <div className="grid gap-5">
+        <div className="rise grid gap-5" style={{ "--d": ".25s" } as React.CSSProperties}>
           <div className="flex items-baseline justify-between"><p className="text-2xl font-semibold tracking-[-.03em]">Tare {m.name}</p><p className="text-2xl font-semibold tabular-nums tracking-[-.03em]">{eur(m.price)}</p></div>
           <p className="-mt-3 text-[15px] text-foreground/75">{m.tagline}</p>
           <ToggleGroup value={[id]} onValueChange={(g: string[]) => { const n = g.find(x => x !== id) as ModelId | undefined; if (n) setId(n) }} aria-label="Model" className="w-full">
@@ -33,8 +34,9 @@ export function Hero() {
           <ToggleGroup value={[pick]} onValueChange={(g: string[]) => { const n = g.find(x => x !== pick); if (n) setPick(n) }} aria-label="Place on the pan" className="flex-wrap">
             {OBJECTS.map(([n, g]) => <ToggleGroupItem key={n} value={n} variant="outline" className="text-[13px]">{n}{g ? ` ${g} g` : ""}</ToggleGroupItem>)}
           </ToggleGroup>
-          <div className="flex gap-2"><Button className="flex-1" onClick={() => add(id)}>Add to cart</Button><Ask trigger={<Button variant="outline">Ask a question</Button>} /></div>
-          <p className="text-[12px] text-muted-foreground">Concept, not a client. Nothing here is for sale.</p>
+          <div className="flex gap-2"><div className="flex items-center rounded-[10px] border border-foreground/30" role="group" aria-label="Quantity"><Button variant="ghost" size="icon" aria-label="Decrease quantity" onClick={() => setQty(q => Math.max(1, q - 1))}><Minus /></Button><span className="w-6 text-center text-sm font-medium tabular-nums" aria-live="polite">{qty}</span><Button variant="ghost" size="icon" aria-label="Increase quantity" onClick={() => setQty(q => Math.min(9, q + 1))}><Plus /></Button></div><Button className="flex-1" onClick={() => add(id, qty)}>Add to cart</Button></div>
+          <Ask trigger={<Button variant="outline" className="w-full">Ask a question</Button>} />
+          <p className="text-[12px] text-muted-foreground">Ships free in 3 to 4 days, 30-day returns. Concept, not a client: nothing here is for sale.</p>
         </div>
       </div>
     </section>

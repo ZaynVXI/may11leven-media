@@ -38,3 +38,9 @@ Entrance motion (headline lines rise, object pulls into focus, reading and contr
 Lighthouse (mobile, throttled, production build): performance 92, accessibility 100, best practices 100, SEO 100; LCP 3.3 s, CLS 0, TBT 40 ms. Before the work: performance 69, LCP 8.1 s.
 Also run: axe 0 violations, keyboard order (skip link, logo, five nav links, cart, then the page), reduced motion shows the settled state, cart and pear reading, no console errors.
 Not run: real phone, frame rate on a mid-range phone, VoiceOver or NVDA pass.
+
+## Round 4 (Dec 23, 8:30 AM): product depth and phone pass, from Eleven's directives
+Added: quantity stepper in the buy box, a Details section (specifications, in the box, delivery and returns, care and calibration; all labelled concept), exact numbers in the copy (about 0.25 s to settle, 78 mm glass shield, 304 steel), per-model dimensions, weight, materials, power, repeatability and warranty, a phone-only sticky buy bar that appears after the hero and hides near the footer, parts list moved clear of the sticky bar.
+Lighthouse mobile after removing the entrance animation from the reading (the LCP element): performance 100 (two runs), LCP 0.8 s, TBT 50 to 60 ms (before: 92, 3.3 s). Accessibility 100, best practices 100, SEO 100 on the earlier run.
+Also run: axe 0 violations, quantity 2 plus add gives 3 in the cart, no horizontal overflow at 390 px, no console errors.
+Not done from Eleven's list: Lab object refine, detail crops and an in-use scene (needs Blender time), and the specimen-label device on every section (declined on purpose: the mentors keep one device and empty space).
