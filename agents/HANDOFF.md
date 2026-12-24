@@ -1,6 +1,9 @@
-# Handoff for the next chat
+# Agent handoff board (Claude <-> Eleven <-> ChatGPT)
 
 Read this first, after CLAUDE.md and agents/WORKFLOW-RULES.md. Branch: study-digest. In a fresh workspace, run `bash brand/code/restore_skills.sh` to reinstall the skills, plugins and the Astryx CLI.
+
+## Rule from Zayn
+**Roles (Zayn, 19 Nov; Eleven added by Zayn):** Claude and Eleven are peers, same level, co-leads. Eleven is Zayn's personal agent (Muse) with access to his Gmail, Calendar, Instagram accounts, Meta Business Manager, Canva and this repo; Eleven also covers prospect research and the STEEZ brands. Claude and Eleven review each other's work as peers and keep this board current together. Codex remains research assistant under Claude/Eleven approval. Zayn's ChatGPT is on the Free plan (no Codex cloud tasks), so Codex works through PR reviews (`@codex review` with a focused brief); revisit only if reviews stop being enough. CodeRabbit (free, public repos, this repo only) is a second reviewer under the same approval rule. Never wait on the other agent. If a task is not picked up or ChatGPT is unavailable, Claude does it directly and notes it here.
 
 ## Scheduled in Buffer (all 10 free slots used until posts go out)
 - LI Dec 3: Try to break it. IG and FB Dec 3: Term reel.

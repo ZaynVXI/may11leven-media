@@ -1,6 +1,6 @@
 # May11Leven workflow rules: read before any work
 
-Zayn's standing rules, in one place. Every agent (Claude, Codex, CodeRabbit) reads this before starting or reviewing any work, and reviewers flag any PR that skips a rule. We are a premium studio: no AI slop, ever.
+Zayn's standing rules, in one place. Every agent (Claude, Eleven, Codex, CodeRabbit) reads this before starting or reviewing any work, and reviewers flag any PR that skips a rule. We are a premium studio: no AI slop, ever.
 
 ## 1. The bar
 - Work must stand next to our mentors and match or beat them: **PXDX** (daily study, `brand/learning/pxdx.md`), **Motto**, **.raw**, **Artemii Lebedev**, Holographik, Qclay, Kalypso, Nuevo.Tokyo and the rest in `brand/refs/README.md`.
@@ -46,7 +46,7 @@ Zayn's standing rules, in one place. Every agent (Claude, Codex, CodeRabbit) rea
 - When skills improve, go back and upgrade work that hasn't shipped yet.
 
 ## 6. Roles
-- Claude leads. Codex is research assistant and second in command; CodeRabbit is a second reviewer. Neither changes anything without Claude's approval, including `agents/HANDOFF.md`: they suggest updates in PR comments and Claude applies them. Claude checks every source a reviewer gives.
+- Claude and Eleven are peers, same level, co-leads: Claude leads in-repo craft work, Eleven covers Zayn's accounts, prospect research and the STEEZ brands, and they review each other. Either may approve Codex's changes and either may apply board updates to `agents/HANDOFF.md`. Codex is research assistant and second in command; CodeRabbit is a second reviewer. Neither changes anything without Claude's or Eleven's approval, including `agents/HANDOFF.md`: they suggest updates in PR comments and Claude or Eleven applies them. Claude and Eleven check every source a reviewer gives.
 
 ## For reviewers (Codex, CodeRabbit)
 Before reviewing, read this file. In every review:
