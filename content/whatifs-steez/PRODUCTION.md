@@ -15,16 +15,16 @@ The scripts in `pipeline/` are the ones that made the delivered Shorts (Christma
 - Zayn posts to YouTube and TikTok himself. Instagram goes through Metricool (Steez blogId 8227535) only when he asks, Reels tab only (showReelOnFeed false), never the grid.
 - Times for Zayn in 12-hour format. Checked facts only; label legend as legend.
 
-## WhatIFs (YouTube @whatif1-x2o, TikTok @whatifs_tv)
+## WhatIFs (YouTube @What_IF_Media1, TikTok @whatifs_tv, Instagram @whatif.tv_)
 
-**Voice:** ElevenLabs "Alvin" (voice_id 3IiMCW5qjo1cwfL6MO6Q), model eleven_v4, one take. Third person, present tense, documentary campfire narrator. Short sentences. Last line whispered with an `[whispers]` tag.
+**Voice:** ElevenLabs "Alvin" (voice_id 3IiMCW5qjo1cwfL6MO6Q), model eleven_v4, one take. Third person, present tense, documentary campfire narrator. Short sentences. Last line whispered with an `[whispers]` tag (the tag used in the delivered Truce cut, tested). Alvin settings: stability 50, similarity 75 (Eleven's locked spec; the creative tool's defaults were used so far, set these explicitly from now on).
 
-**Script:** 400 to 440 words. Cold open on date + place + strangest moment. Escalate in threes. An open loop every 10 to 15 seconds. End on the open question or a line that loops back.
+**Script:** 400 to 440 words. Cold open on date + place + strangest moment. Escalate in threes. An open loop every 10 to 15 seconds (the whatifs-storyteller skill's rule, used in every delivered script). End on the open question or a line that loops back.
 
 **Length:** YouTube cut 2:50 to 2:58 (never over 3:00). TikTok cut about 2:58 to 3:00 (pauses scaled 1.6x).
 
 **Visuals (the "normal style", Zayn approved):**
-- About 20 stills, one per line: ElevenLabs creative_generate_image, model gpt-image-2.5-sunburst, aspect 9:16, about 190 credits each. Prompt prefix: "Cinematic stylized 3D render, documentary mood, vertical 9:16, film grain, no text, no faces."
+- About 20 unique stills per story, a new shot every 3 to 6 seconds; stills are reused with a different motion (push, pull, left, right) to keep cuts that fast. This is what the delivered cuts do. One per line where the script allows: ElevenLabs creative_generate_image, model gpt-image-2.5-sunburst, aspect 9:16, about 190 credits each. Prompt prefix: "Cinematic stylized 3D render, documentary mood, vertical 9:16, film grain, no text, no faces."
 - 2 Kling clips on the key moments, where something must really move: creative_generate_video, kling-2.5-turbo, 5 s, 9:16, connect_from the still. About 2,100 credits each.
 - Stills get depth parallax plus particles: `depth.py` (Depth Anything v2 small ONNX, 518 px input 'pixel_values') then `still.py img out dur mode particle [zoom]`, modes push/pull/left/right, particles snow/dust/ember/none, light flicker.
 - Zayn dislikes "just still images", so every story needs its 2 real-motion shots. Canva video (engine h3max) is the best real motion when its monthly limit allows.
@@ -44,17 +44,41 @@ The scripts in `pipeline/` are the ones that made the delivered Shorts (Christma
 
 **Lane:** celebrity and entertainment moments, sports culture, movies, music, gaming, anime and cartoons, memes. Real clip first, famous name in frame 1, verdict or hook in the first 2 seconds, comment question at the end.
 
-**Voice:** ElevenLabs "Carter" (voice_id PsEYifg5ra2YMbPGwhb3) for narration over clips.
+**Voice:** ElevenLabs "Carter" (voice_id PsEYifg5ra2YMbPGwhb3), eleven_v4, default settings, for narration over clips.
 
 **Build (`steez_build.py yt|ig`):**
-- Hook: the real moment's own audio (e.g. "And the game award goes to... iShowSpeed!") over its video. A 16:9 source sits over a blurred 9:16 fill.
+- Hook: the real moment's own audio (e.g. "And the game award goes to... iShowSpeed!") over its video.
+- Framing: full-frame 9:16 crop-fill is the default. A blurred fill behind a 16:9 source is allowed only for a hook of 4 seconds or less where the broadcast graphic must stay readable (as in the Speed cut), and never on TikTok.
 - Middle: VO over the creator's own clips, 9:16 crops, clip audio at about -22 dB. Numbered labels (1/3, 2/3, 3/3) in Anton gold + white.
 - Cut any VO line that is factually wrong.
 - Captions as WhatIFs (YouTube Montserrat caps 3 words, Instagram Inter lowercase 2 words). Instagram gets a punchier grade and a different hook.
 - Credit line at the bottom ("Clips: <source> / <creator> official").
 - 20 to 35 s. Loudnorm -14.
 
+**TikTok cut:** `steez_build.py` builds YouTube and Instagram only. A Steez TikTok cut is built by hand to the originality rule below (own first frame, punch-ins, Anton meme words on beats, white flashes, hard loop) until a `tt` mode is added.
+
 **TikTok originality (most important):** TikTok flags "unoriginal, low-quality" at 0:00. Every TikTok cut needs our own first frame (title card or freeze with our joke), 3 to 4 of our own edits per 10 s, and an angle of ours. Never one continuous source scene.
+
+## Running the pipeline (inputs and setup)
+
+- Project folder: `vo.mp3` (ElevenLabs download), `vo.wav` made with `ffmpeg -i vo.mp3 -ac 1 -ar 16000 vo.wav`, stills as `a/a01.png` to `a/a20.png`, Kling clips as `k_*.mp4`.
+- Word timings: `python3 -c "from faster_whisper import WhisperModel; import json,soundfile as sf; a,_=sf.read('vo.wav',dtype='float32'); seg,_=WhisperModel('small',compute_type='int8').transcribe(a,word_timestamps=True,language='en'); json.dump([[w.word.strip(),round(w.start,2),round(w.end,2)] for s in seg for w in s.words],open('w.json','w'))"`
+- Depth model: Depth Anything V2 Small, ONNX export from Hugging Face (`onnx-community/depth-anything-v2-small`, Apache-2.0 for the Small model). Download `onnx/model.onnx` and change the path at the top of `depth.py` to where you saved it.
+- Fonts: Anton (`AN` path at the top of each build script), Montserrat and Inter for the ASS captions (`fontsdir` in the ffmpeg call). Change the paths for your machine.
+- Generation (ElevenLabs creative tools): create one flow first, then speech (voice and model above), images (gpt-image-2.5-sunburst, 9:16) and video (kling-2.5-turbo, 5 s, 9:16, connected to its still) in that flow. Before videos or batches of images, run with estimate_only and check the credit balance. If ElevenLabs or Canva is out of credits, stop and tell Zayn; never swap in another paid tool or a different look without his yes.
+
+## Packaging (before any build)
+
+- Package first: title, hook frame and the promise are written before the script.
+- Each platform gets its own title and description block. Facts vs legend are labelled on screen where it matters.
+- Add the platform's AI-content disclosure when a video shows realistic scenes that didn't happen.
+
+## QA before delivery
+
+- Duration inside the platform limit (WhatIFs YouTube under 3:00).
+- A frame sheet of the whole cut, the first frame checked on its own, captions inside the safe zone (above the bottom UI).
+- Steez: the name on screen matches the face on screen.
+- Loudness measured, captions spell-checked against the script, and a duplicate check against what's already posted or queued.
 
 ## Who does what (saves Claude usage, Zayn approved)
 
