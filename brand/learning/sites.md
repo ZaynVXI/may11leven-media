@@ -195,3 +195,7 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **awwwards.com/websites/sites_of_the_day/ and /inspiration_search/sites_of_the_day/**: the dated list of winners reads as a stored copy through our web tool (31 entries per page with studio and /sites/ link); open a /sites/ page only after it appears in a search result.
 - **awwwards.com/<studio-slug>/ (e.g. /betteroff.studio/)**: a studio's Awwwards profile lists every award with its date, a fast way to find a mentor's newest work.
 - **minimal.gallery leads to open next time (names only so far):** Vaadigm (vaadigm.studio), Studio Yann Do (yanndo.com), Atmos (atmos.earth), Nick Fouquet (nickfouquet.com), mathi Inc. (mathi.jp).
+
+- **tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/ (and the series after it)**: Codrops' new monthly roundup, 28 projects with makers named; reads as a stored copy. Fast for trends.md.
+- **posts.design**: a hand-collected gallery of real social posts from companies and designers (found through Codrops; not opened yet). The one gallery built for our 07 social service.
+- **tympanus.net/codrops/discover/<project>/**: Codrops' Discover entries give a project's makers, controls and tech in a few lines; the Awwwards winners often have one (The Aviator did).

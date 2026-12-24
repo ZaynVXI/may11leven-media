@@ -288,3 +288,23 @@ Sheets: `brand/refs/reels/reel-277b93b5.jpg`, `brand/refs/reels/reel-2a8e56ce.jp
   - **For us:** an event film holds together with one tint and fixed corner type while the shots change fast; the info (date, place) never moves. A person appears in this film, so no frame of it goes into our work.
 - **External: booleanSequence (Awwwards listing, 18 Dec):** its loader "Boot: false becomes true" and "Click, wave, swap" suggest the loop for a two-value film: one state flips to the other on a beat. Read about, not watched.
 - **Length:** the genome pan runs as long as its five steps; the poster film as long as its five lines of info. The product's moments set the length (motion-learnings.md). Urugo's reel: the slider moves 1 to 20 years, the big number follows, about 6 s, then holds on 48%.
+
+## Study: the mark pinned while the world cuts under it; a whole brand guideline scrolled as a document (reel-36e12801, reel-5db7dce0, plus Loopsii's case study)
+**reel-36e12801 (Obrazur's Helione identity, 8 frames, held about 1 s each):**
+- **Hook:** frame 1 is hands holding a blue printed sheet with the five-dot mark; the mark is already dead centre.
+- **Cut rhythm:** hard cuts on an even beat, no transitions; the reel then repeats (the second row of the sheet is the same eight frames).
+- **Camera:** locked; the only thing that never moves is the mark, at the same size in the same spot on every frame: a print, a white coat, a dark screen, a ray of dots, an orange poster in a cinema, a box set, the back of a car, a dot pattern.
+- **Type in and out:** almost none; one line on the poster ("OF COMPANIES ARE UNPREPARED...") and the URL, set in mono.
+- **Sound:** not in the sheet; the even cuts suggest a steady beat.
+- **Cover:** frame 1 (hands and print) works as a cover: one focal point, real hands, the mark.
+- **Lesson:** pin the mark and cut the world under it. The viewer learns the logo by seeing it survive eight surfaces.
+**reel-5db7dce0 (WOB Studio's Hajar Design Studio guideline):**
+- **Hook:** a full-screen PDF viewer with a thumbnail rail on the right; the pages are already moving.
+- **Cut rhythm:** no cuts at all; one continuous scroll down the guideline, section dividers in curly brackets ("{ LOGO SUITE }", "{ COLOUR PALETTE }", "{ BRAND MOODBOARD }", "{ WEB VISUALS }") marking the beats.
+- **Camera:** screen recording, locked; the rail's highlighted thumbnail moves with the scroll, so you always know where you are.
+- **Type in and out:** the guideline's own type; no captions over it.
+- **Transitions:** the scroll is the transition.
+- **Cover:** a divider page would be the cleanest cover; the busy grid frame is not.
+- **Lesson:** a brand book can be its own reel if the dividers are designed as title cards.
+**External: Loopsii (Codrops case study):** the hero moves by a stated rule (three steps out, the same three back, four rounds per timeline), the orbit runs 40 s linear, the counter 1.1 s power2.inOut. The loop always returns to the first frame, which is what makes a reel loop cleanly.
+**For our next reel:** an identity reel for a concept brand where the mark stays pinned centre and eight real surfaces cut under it on the beat, ending on the frame it began with so it loops; length set by the surfaces we really have (eight at about 1 s), not by a target.

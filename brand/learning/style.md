@@ -440,3 +440,27 @@ Sources: dribbble.com/qclay (profile list, a stored copy), and three new tiles s
 - **Flag 1, repetition on X:** the prompt-injection story runs three times in six days (24 Dec dark slide, 27 Dec terminal log, 29 Dec result slide, plus LinkedIn on the 29th). Keep the 29 Dec result post and move one of the other two into January.
 - **Flag 2, service rotation:** 24 to 31 Dec on X covers 06 AI agents (three), 05 automation (two), 01 brand (two), 04 packaging, 02 web and 07 social; 03 apps is missing. Add one app post (Mita or Pima) in the first week of January.
 - **Dark and light balance:** fine on X (two dark tiles, 24 and 27 Dec, among light ones). The 31 Dec "365 dots tomorrow" has no image; if it goes to Instagram it needs a still.
+
+## WOB Studio: the logofolio as a recurring tile, and Gulf brands told by their season (rotation)
+Refs (ours): brand/refs/wob-8f643520.jpg and wob-9a836c58.jpg (two grid screenshots Zayn saved, not studied before), plus wob-41d52a73.jpg. Their newest online work wasn't reachable today (no wob.studio result came back; earlier, the site refused the fetch), so this is a close read of the saved grids.
+### Colour (sampled from the screenshots, 1 x 1 average of each area)
+- The frame stays cream: logofolio tiles in butter cream (earlier measured #FFF6CF), Beyat Gallery's page cream about #E1D7BF.
+- Each client brings one deep colour: LV Trust plum #340319 with slate blue #707BA7 (business cards on blue cloth), Seakin date brown #2F1C0C, Stolac olive about #9C952C.
+### Typography
+- "[WOB STUDIO] LOGOFOLIO / PART 01, 02, 03" in a light neo-grotesk caps, the studio name in square brackets, a small "PART" line below; Beyat Gallery in a wide caps serif with its Arabic name beside it; Stolac in a geometric caps sans with the © set as part of the wordmark.
+### Grid and ideas
+- **The series tile:** the logofolio is a cream sheet hanging from three binder rings, the same tile three times in the grid (Part 01, 02, 03), each opening a carousel of marks. The rings say "this is a book", the part number says "there's more".
+- **Gulf brands told by season and language:** Seakin (seakin.ae) posts "THE DATE PALM SUMMER 2026, LIMITED PIECES" with three enamelled pendants on brown, and "RUTTAB SEASON APPROACHES" in English beside the Arabic wordmark; Beyat Gallery (Dubai) shows its site on a laptop and a clipboard print, bilingual throughout.
+- **Proof as objects in light:** business cards on cloth, a print on a clipboard, a phone on a woven chair: every identity is shown as a thing in a room, never flat on a grey board.
+### How they present work on Instagram
+Series tiles (logofolio parts, "[BTS]", "{GO ON, SWIPE}") alternate with object tiles. Square brackets and curly brackets are their typographic signature for asides. A client's launch gets three tiles in a row (Stolac: wordmark, model, product), so the grid reads in rows.
+### Try this week
+A "Marks, part 01" series tile for us: one Bone sheet with the 11 mark's red dot as the only colour, our handle and the part number in Plex Mono, opening a carousel of our concept marks (Paa, Binyebwa, Jahazi). For our Gulf angle, tell a concept brand by its season, not its product list (a Lamu dhow brand by the kaskazi wind months, a Gulf dates brand by ruttab season), in English with the Arabic name checked by a native speaker before anything is shown.
+
+## Feed check (Thu, Buffer "My organization", read only; Metricool 7782767 still returns 403 "Access denied to blog")
+Instagram grid tiles queued: Christmas (25 Dec, 10:00 am Vienna; one red bauble on pale grey) and New Year (1 Jan, 10:00 am; 365 raised dots, one red, on pale grey). Nothing else is queued for the Instagram grid; X carries the daily posts (two a day to 4 Jan) and LinkedIn has Try to break it No. 03 on 29 Dec.
+- **Covers:** both clean, one focal point each (the bauble; the one red dot). Pass.
+- **Dark/light:** two pale grey tiles in a row with the same idea (one red dot on grey). **Flag:** they'll sit side by side and read as one post twice; a dark tile between them would help.
+- **Loud tiles:** none. Pass.
+- **Service rotation:** neither tile names a service. **Flag:** nothing from 01 to 07 is queued for the Instagram grid after Christmas; only 2 of the next 9 tiles exist.
+- Nothing was changed in Buffer; these are notes for Zayn.

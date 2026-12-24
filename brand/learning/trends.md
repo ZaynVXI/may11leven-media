@@ -184,3 +184,21 @@ Read this time: Awwwards' Sites of the Day listing and the /sites/ pages for Dwe
    - The move: the wait, the empty state and the error are written in the product's own language, not a spinner.
    - Fits: 02 web, 03 app, 06 AI agents (an agent's "thinking" state). Visual languages: Terminal and ops, Technical figure.
    - Ours: a mobile-money app whose loader counts the shillings being checked; an agent page whose wait state lists the documents it is reading, by name.
+
+## Sweep: the camera flies through a real place, live controls that redraw as you move them, sound taken from real objects
+Sources read today: Codrops "New on the creative web" (tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/, a stored copy listing 28 projects) and Codrops' "Building Loopsii" case study. Dribbble, Godly, Land-book, Siteinspire, Minimal Gallery, Refero, Details and Design Spells weren't reached this run (no usable results came back; Dribbble's PXDX profile read as a stored copy only). Mobbin not used (its connector needs a paid plan).
+1. **The camera moves through a real or real-feeling place.**
+   - Sources: Tailfin (Felix Yang, an open-source WebGPU flight simulator "from the Swiss Alps to Manhattan at dusk"), No Flat Ground (Jan Ilavsky, a downhill bike run through a fictional Genoa), swing city (Jake Fitzgerald, a painted Brooklyn at dusk), and The Aviator (Site of the Day, 23 Dec).
+   - The move: the visitor isn't shown a place, they travel through it, usually at dusk.
+   - Fits: 02 web and 04 3D for tourism and property (a lodge site where you fly the last kilometre in), 07 social as a reel. Visual languages: Tactile object, Warm editorial.
+   - Ours: a Blender fly-in along the real approach to a Lake Kivu or Lamu property, drawn from real elevation and a real map, stopping on the booking card; never a generated "AI walk-through".
+2. **Live controls that redraw the thing as you move them.**
+   - Sources: Book of Shapes (Nikolaj Sokolowski, patterns that redraw as a slider moves and export as SVG), DialKit (Josh Puckett, radius and bounce as live dials that save back to code), Paper Mirror (a frame previewed as a real page as you edit).
+   - The move: the parameter is the interface; the result answers in the same frame.
+   - Fits: 01 brand (a client tunes their own pattern), 02 web, 03 app. Visual languages: Swiss data, Technical figure.
+   - Ours: the brand-book "pattern" page ships with one slider (density or rhythm) that redraws the client's own pattern and exports it, so the system is a tool, not a PDF.
+3. **Interface sound taken from real things.**
+   - Sources: Button Sounds (Josh W. Comeau, recorded click and toggle sounds "taken from everyday devices"); Loopsii's waitlist fireworks; Motto's report pages that wrinkle and turn like paper.
+   - The move: the feedback sounds and moves like an object, not a synth beep.
+   - Fits: 03 apps, 02 web, 07 reels (designed sound is already on our PXDX bar). Visual languages: Tactile object, Bright consumer.
+   - Ours: record our own clicks (a pen cap, a key on a till, a door latch in a hotel) with a phone, clean them in Audacity, and use one per product; always off by default on the web and on in reels.

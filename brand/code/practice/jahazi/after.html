@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Jahazi, sunset sails from Lamu (concept tile)</title>
+<style>
+@font-face{font-family:Gloock;src:url(Gloock-Regular.ttf)}
+@font-face{font-family:Hanken;src:url(HankenGrotesk.ttf)}
+@font-face{font-family:PlexMono;src:url(IBMPlexMono-Regular.ttf)}
+:root{--dusk:#1D2645;--sea:#131A30;--cloth:#EFE6D3;--ink:#141B2E;--muted:#B9B3A6;--sun:#E0672E}
+html,body{margin:0;background:#000}
+.tile{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--dusk);font-family:Hanken,sans-serif;color:var(--cloth)}
+svg{position:absolute;inset:0}
+.mark{position:absolute;left:64px;top:52px;font:46px/1 Gloock;letter-spacing:-.01em}
+.handle{position:absolute;right:64px;top:66px;font:17px/1 PlexMono;letter-spacing:.06em;color:var(--muted)}
+.copy{position:absolute;left:64px;right:64px;top:1030px}
+.labels{display:flex;gap:10px;margin:0 0 22px;padding:0;list-style:none}
+.labels li{font:16px/1 PlexMono;padding:9px 13px;border:1px solid #5B6280;border-radius:4px;color:var(--cloth)}
+h1{margin:0;font:600 54px/1.04 Hanken;letter-spacing:-.025em;max-width:880px;text-wrap:balance}
+.truth{margin:18px 0 0;font:19px/1.4 Hanken;color:var(--muted);max-width:760px}
+.foot{position:absolute;left:64px;right:64px;bottom:44px;display:flex;justify-content:space-between;font:16px/1 PlexMono;color:var(--muted)}
+</style></head><body>
+<main class="tile" aria-label="Jahazi concept tile">
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="alt">
+ <title id="alt">A dhow's lateen sail in cream on a dusk sky, with "6:23" in large serif numerals printed across the sail. A small orange sun touches the horizon behind the stern.</title>
+ <defs>
+  <linearGradient id="lit" x1="0.95" y1="0.95" x2="0.2" y2="0.2">
+   <stop offset="0" stop-color="#F3DDC0"/><stop offset=".45" stop-color="#EFE6D3"/><stop offset="1" stop-color="#E4DFD2"/>
+  </linearGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+   <feTurbulence type="fractalNoise" baseFrequency="1.6 0.35" numOctaves="2" seed="7" result="n"/>
+   <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.28  0 0 0 0.13 0"/>
+   <feComposite in2="SourceGraphic" operator="in"/>
+  </filter>
+  <clipPath id="sail"><path d="M70 842 L1010 132 Q 900 520 852 948 Q 470 860 70 842 Z"/></clipPath>
+ </defs>
+ <!-- sea -->
+ <rect x="0" y="978" width="1080" height="372" fill="#131A30"/>
+ <!-- sun, behind everything on the boat -->
+ <circle cx="986" cy="978" r="32" fill="#E0672E"/>
+ <rect x="0" y="978" width="1080" height="60" fill="#131A30"/>
+ <!-- mast, behind the sail -->
+ <line x1="600" y1="470" x2="588" y2="968" stroke="#EFE6D3" stroke-width="6"/>
+ <!-- sail -->
+ <path d="M70 842 L1010 132 Q 900 520 852 948 Q 470 860 70 842 Z" fill="url(#lit)"/>
+ <path d="M70 842 L1010 132 Q 900 520 852 948 Q 470 860 70 842 Z" fill="#000" filter="url(#grain)"/>
+ <!-- seams: real cotton panels run parallel to the leech -->
+ <g clip-path="url(#sail)" stroke="#E2D7C0" stroke-width="2" fill="none">
+  <path d="M880 230 Q 790 560 750 930"/><path d="M750 330 Q 680 620 650 915"/><path d="M620 430 Q 570 680 548 900"/><path d="M490 525 Q 455 720 445 885"/><path d="M360 625 Q 345 770 342 868"/>
+ </g>
+ <!-- the time, printed on the cloth -->
+ <text x="372" y="828" clip-path="url(#sail)" font-family="Gloock" font-size="262" fill="#141B2E" letter-spacing="-4">6:23</text>
+ <!-- yard and mast -->
+ <line x1="60" y1="850" x2="1060" y2="95" stroke="#EFE6D3" stroke-width="5" stroke-linecap="round"/>
+ <!-- hull: raised square stern to the right, long bow to the left -->
+ <path d="M110 918 Q 190 958 330 970 L860 950 L888 904 L914 904 L902 986 Q 600 1004 300 990 Q 170 975 96 900 Z" fill="#0B1022"/>
+</svg>
+<div class="mark">Jahazi</div>
+<div class="handle">@may11leven.labs</div>
+<section class="copy">
+ <ul class="labels" aria-label="About this post"><li>Concept identity</li><li>01 Brand</li><li>Lamu, Kenya</li></ul>
+ <h1>We sail an hour before the sun sets.</h1>
+ <p class="truth">Sunset in Lamu this week: about 6:23 pm. Our own sum, not a forecast.</p>
+</section>
+<div class="foot"><span>Boards 5:20 pm · back after dark</span><span>Concept, not a client</span></div>
+</main></body></html>
