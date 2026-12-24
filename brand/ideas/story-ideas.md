@@ -50,7 +50,7 @@ Ideas from the evening study. Never scheduled from here; each needs Zayn's appro
 
 ## Creative leaders agree: craft is the 2027 edge
 
-- **Posted:** scheduled as a 3-frame story, `stories/posted/craft-2027/` (service 01 brand identity). Source re-checked at Creative Boom.
+- **Posted:** scheduled as a 1-frame story (queue limit), `stories/posted/craft-2027/` (service 01 brand identity). Source re-checked at Creative Boom.
 
 - **Point:** Creative Boom asked creative leaders for their 2027 predictions and every one gave the same answer: craft will be the competitive edge. When anyone can generate an image, the hand-made decision is what a client pays for. This is our "crafted, not prompted" line, said by others.
 - **Source:** Creative Boom, Tom May, 7 Dec 2026 (https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/). Brendán Murphy (Lippincott): "For designers, 2027 will bring the opposite of AI and the return of the human." Thomas Lichtblau (Wild): "In 2027, studios will become toolmakers." **Status: checked at Creative Boom, the original interviews.** Quotes are opinions, not data; credit the speaker and the publication on the frame.
