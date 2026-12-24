@@ -1,0 +1,8 @@
+- person_and_moment: a follower scrolling on Christmas morning, between family and phone
+- human_trace: a thin thread and a ring cap, the way a real bauble hangs, slightly off-centre
+- idea_from: our own mark, the one red dot, hung up as the only ornament
+- rule_broken: no tree, snow, gold or stock greeting; one object and two lines
+- delight: the red dot in the mark and the ornament are the same thing
+- remember_one_thing: the red dot is our only ornament
+- any_studio_test: no, only our studio has a red dot as its mark
+- directions_discarded: a snow scene, a tree built from the S mark, a typographic wish on dark green

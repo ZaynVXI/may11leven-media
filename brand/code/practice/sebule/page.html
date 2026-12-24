@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sebule Two, two-seat sofa</title>
+<style>
+@font-face{font-family:"Familjen";src:url("../../../fonts/library/familjengrotesk/FamiljenGrotesk[wght].ttf") format("truetype");font-weight:400 700}
+@font-face{font-family:"DM Mono";src:url("../../../fonts/library/dmmono/DMMono-Regular.ttf") format("truetype");font-weight:400}
+:root{
+  --ground:#E9E5DE; --ink:#1F1B18; --soft:#6B625A; --line:#CFC8BE; --tape:#C2410C;
+  --ease:cubic-bezier(.22,1,.36,1); --dur:.6s;
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ground);color:var(--ink);font-family:"Familjen",system-ui,sans-serif;font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+.mono{font-family:"DM Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.02em;text-transform:uppercase}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 40px}
+nav .mark{font-size:16px;font-weight:600;letter-spacing:-.01em;display:flex;gap:10px;align-items:center}
+nav ul{display:flex;gap:28px;list-style:none;padding:0}
+nav a{color:var(--ink);text-decoration:none}
+.decisions{list-style:none;padding:0;margin-top:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;color:var(--soft)}
+.decisions li{text-wrap:pretty}
+.decisions b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+main{display:grid;grid-template-columns:7fr 5fr;gap:40px;padding:8px 40px 40px;align-items:start}
+.stage{position:relative;aspect-ratio:16/11;overflow:hidden;background:#DCD6CD}
+.stage img{outline:1px solid rgba(31,27,24,.06);outline-offset:-1px;width:100%;height:100%;object-fit:cover;object-position:50% 60%;display:block}
+.chips{position:absolute;top:20px;left:20px;display:flex;gap:6px}
+.chip{background:var(--ground);padding:6px 9px}
+.buy h1{text-wrap:balance;font-size:44px;font-weight:500;letter-spacing:-.02em;line-height:1.05}
+.price{margin-top:8px;font-size:16px}
+.dims{margin-top:20px;display:flex;gap:18px;color:var(--soft)}
+.dims b{color:var(--ink);font-weight:400}
+.fit{margin-top:28px;border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:1fr 240px;gap:24px;align-items:stretch}
+.fit>div{display:flex;flex-direction:column}
+.fit>div>[role=status]{margin-top:auto}
+.fit h2{font-size:16px;font-weight:500}
+label{display:block;margin-top:14px;color:var(--soft)}
+.field{display:flex;align-items:center;gap:8px;margin-top:6px}
+input{font:inherit;font-family:"DM Mono",monospace;font-size:16px;width:96px;padding:10px 12px;border:1px solid var(--ink);background:transparent;color:var(--ink)}
+.answer{font-size:44px;text-wrap:balance;font-weight:500;letter-spacing:-.02em;line-height:1;margin-top:18px}
+.why{margin-top:6px;color:var(--soft);text-wrap:pretty;max-width:34ch}
+svg{width:240px;height:auto;display:block;overflow:visible}
+svg text{font-family:"DM Mono",monospace;font-size:12px;fill:var(--ink)}
+svg .soft{fill:var(--soft)}
+.cta{margin-top:24px;display:block;width:100%;padding:15px 16px;background:var(--ink);color:var(--ground);border:0;font:inherit;font-size:16px;text-align:left;cursor:pointer}
+dl{margin-top:24px;display:grid;grid-template-columns:120px 1fr;row-gap:6px;border-top:1px solid var(--line);padding-top:16px}
+dt{color:var(--soft)}
+footer{padding:0 40px 24px;color:var(--soft)}
+#prof{transform-box:fill-box;transform-origin:center;transition:transform var(--dur) var(--ease)}
+@media (prefers-reduced-motion:reduce){#prof{transition:none}}
+@media (max-width:900px){
+  nav,main,footer{padding-left:16px;padding-right:16px}
+  nav ul{gap:16px}
+  main{grid-template-columns:1fr;gap:28px}
+  .left{display:contents}
+  .stage{order:0} .buy{order:1} .decisions{order:2;grid-template-columns:1fr;gap:14px;margin-top:0}
+  .fit{grid-template-columns:1fr;gap:20px}
+  svg{width:240px;margin:0 auto}
+  .buy h1,.answer{font-size:36px}
+}
+@media (max-width:360px){ nav ul li:not(:last-child){display:none} }
+</style>
+</head>
+<body>
+<nav>
+  <div class="mark">Sebule</div>
+  <ul class="mono"><li><a href="#">Sofas</a></li><li><a href="#">Chairs</a></li><li><a href="#">Delivery</a></li><li><a href="#">Bag (0)</a></li></ul>
+</nav>
+<main>
+  <div class="left">
+  <div class="stage">
+    <img src="out/hero.png" alt="The Sebule Two sofa in clay wool on a pale cypress base with four tapered legs, in a lime-washed room.">
+    <div class="chips mono"><span class="chip">Made in Nairobi</span><span class="chip">Cypress + wool</span></div>
+  </div>
+  <ol class="decisions">
+    <li><b>Sizes in centimetres.</b> Not 0.8 m or 1.6 m. Width, depth and height, named plainly.</li>
+    <li><b>The legs screw off.</b> By hand, no tools. It takes 14 cm off the hardest measurement.</li>
+    <li><b>We carry it in.</b> Two people, up the stairs, into the room. Then we take the wrapping away.</li>
+  </ol>
+  </div>
+  <section class="buy">
+    <h1>Sebule Two</h1>
+    <p class="price">KES 58,000</p>
+    <p class="dims mono"><span>W <b>182</b></span><span>D <b>84</b></span><span>H <b>76</b></span><span>Legs <b>14</b> cm</span></p>
+
+    <div class="fit">
+      <div>
+        <h2>Will it go through your door?</h2>
+        <label for="door">Your door width, in centimetres</label>
+        <div class="field"><input id="door" type="number" inputmode="numeric" min="40" max="140" value="80"><span class="mono">cm</span></div>
+        <div role="status" aria-live="polite"><p class="answer" id="ans">4 cm to spare</p>
+        <p class="why" id="why">On its back it's 76 cm across. Your door is 80.</p></div>
+      </div>
+      <svg id="fig" viewBox="0 0 240 340" role="img" aria-labelledby="figt">
+        <title id="figt">Side view of the sofa on its back, 76 cm across, inside an 80 cm door drawn to the same scale.</title>
+        <defs><clipPath id="nolegs" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="150" height="111"/></clipPath></defs><g id="door-g"></g>
+        <image id="prof" href="out/side.png" width="0" height="0"/>
+      </svg>
+    </div>
+
+    <button class="cta">Order, KES 58,000</button>
+    <dl class="mono">
+      <dt>Frame</dt><dd>Kiln-dried cypress</dd>
+      <dt>Fabric</dt><dd>Wool blend, clay</dd>
+      <dt>Legs</dt><dd>Cypress, screw off</dd>
+      <dt>Delivery</dt><dd>Two people, carried in</dd>
+    </dl>
+  </section>
+</main>
+<footer class="mono">Concept, not a client. Sizes in centimetres.</footer>
+<script>
+// true sizes in cm; the side render is 1000 px = 100 cm, floor at y = 880 px
+const D=84,H=76,LEGS=14, DOOR_H=200, S=1.5; // 1.5 px per cm in the figure
+const W0=240, FLOOR=330;
+const fig=document.getElementById('fig'), g=document.getElementById('door-g'), prof=document.getElementById('prof');
+function draw(w, across){
+  const dw=w*S, x0=(W0-dw)/2, y0=FLOOR-DOOR_H*S, cx=W0/2;
+  const a=across*S, ax=cx-a/2;
+  const gap=Math.max(0,(dw-a)/2);
+  g.innerHTML=
+   // the door opening, dashed in tape orange, with its width written above it
+   `<rect x="${x0}" y="${y0}" width="${dw}" height="${DOOR_H*S}" fill="none" stroke="#C2410C" stroke-width="1.5" stroke-dasharray="4 3"/>`+
+   `<line x1="${x0}" y1="${y0-10}" x2="${x0+dw}" y2="${y0-10}" stroke="#1F1B18"/><line x1="${x0}" y1="${y0-14}" x2="${x0}" y2="${y0-6}" stroke="#1F1B18"/><line x1="${x0+dw}" y1="${y0-14}" x2="${x0+dw}" y2="${y0-6}" stroke="#1F1B18"/>`+
+   `<text x="${cx}" y="${y0-18}" text-anchor="middle">Door ${w}</text>`+
+   // the sofa's width on its back, measured just above it
+   `<line x1="${ax}" y1="${FLOOR-D*S-14}" x2="${ax+a}" y2="${FLOOR-D*S-14}" stroke="#1F1B18"/><line x1="${ax}" y1="${FLOOR-D*S-18}" x2="${ax}" y2="${FLOOR-D*S-10}" stroke="#1F1B18"/><line x1="${ax+a}" y1="${FLOOR-D*S-18}" x2="${ax+a}" y2="${FLOOR-D*S-10}" stroke="#1F1B18"/>`+
+   `<text x="${cx}" y="${FLOOR-D*S-22}" text-anchor="middle">Sofa ${across}</text>`+
+   `<line x1="0" y1="${FLOOR}" x2="${W0}" y2="${FLOOR}" stroke="#CFC8BE"/>`;
+  const size=100*S;
+  prof.setAttribute('width',size); prof.setAttribute('height',size);
+  // render: 1 px = 1 mm, sofa x 80..920, floor at y 880; rotated 90deg clockwise its back sits 8 cm above the image bottom
+  const legsOff = across < H;
+  // CSS transform (not the SVG attribute) so the --dur/--ease transition runs; reduced motion jumps
+  prof.style.transform=`translate(${cx-size/2 + (legsOff? -LEGS*S/2:0)}px, ${FLOOR+8*S-size}px) rotate(90deg)`;
+  prof.setAttribute('clip-path', legsOff ? 'url(#nolegs)' : '');
+}
+function update(){
+  const raw=document.getElementById('door').value, w=Math.round(+raw||0), ans=document.getElementById('ans'), why=document.getElementById('why');
+  if(!raw || w<40 || w>140){ans.textContent='Measure your door'; why.textContent='Type the width of the narrowest door on the way in, frame to frame, between 40 and 140 cm.'; return;}
+  const on=w-H, off=w-(H-LEGS);
+  let across=H;
+  if(on>=2){ans.textContent=on+' cm to spare'; why.textContent=`On its back it's ${H} cm across. Your door is ${w}.`}
+  else if(off>=2){across=H-LEGS; ans.textContent='Legs off'; why.textContent=`With the legs on it's ${H} cm across. They screw off by hand: then it's ${H-LEGS} cm, with ${off} cm to spare.`}
+  else {ans.textContent='Too tight'; why.textContent=`Even with the legs off it's ${H-LEGS} cm across. Ask us for a narrower base.`}
+  document.getElementById('figt').textContent=`Side view of the sofa on its back, ${across} cm across, inside a ${w} cm door drawn to the same scale.`;
+  draw(w, across);
+}
+document.getElementById('door').addEventListener('input',update); update();
+</script>
+</body>
+</html>

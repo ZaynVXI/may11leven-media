@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ikaze desk: front desk agent</title>
+<style>
+@font-face{font-family:"Host";src:url("../../../fonts/library/hostgrotesk/HostGrotesk[wght].ttf") format("truetype");font-weight:300 800}
+@font-face{font-family:"GMono";src:url("../../../fonts/library/geistmono/GeistMono[wght].ttf") format("truetype");font-weight:100 900}
+:root{--ash:#ECEAE4;--ink:#161614;--mute:#6A675F;--line:#CFCBC1;--clay:#9E3A22}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;background:var(--ash);color:var(--ink);font:400 14px/1.4 Host,sans-serif;overflow:hidden}
+.mono{font-family:GMono,monospace;font-size:11px;letter-spacing:.02em;text-transform:uppercase}
+header{height:56px;display:flex;align-items:center;gap:24px;padding:0 24px;border-bottom:1px solid var(--line)}
+header b{font-weight:600;font-size:16px}
+header .sp{flex:1}
+.btn{background:var(--ink);color:var(--ash);border-radius:20px;padding:9px 16px;font-weight:500}
+main{display:grid;grid-template-columns:320px 1fr 360px;height:844px}
+aside{padding:24px;border-right:1px solid var(--line)}
+.right{border-left:1px solid var(--line);border-right:0}
+h1{font-size:28px;font-weight:600;letter-spacing:-.01em;margin:8px 0 12px}
+.big{font-size:120px;font-weight:700;letter-spacing:-.04em;line-height:1;margin-top:40px}
+.ticks{display:flex;gap:2px;margin:16px 0}
+.ticks i{width:4px;height:20px;background:var(--ink)}
+.ticks i.h{background:var(--clay)}
+.canvas{position:relative;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:24px 24px}
+.node{position:absolute;background:#fff;border-radius:12px;padding:14px 16px;width:220px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.node .mono{color:var(--mute)}
+.node p{margin-top:6px}
+.agent{left:300px;top:330px;width:200px;background:var(--ink);color:var(--ash)}
+.never{border:2px dashed var(--clay);background:#fff}
+svg{position:absolute;inset:0}
+.msg{background:#fff;border-radius:12px;padding:12px;margin:12px 0}
+.msg.g{background:#DCF8C6}
+</style></head><body>
+<header><b>Ikaze desk</b><span class="mono">Agents / Front desk</span><span class="sp"></span><span class="mono">Live</span><span class="btn">Test agent</span></header>
+<main>
+<aside>
+<span class="mono">Ibirunga House, Kinigi</span>
+<h1>Front desk agent</h1>
+<p>Answers guests on WhatsApp. Hands money and permits to a person.</p>
+<div class="big">82%</div>
+<p>trained</p>
+<div class="ticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i></div>
+<p class="mono" style="margin-top:40px">Hands to</p><p>Aline M.</p>
+</aside>
+<section class="canvas">
+<svg width="760" height="844"><path d="M240 140 C 330 140, 300 360, 400 360" stroke="#161614" fill="none" stroke-dasharray="4 4"/><path d="M240 600 C 330 600, 300 380, 400 380" stroke="#161614" fill="none" stroke-dasharray="4 4"/><path d="M500 360 C 560 360, 560 160, 620 160" stroke="#161614" fill="none" stroke-dasharray="4 4"/><path d="M500 380 C 560 380, 560 620, 620 620" stroke="#9E3A22" fill="none" stroke-dasharray="4 4"/></svg>
+<div class="node" style="left:24px;top:100px"><span class="mono">PDF</span><p>Room rates 2026</p></div>
+<div class="node" style="left:24px;top:560px"><span class="mono">Note</span><p>House rules</p></div>
+<div class="node agent"><span class="mono" style="color:#A9A59B">Agent</span><p>Front desk</p></div>
+<div class="node" style="left:520px;top:110px"><span class="mono">XLSX</span><p>Transfer times</p></div>
+<div class="node never" style="left:520px;top:580px"><span class="mono" style="color:var(--clay)">Never answers</span><p>Gorilla permits</p></div>
+</section>
+<aside class="right">
+<span class="mono">Test</span>
+<div class="msg g">How much is a gorilla permit?</div>
+<div class="msg">Permit prices can change, so Aline will confirm.</div>
+<div class="msg g">What time is check-in?</div>
+<div class="msg">From 2 pm.</div>
+</aside>
+</main>
+</body></html>

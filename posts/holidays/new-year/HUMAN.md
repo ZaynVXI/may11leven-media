@@ -1,0 +1,8 @@
+- person_and_moment: a follower scrolling on the first morning of the year, phone in hand
+- human_trace: 365 real, slightly shadowed dots, one per day, the last row short as a real year ends
+- idea_from: a wall calendar and a braille cell, one dot per day
+- rule_broken: no fireworks, champagne or countdown; a quiet grid with one colour
+- delight: the last row has exactly 4 dots, and it is day 1 of 365
+- remember_one_thing: a year drawn as 365 white dots with only the first one red, counted at 19 per row
+- any_studio_test: no, only our studio has a red dot as its mark
+- directions_discarded: a countdown clock, an S mark made of 2027 dots, a typographic wish on dark green

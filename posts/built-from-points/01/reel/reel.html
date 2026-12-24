@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BG;src:url("../../../../brand/fonts/library/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf")}
+@font-face{font-family:DM;src:url(../../../../brand/fonts/library/dmmono/DMMono-Regular.ttf)}
+@font-face{font-family:IT;font-weight:500;src:url(../../../../brand/fonts/InterTight-Medium.ttf)}
+@font-face{font-family:PM;src:url(../../../../brand/fonts/PlexMono.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF0EC}
+.lab{font:400 24px DM;letter-spacing:.04em;text-transform:uppercase}
+.d{font-family:BG;font-variation-settings:'wdth' 75,'wght' 700,'opsz' 96;line-height:.9}
+#A{position:absolute;inset:0;background:#EEF0EC}
+#B{position:absolute;inset:0;overflow:hidden;opacity:0;background:#13241A}
+#B img{position:absolute;left:0;top:0;height:1920px;transform-origin:50% 55%}
+#E{position:absolute;inset:0;background:#141213;opacity:0;color:#ECEAE4;font-family:IT}
+</style></head><body>
+<div id="A">
+  <div style="position:absolute;left:80px;right:80px;top:110px;display:flex;justify-content:space-between" class="lab"><span id="hd" style="color:#7D857E">Same Day · concept</span><span style="color:#7D857E">Built from points · 01</span></div>
+  <svg id="sv" style="position:absolute;left:90px;top:330px" width="900" height="900" viewBox="-0.8 -0.8 13.6 13.6">
+    <g id="grid" stroke="#13241A" stroke-opacity=".12" stroke-width=".02"></g>
+    <path id="road" fill="none" stroke="#13241A" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="farms"></g><circle id="st" fill="#D7322B" r="0"/><g id="labs" font-family="DM" font-size=".36" fill="#13241A"></g>
+  </svg>
+  <div id="cap" class="d" style="position:absolute;left:80px;right:80px;top:1340px;font-size:118px;color:#13241A"></div>
+  <div id="sub" style="position:absolute;left:80px;right:80px;top:1580px;font-family:BG;font-variation-settings:'wdth' 100,'wght' 400,'opsz' 24;font-size:36px;line-height:1.35;color:#7D857E"></div>
+</div>
+<div id="B"><img id="ph" src="../s1.jpg"></div>
+<div id="E">
+  <div style="position:absolute;left:80px;right:80px;top:110px;display:flex;justify-content:space-between;font:400 22px PM;letter-spacing:.08em;text-transform:uppercase;color:rgba(236,234,228,.5)"><span>Built from points · 01</span><span>Brand identity</span></div>
+  <div style="position:absolute;left:80px;right:80px;top:520px;font:500 104px/1.02 IT;letter-spacing:-.035em">What does your logo know about your business?</div>
+  <div style="position:absolute;left:80px;right:80px;top:1060px;font:400 38px/1.42 IT;color:rgba(236,234,228,.75)">We measure first, then draw.</div>
+  <div style="position:absolute;left:80px;bottom:300px;font:500 40px IT"><span style="color:#FF4A1C">Comment 11</span> for a free first look.</div>
+  <img src="../../../../brand/figma/may11leven-logo-white.svg" style="position:absolute;left:80px;bottom:180px;width:220px">
+</div>
+<script>
+const M={"d": "M 10.200 1.800 L 4.317 2.396 Q 2.800 2.550 2.800 4.075 L 2.800 4.075 Q 2.800 5.600 4.313 5.789 L 7.687 6.211 Q 9.200 6.400 9.200 7.925 L 9.200 7.925 Q 9.200 9.450 7.683 9.607 L 3.900 10.000", "farms": [[10.2, 1.8, "6:40 AM"], [5.76, 2.25, "7:15 AM"], [3.312, 5.664, "8:05 AM"], [7.4079999999999995, 6.176, "9:30 AM"], [9.2, 9.45, "10:50 AM"], [5.914, 9.791, "12:20 PM"]], "station": [1.9, 10.2]};const NS='http://www.w3.org/2000/svg';
+const OFF=[[-1.0,-.6],[-.1,-.62],[-.4,1.0],[-.1,-.55],[.55,.12],[-.6,.95]];
+const g=document.getElementById('grid');for(let i=0;i<=12;i++){for(const [x1,y1,x2,y2] of [[i,0,i,12],[0,i,12,i]]){const l=document.createElementNS(NS,'line');l.setAttribute('x1',x1);l.setAttribute('y1',y1);l.setAttribute('x2',x2);l.setAttribute('y2',y2);g.appendChild(l)}}
+const road=document.getElementById('road');road.setAttribute('d',M.d);const L=road.getTotalLength();road.style.strokeDasharray=L;
+const farms=[],labs=[];M.farms.forEach(([x,y,t],i)=>{const c=document.createElementNS(NS,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('fill','#13241A');document.getElementById('farms').appendChild(c);farms.push(c);
+ const tx=document.createElementNS(NS,'text');tx.setAttribute('x',x+OFF[i][0]);tx.setAttribute('y',y+OFF[i][1]);tx.textContent=t;document.getElementById('labs').appendChild(tx);labs.push(tx)});
+const st=document.getElementById('st');st.setAttribute('cx',M.station[0]);st.setAttribute('cy',M.station[1]);
+const stl=document.createElementNS(NS,'text');stl.setAttribute('x',M.station[0]-.6);stl.setAttribute('y',M.station[1]+1.08);stl.textContent='STATION';document.getElementById('labs').appendChild(stl);labs.push(stl);
+// farm positions along the road (for sound sync)
+window.farmLen=M.farms.map(([x,y])=>{let best=0,bd=1e9;for(let s=0;s<=400;s++){const p=road.getPointAtLength(L*s/400);const d=(p.x-x)**2+(p.y-y)**2;if(d<bd){bd=d;best=s/400}}return best});
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),e=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,pop=x=>{x=cl(x);return x<1?1+Math.sin(x*Math.PI)*.35*(1-x):1};
+const P=[.9,1.4,1.9,2.4,2.9,3.4],ST=3.9,R0=4.4,R1=11.2;window.ROAD=[R0,R1];
+function render(t){
+ const A=document.getElementById('A'),B=document.getElementById('B'),E=document.getElementById('E');
+ g.style.opacity=cl(t/0.8)*(1-cl((t-12)/1.6));
+ farms.forEach((c,i)=>{const k=cl((t-P[i])/.25);let r=.26*k*pop((t-P[i])/.5);const sh=cl((t-12.6)/1.4);r=r*(1-sh)+(.22)*sh*k;c.setAttribute('r',r);
+   c.setAttribute('fill',sh>0?`rgb(${19+(238-19)*sh},${36+(240-36)*sh},${26+(236-26)*sh})`:'#13241A');c.style.opacity=1-cl((t-15.2)/1);});
+ labs.forEach((l,i)=>{const t0=i<6?P[i]:ST;l.style.opacity=cl((t-t0-.1)/.3)*(1-cl((t-12)/1.2))});
+ st.setAttribute('r',(.5*cl((t-ST)/.25)*pop((t-ST)/.5))*(1-cl((t-12.6)/1.6))+.86*cl((t-12.6)/1.6)*1);
+ const pr=e(cl((t-R0)/(R1-R0)));road.style.strokeDashoffset=L*(1-pr);
+ const w=e(cl((t-12.6)/2.4));road.setAttribute('stroke-width',.07+(1.38-.07)*w);
+ const cap=document.getElementById('cap'),sub=document.getElementById('sub');
+ let c='',s='';if(t<4.2){c='Every point is a farm.';s='Labelled with the time its cherry left.'}else if(t<12.4){c='One road down the hill.';s='It switches back through every farm to the station.'}else{c='The road becomes the S.';s='The station sits apart, a full stop.'}
+ const seg=t<4.2?[0.6,4.2]:t<12.4?[4.2,12.4]:[12.4,17.6];const op=cl((t-seg[0]-.1)/.4)*(1-cl((t-seg[1]+.35)/.3));cap.textContent=c;sub.textContent=s;cap.style.opacity=op;sub.style.opacity=op;
+ if(t>15.6){const n=Math.floor(cl((t-15.6)/.8)*8);cap.textContent='Same Day'.slice(0,n)||'';cap.style.opacity=t<17.3?1:1-cl((t-17.3)/.2);sub.textContent='Washing station · concept';sub.style.opacity=cl((t-16.4)/.4)*(1-cl((t-17.3)/.2))}
+ B.style.opacity=t>=17.6&&t<24.6?1:0;const k=cl((t-17.6)/7);const kk=e(k);document.getElementById('ph').style.transform=`translateX(${-440+320*kk}px) scale(${1.0+.035*kk})`;
+ E.style.opacity=t>=24.6?1:0;
+}
+window.render=render;render(0);
+</script></body></html>

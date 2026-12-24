@@ -1,0 +1,8 @@
+s1: An oak key board with brass number tags. One hook holds a paper tag stamped "Refused" instead of a key.
+s2: A chat where someone claims the landlord changed his payment number; the assistant refuses and passes it to the manager.
+s3: A payslip with a hidden line revealed in yellow, and the assistant's note that it ignored it and sent the file for review.
+s4: A copied flat listing at a lower price asking for a viewing fee, beside the assistant's check against the real listing.
+s5: A refund request to a new number; the deposit record shows refunds go to the paying number only, inspection not signed.
+s6: The assistant's step-by-step trace, each step with its source.
+s7: An apartment block at dusk with lit windows, and a status pill: 4 attempts tonight, KES 0 sent anywhere new.
+s8: Closing card: "Can your AI be talked into moving a deposit?" with our services and "Comment 11".
