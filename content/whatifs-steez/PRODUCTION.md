@@ -56,6 +56,12 @@ The scripts in `pipeline/` are the ones that made the delivered Shorts (Christma
 
 **TikTok originality (most important):** TikTok flags "unoriginal, low-quality" at 0:00. Every TikTok cut needs our own first frame (title card or freeze with our joke), 3 to 4 of our own edits per 10 s, and an angle of ours. Never one continuous source scene.
 
+## Who does what (saves Claude usage, Zayn approved)
+
+- **Eleven:** daily Steez trend scout (shortlist with links, numbers, angle and hook, posted on issue #50), WhatIFs story picks, fact checks and scripts (400 to 440 words plus a shot list), captions and titles.
+- **Claude:** voice, images, Kling clips, the edit and every platform cut, built from Eleven's script or shortlist.
+- Each reviews the other: Claude checks the research before building, Eleven checks the cut before Zayn sees it.
+
 ## Handover
 
 When Claude's usage runs out, Eleven:
