@@ -40,6 +40,23 @@ The scripts in `pipeline/` are the ones that made the delivered Shorts (Christma
 
 **Credits:** a full story costs about 9,000 ElevenLabs credits (voice about 1,200, 20 images 3,800, 2 Kling clips 4,200).
 
+**Instagram WhatIF queue (@whatif.tv_):**
+- One Reel a day in the evening slot (7:30 PM Europe/Vienna is the current pattern). Eleven manages the queue, scheduling and metrics. Zayn approves the exact video before it is scheduled.
+- The caption is its own copy-and-paste block, written for Instagram only. Never joined with the YouTube or TikTok caption.
+- Cover frame: the hook frame of the cut, with the face or strangest moment readable at grid size.
+- Duplicate check before scheduling: the same story must not already be queued or live on @whatif.tv_ (check the scheduled list and the grid). Pick a free date instead of double-booking a slot.
+- Removing a Reel from the grid after posting is Zayn's step, never Eleven's or Claude's.
+- Early views run low on this account. That is known, and not a reason to change the format.
+
+**TikTok WhatIF cut (@whatifs_tv):**
+- About 3:00, same campfire narrator, third person present tense. Open on the strangest moment plus date and place. Label fact, legend and belief.
+- Open loop every 15 to 20 seconds in the script. The YouTube rule above is 10 to 15; write the TikTok script to the tighter end where the story allows. Needs Zayn to pick one number for both.
+- TikTok gets its own spoken hook line and its own comment-question ending. Never reuse the YouTube hook.
+- End cards: TikTok shows @whatifs_tv. YouTube shows "Subscribe for the next story".
+- Full-frame 9:16. Blurred fill never on TikTok.
+- Captions are separate per platform, never joined. Drop a title and description with every finished video, per platform.
+- The Alvin settings stay locked (stability 50, similarity 75). The whisper tag is still open: this guide says `[whispers]` (used in the delivered Truce cut), Eleven's locked spec says `[whispering]`. Test both on one short line before the next story and keep the one that works.
+
 ## Steez Visionz (YouTube UCC-xdF6u5iH4hgEG5_lHuuA, TikTok, Instagram)
 
 **Lane:** celebrity and entertainment moments, sports culture, movies, music, gaming, anime and cartoons, memes. Real clip first, famous name in frame 1, verdict or hook in the first 2 seconds, comment question at the end.
