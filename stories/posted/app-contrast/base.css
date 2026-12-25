@@ -1,0 +1,9 @@
+@font-face{font-family:IS;src:url(file:///home/claude/may11leven-media/brand/fonts/InstrumentSerif-Regular.ttf)}
+@font-face{font-family:IT;src:url(file:///home/claude/may11leven-media/brand/fonts/InterTight-Regular.ttf)}
+@font-face{font-family:ITM;src:url(file:///home/claude/may11leven-media/brand/fonts/InterTight-Medium.ttf)}
+@font-face{font-family:PM;src:url(file:///home/claude/may11leven-media/brand/fonts/PlexMono.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased;font-family:IT}
+.lbl{font:400 26px PM;letter-spacing:.08em;text-transform:uppercase}
+.top{position:absolute;left:96px;right:96px;top:270px;display:flex;justify-content:space-between;padding-bottom:26px}
+.abs{position:absolute;left:96px;right:96px}
