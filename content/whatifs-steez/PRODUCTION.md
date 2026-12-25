@@ -26,6 +26,12 @@ The scripts in `pipeline/` are the ones that made the delivered Shorts (Christma
 **Visuals (the "normal style", Zayn approved):**
 - About 20 unique stills per story, a new shot every 3 to 6 seconds; stills are reused with a different motion (push, pull, left, right) to keep cuts that fast. This is what the delivered cuts do. One per line where the script allows: ElevenLabs creative_generate_image, model gpt-image-2.5-sunburst, aspect 9:16, about 190 credits each. Prompt prefix: "Cinematic stylized 3D render, documentary mood, vertical 9:16, film grain, no text, no faces."
 - 2 Kling clips on the key moments, where something must really move: creative_generate_video, kling-2.5-turbo, 5 s, 9:16, connect_from the still. About 2,100 credits each.
+**Motion plan from January (Zayn approved):** 5 to 6 real-motion shots per WhatIFs story instead of 2, spread across tools so no single credit pool runs dry:
+1. Canva video (engine h3max, 5 to 15 s) first, for the opening and the biggest moment, until its monthly AI limit is used (resets on the 1st; second account on the 21st).
+2. Free Hugging Face spaces (LTX video) for 1 to 2 calmer shots, while the free run quota allows.
+3. ElevenLabs Kling (about 2,100 credits per 5 s) for the 1 to 2 shots that must look best.
+4. vidIQ video credits only as backup.
+Check every balance before a build, and log the credits each story used on issue #50, so the next story is planned from what's left.
 - Stills get depth parallax plus particles: `depth.py` (Depth Anything v2 small ONNX, 518 px input 'pixel_values') then `still.py img out dur mode particle [zoom]`, modes push/pull/left/right, particles snow/dust/ember/none, light flicker.
 - Zayn dislikes "just still images", so every story needs its 2 real-motion shots. Canva video (engine h3max) is the best real motion when its monthly limit allows.
 
