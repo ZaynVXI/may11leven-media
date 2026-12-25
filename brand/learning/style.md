@@ -464,3 +464,8 @@ Instagram grid tiles queued: Christmas (25 Dec, 10:00 am Vienna; one red bauble 
 - **Loud tiles:** none. Pass.
 - **Service rotation:** neither tile names a service. **Flag:** nothing from 01 to 07 is queued for the Instagram grid after Christmas; only 2 of the next 9 tiles exist.
 - Nothing was changed in Buffer; these are notes for Zayn.
+## Qclay (rotation): not studied today
+The searches reached Dribbble's project list, which showed only 2021 projects (MindNest, BezoMoney) and nothing newer, and no Behance or Instagram pages. Hex values, type, grid and presentation could not be measured, so nothing is written as a finding. Try this week: open brand/refs/qclay/ and measure from those images next run.
+
+## Feed check (Fri, Buffer "My organization", read only; Metricool not queried)
+Next 11 scheduled posts, 25 to 30 Dec: all X except one LinkedIn document, so Instagram covers and dark/light balance could not be judged here. Findings: (1) AI agents appears four times (27 Dec 9 AM, 28 Dec 3 PM, 29 Dec 9 AM on X and LinkedIn) against none for apps (03) or social-as-service beyond one text post; rotation is lopsided. (2) Four X posts are text only (the 27 Dec 3 PM poll, 30 Dec 9 AM and 3 PM, and the 25 Dec 3 PM line) so they have no cover to check. (3) Image posts carry alt text. Nothing was changed.

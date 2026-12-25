@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chama pot, concept</title>
+<style>
+:root{--ground:#EFE9DF;--ink:#1D2A22;--clay:#A53D21;--soft:#5C6A60;--line:#C9C0B0}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ground);color:var(--ink);font:400 16px/1.4 "Hanken Grotesk",system-ui,sans-serif;display:grid;place-items:center;min-height:100vh}
+main{width:390px;padding:28px 24px 24px;display:grid;gap:20px;text-wrap:pretty}
+.top{display:flex;justify-content:space-between;font-size:14px;color:var(--soft)}
+h1{font-weight:400;font-size:14px;color:var(--soft);letter-spacing:.02em}
+.pot{font-size:56px;font-weight:500;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.pot small{font-size:18px;color:var(--soft);font-weight:400;margin-right:6px;letter-spacing:0}
+.goal{font-size:14px;color:var(--soft);margin-top:12px}
+.bar{height:6px;background:#8E8676;border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:var(--p,0%);background:var(--ink);transition:width .6s cubic-bezier(.3,1.4,.5,1)}
+ul{list-style:none;padding:0;position:relative}
+ul::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;border-left:1.5px dashed var(--line)}
+li{display:flex;align-items:center;gap:14px;min-height:48px;position:relative}
+.dot{width:23px;height:23px;border-radius:50%;border:1.5px solid var(--ink);background:var(--ground);flex:none}
+li.paid .dot{background:var(--ink)}
+li.next .dot{border-color:var(--clay);background:var(--clay)}
+li span{flex:1}
+li em{font-style:normal;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+li.next em{color:var(--clay);font-weight:500}
+button{min-height:56px;border:0;border-radius:14px;background:var(--ink);color:var(--ground);font:500 16px "Hanken Grotesk",system-ui,sans-serif;cursor:pointer;width:100%}
+button:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.note{font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style></head><body><main>
+<div class="top"><h1>Umoja chama, Nakuru</h1><span>Round 4 of 8</span></div>
+<div><div class="pot" id="pot"><small>KES</small>0</div><p class="goal">collected toward Wanjiru's payout of 40,000</p></div>
+<div class="bar" role="progressbar" aria-label="Pot collected" aria-valuemin="0" aria-valuemax="40000" id="bar"><i></i></div>
+<ul id="list"></ul>
+<button id="pay">Send KES 5,000 to the pot</button>
+<p class="note">Concept screen. Sent by M-PESA; every member sees every payment.</p>
+</main>
+<script>
+// One shared value drives numeral, bar, dots and the button.
+const members=[["Wanjiru","paid"],["Achieng","paid"],["Kamau","paid"],["Fatuma","paid"],["Otieno","paid"],["You",""],["Njeri",""],["Baraka",""]];
+const per=5000,goal=40000;let paid=members.filter(m=>m[1]).length;
+const $=id=>document.getElementById(id);
+function render(){const pot=paid*per;
+ $("pot").innerHTML='<small>KES</small>'+pot.toLocaleString("en-US");
+ $("bar").firstElementChild.style.setProperty("--p",pot/goal*100+"%");$("bar").setAttribute("aria-valuenow",pot);
+ let nextSet=false;$("list").innerHTML=members.map((m,i)=>{const done=i<paid;const cls=done?"paid":(!nextSet?(nextSet=true,"next"):"");
+  return `<li class="${cls}"><i class="dot"></i><span>${m[0]}</span><em>${done?"paid":cls?"waiting":""}</em></li>`}).join("");
+ $("pay").textContent=paid>=members.length?"Pot is full":"Send KES 5,000 to the pot";$("pay").disabled=paid>=members.length}
+$("pay").onclick=()=>{if(paid<members.length){paid++;render()}};render();
+</script></body></html>

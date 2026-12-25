@@ -202,3 +202,9 @@ Sources read today: Codrops "New on the creative web" (tympanus.net/codrops/2026
    - The move: the feedback sounds and moves like an object, not a synth beep.
    - Fits: 03 apps, 02 web, 07 reels (designed sound is already on our PXDX bar). Visual languages: Tactile object, Bright consumer.
    - Ours: record our own clicks (a pen cap, a key on a till, a door latch in a hotel) with a phone, clean them in Audacity, and use one per product; always off by default on the web and on in reels.
+## Sweep: handmade, immersive worlds, kinetic type (Stacker/KEYT, 22 Dec 2026, page read)
+Caveat: the page names few real sites; Godly, Land-book, Siteinspire, Minimal Gallery, Refero, Design Spells, Mobbin and Dribbble popular gave no dated December pages in search, so they were not studied today.
+1. Human, handmade marks (scribbles, handwriting, texture) to escape polished work. Fits 01 brand identity and 07 social; product language: warm editorial. Our move: one hand-drawn mark per piece (a ring, an underline), the rest stays grid.
+2. Immersive worlds (layered video, sound, interaction). Fits 02 web; language: dark product. Our move: one scene per page with a mute-by-default sound toggle, never autoplay audio.
+3. Kinetic type as identity. Fits 07 social and 02 web. Our move: one word moves, with a reduced-motion still.
+Counterpoint noted in the source: vivid mood colour replacing quiet neutrals; we hold our one-accent rule.

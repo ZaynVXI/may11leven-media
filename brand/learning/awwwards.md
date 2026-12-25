@@ -30,6 +30,9 @@ description: The living Awwwards file. Who won recently, what the winners do, an
 
 ## Log (newest first)
 
+### Note on the 25 Dec run: no new Site of the Day found
+A search sweep returned no dated winner newer than the Loopsii (22 Dec) and The Aviator (23 Dec) entries below, so none was added. Two Codrops case studies were read in full instead; they are not Awwwards entries. Trionn (Codrops, 15 Jul 2026): GSAP's ticker drives Lenis, Three.js without R3F, and one shared state value per interaction. Rule taken: one value drives every linked element (used in brand/practice/fri-chama/). HAOQI.DESIGN (Codrops, 15 Aug 2026): layout stays in the DOM, the canvas is only an effect layer, images "develop" over 0.8 s and are skipped under reduced motion.
+
 ### Note on the Loopsii and The Aviator picks
 The Sites of the Day listing (a stored copy read through our web tool) shows two winners newer than our log: The Aviator (23 Dec) and Loopsii (22 Dec). We read each one's Awwwards page (scores, palette, tech) and a write-up: Codrops' "Building Loopsii" case study by its developer, and Codrops' Discover entry for The Aviator. We haven't seen either site live.
 

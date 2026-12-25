@@ -308,3 +308,7 @@ Sheets: `brand/refs/reels/reel-277b93b5.jpg`, `brand/refs/reels/reel-2a8e56ce.jp
 - **Lesson:** a brand book can be its own reel if the dividers are designed as title cards.
 **External: Loopsii (Codrops case study):** the hero moves by a stated rule (three steps out, the same three back, four rounds per timeline), the orbit runs 40 s linear, the counter 1.1 s power2.inOut. The loop always returns to the first frame, which is what makes a reel loop cleanly.
 **For our next reel:** an identity reel for a concept brand where the mark stays pinned centre and eight real surfaces cut under it on the beat, ending on the frame it began with so it loops; length set by the surfaces we really have (eight at about 1 s), not by a target.
+## External: CapCut short-form hooks guide (18 Jun 2026, page read; not a late-2026 source)
+- Hook inside 0 to 3 s, a clear promise by 3 to 5 s, open near the payoff, no greetings. Overlays 3 to 8 words, off faces and products. For 30 to 60 s, 1 to 5 transitions and one in the hook. Make two openings and test the first 5 s with sound off. Cover frames: not covered by the page.
+- Frame sheets from brand/refs/reels/ were not opened this run; no cut-rhythm study written today.
+- For the chama screen reel: hook = the numeral counting up on one tap; the dots fill on the same spring.

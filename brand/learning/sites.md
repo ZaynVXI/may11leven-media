@@ -199,3 +199,4 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/ (and the series after it)**: Codrops' new monthly roundup, 28 projects with makers named; reads as a stored copy. Fast for trends.md.
 - **posts.design**: a hand-collected gallery of real social posts from companies and designers (found through Codrops; not opened yet). The one gallery built for our 07 social service.
 - **tympanus.net/codrops/discover/<project>/**: Codrops' Discover entries give a project's makers, controls and tech in a few lines; the Awwwards winners often have one (The Aviator did).
+- To return to: tympanus.net/codrops (case studies with real write-ups), wearemotto.com/portfolio (read-only pages work from here), blog.mean.ceo December trend posts (headline only so far).
