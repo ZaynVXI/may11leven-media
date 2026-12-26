@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Inter,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H30000000,-1,0,0,0,100,100,0,0,3,18,0,8,50,50,1490,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.46,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}lucia {\alpha&H80&}or{\alpha&H00&}
+Dialogue: 0,0:00:00.46,0:00:00.98,C,,0,0,0,,lucia or
+Dialogue: 0,0:00:00.98,0:00:01.96,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}jason
+Dialogue: 0,0:00:01.96,0:00:02.16,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}manni {\alpha&H80&}l{\alpha&H00&}
+Dialogue: 0,0:00:02.16,0:00:02.54,C,,0,0,0,,manni l
+Dialogue: 0,0:00:02.54,0:00:02.66,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}perez {\alpha&H80&}just{\alpha&H00&}
+Dialogue: 0,0:00:02.66,0:00:03.12,C,,0,0,0,,perez just
+Dialogue: 0,0:00:03.12,0:00:03.34,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}won {\alpha&H80&}best{\alpha&H00&}
+Dialogue: 0,0:00:03.34,0:00:03.66,C,,0,0,0,,won best
+Dialogue: 0,0:00:03.66,0:00:04.14,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}performance {\alpha&H80&}for{\alpha&H00&}
+Dialogue: 0,0:00:04.14,0:00:04.40,C,,0,0,0,,performance for
+Dialogue: 0,0:00:04.40,0:00:05.22,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}lucia
+Dialogue: 0,0:00:05.22,0:00:05.66,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}jason's {\alpha&H80&}actor{\alpha&H00&}
+Dialogue: 0,0:00:05.66,0:00:06.18,C,,0,0,0,,jason's actor
+Dialogue: 0,0:00:06.18,0:00:06.34,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}dylan {\alpha&H80&}rourke{\alpha&H00&}
+Dialogue: 0,0:00:06.34,0:00:07.10,C,,0,0,0,,dylan rourke
+Dialogue: 0,0:00:07.10,0:00:07.40,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}not {\alpha&H80&}even{\alpha&H00&}
+Dialogue: 0,0:00:07.40,0:00:07.60,C,,0,0,0,,not even
+Dialogue: 0,0:00:07.60,0:00:08.70,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}nominated
+Dialogue: 0,0:00:08.70,0:00:08.80,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}and {\alpha&H80&}fans{\alpha&H00&}
+Dialogue: 0,0:00:08.80,0:00:09.14,C,,0,0,0,,and fans
+Dialogue: 0,0:00:09.14,0:00:09.34,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}are {\alpha&H80&}split{\alpha&H00&}
+Dialogue: 0,0:00:09.34,0:00:10.18,C,,0,0,0,,are split
+Dialogue: 0,0:00:10.18,0:00:10.60,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}lucia {\alpha&H80&}drives{\alpha&H00&}
+Dialogue: 0,0:00:10.60,0:00:11.04,C,,0,0,0,,lucia drives
+Dialogue: 0,0:00:11.04,0:00:11.24,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}the {\alpha&H80&}whole{\alpha&H00&}
+Dialogue: 0,0:00:11.24,0:00:11.58,C,,0,0,0,,the whole
+Dialogue: 0,0:00:11.58,0:00:12.36,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}story
+Dialogue: 0,0:00:12.36,0:00:12.58,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}she's {\alpha&H80&}loud{\alpha&H00&}
+Dialogue: 0,0:00:12.58,0:00:13.24,C,,0,0,0,,she's loud
+Dialogue: 0,0:00:13.24,0:00:13.48,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}she's {\alpha&H80&}desperate{\alpha&H00&}
+Dialogue: 0,0:00:13.48,0:00:14.22,C,,0,0,0,,she's desperate
+Dialogue: 0,0:00:14.22,0:00:14.38,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}she {\alpha&H80&}wants{\alpha&H00&}
+Dialogue: 0,0:00:14.38,0:00:14.60,C,,0,0,0,,she wants
+Dialogue: 0,0:00:14.60,0:00:15.46,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}out
+Dialogue: 0,0:00:15.46,0:00:15.76,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}jason {\alpha&H80&}plays{\alpha&H00&}
+Dialogue: 0,0:00:15.76,0:00:16.06,C,,0,0,0,,jason plays
+Dialogue: 0,0:00:16.06,0:00:16.22,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}it {\alpha&H80&}quiet{\alpha&H00&}
+Dialogue: 0,0:00:16.22,0:00:17.10,C,,0,0,0,,it quiet
+Dialogue: 0,0:00:17.10,0:00:17.98,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}deadpan
+Dialogue: 0,0:00:17.98,0:00:18.98,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}stoic
+Dialogue: 0,0:00:18.98,0:00:19.26,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}gta {\alpha&H80&}6{\alpha&H00&}
+Dialogue: 0,0:00:19.26,0:00:19.74,C,,0,0,0,,gta 6
+Dialogue: 0,0:00:19.74,0:00:19.98,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}took {\alpha&H80&}eight{\alpha&H00&}
+Dialogue: 0,0:00:19.98,0:00:20.34,C,,0,0,0,,took eight
+Dialogue: 0,0:00:20.34,0:00:20.70,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}awards {\alpha&H80&}that{\alpha&H00&}
+Dialogue: 0,0:00:20.70,0:00:20.96,C,,0,0,0,,awards that
+Dialogue: 0,0:00:20.96,0:00:21.38,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}night
+Dialogue: 0,0:00:21.38,0:00:21.88,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}including {\alpha&H80&}game{\alpha&H00&}
+Dialogue: 0,0:00:21.88,0:00:22.20,C,,0,0,0,,including game
+Dialogue: 0,0:00:22.20,0:00:22.36,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}of {\alpha&H80&}the{\alpha&H00&}
+Dialogue: 0,0:00:22.36,0:00:22.48,C,,0,0,0,,of the
+Dialogue: 0,0:00:22.48,0:00:23.10,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}year
+Dialogue: 0,0:00:23.10,0:00:23.46,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}so {\alpha&H80&}did{\alpha&H00&}
+Dialogue: 0,0:00:23.46,0:00:24.20,C,,0,0,0,,so did
+Dialogue: 0,0:00:24.20,0:00:24.34,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}the {\alpha&H80&}jury{\alpha&H00&}
+Dialogue: 0,0:00:24.34,0:00:24.56,C,,0,0,0,,the jury
+Dialogue: 0,0:00:24.56,0:00:24.78,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}get {\alpha&H80&}it{\alpha&H00&}
+Dialogue: 0,0:00:24.78,0:00:24.88,C,,0,0,0,,get it
+Dialogue: 0,0:00:24.88,0:00:25.54,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}right
+Dialogue: 0,0:00:25.54,0:00:25.84,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}one {\alpha&H80&}word{\alpha&H00&}
+Dialogue: 0,0:00:25.84,0:00:26.06,C,,0,0,0,,one word
+Dialogue: 0,0:00:26.06,0:00:26.88,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}only
+Dialogue: 0,0:00:26.88,0:00:27.32,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}lucia {\alpha&H80&}or{\alpha&H00&}
+Dialogue: 0,0:00:27.32,0:00:28.02,C,,0,0,0,,lucia or
+Dialogue: 0,0:00:28.02,0:00:28.64,C,,0,0,0,,{\fscx108\fscy108\t(0,80,\fscx100\fscy100)}jason
