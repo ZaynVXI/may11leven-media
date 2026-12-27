@@ -20,7 +20,10 @@ These are the exact scripts behind the two approved builds. Run them in the same
    - a different hook and ending per platform
 6. **QA pack:** contact sheets, captions and loudness go into `qa/<story>/` before Zayn sees anything.
 
-## Steez breakdown (template: Zelda v2) → `steez_breakdown/`
+## Steez news/breakdown Short (templates: GTA 6 Lucia/Jason, GTA 6 achievement ban) → `steez_breakdown_v2/README.md`
+Full step-by-step lives in that README. Use v2 for all new Steez Shorts.
+
+## Steez breakdown (older template: Zelda v2) → `steez_breakdown/`
 1. **Source:** the official trailer or clip, with the letterbox crop worked out.
 2. **Voice:** Carter `PsEYifg5ra2YMbPGwhb3`. The script opens on a loop and pays it off at the end.
 3. **Render:** `render.py yt|tt` makes the punch-zoom picture over a blurred fill, with freeze, red ring and arrow per detail.
