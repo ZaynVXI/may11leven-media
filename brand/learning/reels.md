@@ -312,3 +312,13 @@ Sheets: `brand/refs/reels/reel-277b93b5.jpg`, `brand/refs/reels/reel-2a8e56ce.jp
 - Hook inside 0 to 3 s, a clear promise by 3 to 5 s, open near the payoff, no greetings. Overlays 3 to 8 words, off faces and products. For 30 to 60 s, 1 to 5 transitions and one in the hook. Make two openings and test the first 5 s with sound off. Cover frames: not covered by the page.
 - Frame sheets from brand/refs/reels/ were not opened this run; no cut-rhythm study written today.
 - For the chama screen reel: hook = the numeral counting up on one tap; the dots fill on the same spring.
+
+## Study: pill-to-card, and a device that hands off to its own notification
+Sheets cut today from `brand/motion-refs/reference-1-pill-to-card.mp4` (12 s) and `reference-4-rosie-hydrate.mp4` (10 s), two frames a second. No external reel was reachable today, so only two sources were studied. No faces in either.
+- **Hook:** pill-to-card opens on a tiny grey pill with a "+" on a blank grey field, almost nothing. Hydrate opens on a lit 3D device with a shadow, a live pill at the top of the screen.
+- **Cut rhythm:** pill-to-card is one continuous shot, no cuts: the pill widens (about 1.5 s), fills with label text, holds, then grows into a tall card that fills with a render and a title, about 5 s of change then a hold of 6 s. Hydrate has two moves: the device blurs out of focus and slides away while a dark notification card lands at the bottom and a dot-matrix "HYDRATE" types in.
+- **Camera:** locked off in both; the focus pull (sharp to blurred) is the only camera move in Hydrate.
+- **Type in and out:** text appears after the shape has settled (label, then sub-label, then the image); in Hydrate the word types in dot by dot.
+- **Transitions:** shape morph (pill to card) and rack focus with a handoff to a card.
+- **Sound and cover:** not in the sheets. Cover: the final card state on grey.
+- **Ours:** a loop where the text arrives after its container (Matofali: cards spring in first, then the counter runs); the last frame is a valid cover.

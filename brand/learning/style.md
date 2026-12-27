@@ -469,3 +469,17 @@ The searches reached Dribbble's project list, which showed only 2021 projects (M
 
 ## Feed check (Fri, Buffer "My organization", read only; Metricool not queried)
 Next 11 scheduled posts, 25 to 30 Dec: all X except one LinkedIn document, so Instagram covers and dark/light balance could not be judged here. Findings: (1) AI agents appears four times (27 Dec 9 AM, 28 Dec 3 PM, 29 Dec 9 AM on X and LinkedIn) against none for apps (03) or social-as-service beyond one text post; rotation is lopsided. (2) Four X posts are text only (the 27 Dec 3 PM poll, 30 Dec 9 AM and 3 PM, and the 25 Dec 3 PM line) so they have no cover to check. (3) Image posts carry alt text. Nothing was changed.
+
+## Nuevo.Tokyo: Japanese Gradients, the product shown as a spec sheet (rotation)
+Sources: `brand/refs/nuevo-11.jpg` (an Instagram carousel, post dated 14 May 2024, saved earlier), their VWFNDR Keirin page (nuevotokyo.squarespace.com/camera, read), and a directory listing of their other work. nuevo.tokyo itself and their Instagram grid were not reachable today.
+- **Colour, measured from the saved frame:** a pale studio ground #D2D2D2; laptop body #98979D; the screen runs from near-black #010101 through night blue #3E4150 to warm grey #B3B4AF. The product is a gradient, so the one colour move is the colour change itself.
+- **Typography:** the screen text is a tiny monospaced spec list in capitals ("JAPANESE GRADIENTS [FOR UI]", "45 / GRADIENTS", "09 / VERSIONS", "01 / NOISE TEXTURE", "406 / FILES", "8000X8000 / PNG + / SVGS"). Face and tracking are not readable at this size, so no weights are stated.
+- **Grid and idea:** the object is shown huge and cropped, tilted, at the frame edge, with the spec sheet as the only copy. The bracketed qualifier "[FOR UI]" names the use. The count of what you get (files, versions, size) is the sales line.
+- **How they present it:** a carousel of five dots, a collaborator tag, a short caption. VWFNDR Keirin is a conceptual camera with a panoramic side-to-side touchscreen in a compact metal body, named after the keirin velodrome race; credits shown (ideation, UX and UI, engineering partners).
+- **Try this week:** state the product as numbers in a mono list (how many, which sizes, which formats) instead of an adjective, and crop the object past the frame so the list is the only text. Used in Matofali as the "1,200 bricks / 2 pallets" receipt.
+
+## Feed check (Sun, Buffer "My organization" read only; Metricool refused)
+Buffer's next 9 scheduled posts, 27 to 29 Dec: 6 on X, one Instagram video (29 Dec, 10:00 AM), the same video on Facebook and one LinkedIn PDF. Metricool blog 7782767 returned 403 "Access denied", so the Instagram feed grid could not be checked there; the account permissions need a look.
+- Covers could not be judged: the tools return asset IDs and alt text, not images. Dark/light balance and loud tiles per row are therefore unchecked.
+- Service rotation: AI agents appears 3 times (28 Dec 4:00 PM, and 29 Dec 10:00 AM on X and LinkedIn), the same face-blur video 3 times (Instagram, Facebook, X) on 29 Dec, and packaging/3D, website and the service menu once each. Brand identity, app and AI automation are absent from the next 9. Flag: 29 Dec 10:00 AM stacks four posts on four channels in one slot, two of them the same video.
+- Flag: Buffer's Instagram item does not say feed, reel or story, so check the format before it goes.

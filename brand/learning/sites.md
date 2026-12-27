@@ -200,3 +200,7 @@ Read from the live pages today. Study only: nothing installed, nothing paid.
 - **posts.design**: a hand-collected gallery of real social posts from companies and designers (found through Codrops; not opened yet). The one gallery built for our 07 social service.
 - **tympanus.net/codrops/discover/<project>/**: Codrops' Discover entries give a project's makers, controls and tech in a few lines; the Awwwards winners often have one (The Aviator did).
 - To return to: tympanus.net/codrops (case studies with real write-ups), wearemotto.com/portfolio (read-only pages work from here), blog.mean.ceo December trend posts (headline only so far).
+
+- **Leads from today (names only, not opened):** minimal.gallery lists dejiajetomobi.com, tacaloa.com, hibrido.co, office-of-otto.com, lenorarigoni.co, tommu.services, filip.fyi, cedarcreative.net. Awwwards Sites of the Day not yet studied: Oui Will (ouiwill.com, 25 Dec 2026) and Grids by Obys (Site of the Month, Nov 2026).
+- **tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/**: an interview with decisions in the maker's words; worth reading for any studio-of-one.
+- **casestudies.com/company/motto**: model-written summaries of Motto cases, readable when wearemotto.com is not; treat as secondary.

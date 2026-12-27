@@ -208,3 +208,9 @@ Caveat: the page names few real sites; Godly, Land-book, Siteinspire, Minimal Ga
 2. Immersive worlds (layered video, sound, interaction). Fits 02 web; language: dark product. Our move: one scene per page with a mute-by-default sound toggle, never autoplay audio.
 3. Kinetic type as identity. Fits 07 social and 02 web. Our move: one word moves, with a reduced-motion still.
 Counterpoint noted in the source: vivid mood colour replacing quiet neutrals; we hold our one-accent rule.
+
+## Sweep: the object sets the palette, spec lists, the system built first
+Gallery coverage today was thin: Godly, Land-book, Siteinspire and Dribbble search pages returned nothing usable, and minimal.gallery's home listed eight sites with no detail (leads saved in sites.md). The three trends below come from pages we actually read; we say where each one came from.
+1. **The object sets the palette.** Fitosauna (awwwards.com/sites/fitosauna, read): amber #D2942D on #27221A, two colours, the product leads. PXDX Bento Ramen (saved image, seen): four card colours all taken from the bowl. Fits 04 packaging and 3D, 02 website; visual language: warm product. Move: sample the palette from our own photo or render, nothing from outside it.
+2. **The spec list as the copy.** Nuevo.Tokyo Japanese Gradients (saved carousel frame, seen): a monospace list of counts (45 gradients, 406 files, 8000x8000). Fits 07 social, 04 packaging; visual language: lab sheet. Move: sell with numbers in a mono list, no adjectives.
+3. **The design system is built in code before the pages.** Adam Perlis (Codrops interview and Awwwards page, read; site not seen): Storybook, shadcn/ui and Tailwind first, one Figma screen only. Fits 02 website and 03 app; visual language: terminal minimal. Move: the component set ships first in every client build; screens are assembled from it.

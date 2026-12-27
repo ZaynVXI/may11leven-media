@@ -139,3 +139,5 @@ One principle per study session. Each one is a rule we can check on a frame, not
    - Ours: Brand Clinic 01 captioned "test your logo small", Homepage Review 02 "find your weak page", Automation Map 03 "see your hours back", each beside its number; the founding offer on a separate Ink card after the set.
 
 35. **Cut what the visitor does not need in order to act, then give the rest the space.** (DesignRush minimalist-websites guide, updated Dec 2026, read in full.) On the chama screen: one numeral, one bar, one list, one button. Check: for each element ask "what action does this help?" If none, delete it; do not shrink it.
+
+36. **Take the colours from the thing, and add none.** In PXDX's Bento Ramen set, the teal, cream, green and pink of the four cards are the bowl's own colours, and nothing else is added. Check: for each fill on the screen, name the part of the object it came from. If you cannot, delete it or replace it. Ours: Matofali's umber, bone and clay come from one brick photo; the only brand decision left is which one is loud (clay, the hero).

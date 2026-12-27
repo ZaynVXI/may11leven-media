@@ -138,3 +138,8 @@ Sources: W3C WAI (WCAG 3 draft, March 2026), testparty.ai EAA checklist, OpusCli
 ## Lesson: accent text and quiet tracks need their own contrast check (WCAG 1.4.3, 1.4.11, 2.5.8)
 - W3C 2.5.8 Target Size (Minimum, AA): 24 x 24 CSS px, or a smaller target whose 24 px circle does not touch a neighbour's. (Read on the W3C Understanding page.) 2.4.11 Focus Not Obscured could not be fetched this run, so its wording is unverified here.
 - Applied to the chama screen (measured with a script): accent #B5472A on #EFE9DF was 4.46:1 at 14 px, just under 4.5, so it went to #A53D21 (5.29:1). The progress track #C9C0B0 was 1.49:1, so it went to #8E8676 (2.99:1, a hair under 3:1 by rounding; treat as to-fix next). Button 56 px, rows 48 px, focus ring 3 px, motion off under prefers-reduced-motion.
+
+## Looping motion needs a way to stop (WCAG 2.2.2, applied to Matofali)
+- Any moving content that starts on its own, lasts more than five seconds and sits beside other content needs a way to pause, stop or hide it (SC 2.2.2, level A). Our 8 s order-tracker loop is a social video, where the platform gives the controls; the same loop on a web page needs a visible Pause button.
+- Also: honour `prefers-reduced-motion` (Matofali shows the finished state, no spring and no counter), keep the counter's end value as real text so a screen reader reads "1,200", and do not use the counting number as the only way to learn the status (the status line says "Delivered to site" in words).
+- Contrast on a photo: the audit tool reads the page ground, not the card, so we hand-checked white on clay 5.8:1, bone on umber 12.1:1, muted on bone 6.9:1.
