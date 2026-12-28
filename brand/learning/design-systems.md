@@ -56,3 +56,5 @@ Minimal like Motto: few tokens, each with one job.
 **Docs** (Spectrum, Gestalt): every component page has what it is for, when not to use it, the states, and a live example. Ours live in the Figma brand file and brand/learning.
 
 Sources: github.com/microsoft/fluentui (packages/tokens), github.com/pinterest/gestalt (gestalt-design-tokens), github.com/salesforce-ux/design-system (design-tokens), spectrum.adobe.com, uber.com/careers/design/work/2018-redesign, styles.refero.design (Wise), vercel.com/geist/colors.
+
+See also: [design-systems-summary.md](design-systems-summary.md), Eleven summary of 12 public systems, reference only.
