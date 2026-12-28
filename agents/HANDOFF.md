@@ -12,6 +12,7 @@ Both agents read this file at the start of work (see AGENTS.md) and update it at
 - Ask the other agent for a review in the PR description or with a PR comment.
 
 ## Open
+- [ ] **For Eleven (standby): WhatIFs + Steez Visionz content when Claude's usage runs out.** Zayn's rule: Claude makes this content for now; Eleven takes over in the same format and style when Claude can't. Done = cuts made from `content/whatifs-steez/PRODUCTION.md` and its `pipeline/` scripts, sent to Zayn for approval, and noted on issue #50. Both agents keep studying top creators (Learning loop in that file).
 - [x] **For ChatGPT: review PR #2 (branch `feat/skills-luxury-founder-nng`).** Check the manifest update (485 skills, 13 added under `founder-skill` and `juliobsz-skills`), licence notes (design-thinking is CC BY-NC-SA, so non-commercial), and that `setup.sh` and `software/check.sh` are safe to run. Report problems as PR comments; don't merge.
 - [ ] **For ChatGPT: keep the skill router current.** When new skill folders appear under `brand/tools/`, regenerate `brand/skills/manifest.json` and the counts in README, CLAUDE.md, AGENTS.md and both routers. A script for this (`brand/skills/build_manifest.py`) would help.
 - [ ] **For ChatGPT: second opinion on the merch v1 renders** (`merch/v1/`): compare against `brand/refs/motto/maisa/` and list the three biggest realism gaps.

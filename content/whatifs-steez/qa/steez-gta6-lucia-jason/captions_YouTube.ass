@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Montserrat,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,3,8,50,50,1490,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.46,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LUCIA{\c&HFFFFFF&\fscx100\fscy100} OR JASON?
+Dialogue: 0,0:00:00.46,0:00:00.98,C,,0,0,0,,LUCIA {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}OR{\c&HFFFFFF&\fscx100\fscy100} JASON?
+Dialogue: 0,0:00:00.98,0:00:01.96,C,,0,0,0,,LUCIA OR {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JASON?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.96,0:00:02.16,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}MANNI{\c&HFFFFFF&\fscx100\fscy100} L.
+Dialogue: 0,0:00:02.16,0:00:02.54,C,,0,0,0,,MANNI {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}L.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.54,0:00:02.66,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PEREZ{\c&HFFFFFF&\fscx100\fscy100} JUST WON
+Dialogue: 0,0:00:02.66,0:00:03.12,C,,0,0,0,,PEREZ {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JUST{\c&HFFFFFF&\fscx100\fscy100} WON
+Dialogue: 0,0:00:03.12,0:00:03.34,C,,0,0,0,,PEREZ JUST {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}WON{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.34,0:00:03.66,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}BEST{\c&HFFFFFF&\fscx100\fscy100} PERFORMANCE FOR
+Dialogue: 0,0:00:03.66,0:00:04.14,C,,0,0,0,,BEST {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PERFORMANCE{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 0,0:00:04.14,0:00:04.40,C,,0,0,0,,BEST PERFORMANCE {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.40,0:00:05.22,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LUCIA.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.22,0:00:05.66,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JASON'S{\c&HFFFFFF&\fscx100\fscy100} ACTOR,
+Dialogue: 0,0:00:05.66,0:00:06.18,C,,0,0,0,,JASON'S {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}ACTOR,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.18,0:00:06.34,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DYLAN{\c&HFFFFFF&\fscx100\fscy100} ROURKE?
+Dialogue: 0,0:00:06.34,0:00:07.10,C,,0,0,0,,DYLAN {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}ROURKE?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.10,0:00:07.40,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}NOT{\c&HFFFFFF&\fscx100\fscy100} EVEN NOMINATED.
+Dialogue: 0,0:00:07.40,0:00:07.60,C,,0,0,0,,NOT {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}EVEN{\c&HFFFFFF&\fscx100\fscy100} NOMINATED.
+Dialogue: 0,0:00:07.60,0:00:08.70,C,,0,0,0,,NOT EVEN {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}NOMINATED.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.70,0:00:08.80,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AND{\c&HFFFFFF&\fscx100\fscy100} FANS ARE
+Dialogue: 0,0:00:08.80,0:00:09.14,C,,0,0,0,,AND {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}FANS{\c&HFFFFFF&\fscx100\fscy100} ARE
+Dialogue: 0,0:00:09.14,0:00:09.34,C,,0,0,0,,AND FANS {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}ARE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.34,0:00:10.18,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SPLIT.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.18,0:00:10.60,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LUCIA{\c&HFFFFFF&\fscx100\fscy100} DRIVES THE
+Dialogue: 0,0:00:10.60,0:00:11.04,C,,0,0,0,,LUCIA {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DRIVES{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:11.04,0:00:11.24,C,,0,0,0,,LUCIA DRIVES {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.24,0:00:11.58,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}WHOLE{\c&HFFFFFF&\fscx100\fscy100} STORY.
+Dialogue: 0,0:00:11.58,0:00:12.36,C,,0,0,0,,WHOLE {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}STORY.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.36,0:00:12.58,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SHE'S{\c&HFFFFFF&\fscx100\fscy100} LOUD,
+Dialogue: 0,0:00:12.58,0:00:13.24,C,,0,0,0,,SHE'S {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LOUD,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.24,0:00:13.48,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SHE'S{\c&HFFFFFF&\fscx100\fscy100} DESPERATE,
+Dialogue: 0,0:00:13.48,0:00:14.22,C,,0,0,0,,SHE'S {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DESPERATE,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.22,0:00:14.38,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SHE{\c&HFFFFFF&\fscx100\fscy100} WANTS OUT.
+Dialogue: 0,0:00:14.38,0:00:14.60,C,,0,0,0,,SHE {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}WANTS{\c&HFFFFFF&\fscx100\fscy100} OUT.
+Dialogue: 0,0:00:14.60,0:00:15.46,C,,0,0,0,,SHE WANTS {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}OUT.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.46,0:00:15.76,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JASON{\c&HFFFFFF&\fscx100\fscy100} PLAYS IT
+Dialogue: 0,0:00:15.76,0:00:16.06,C,,0,0,0,,JASON {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PLAYS{\c&HFFFFFF&\fscx100\fscy100} IT
+Dialogue: 0,0:00:16.06,0:00:16.22,C,,0,0,0,,JASON PLAYS {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.22,0:00:17.10,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}QUIET,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.10,0:00:17.98,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DEADPAN,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.98,0:00:18.98,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}STOIC.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.98,0:00:19.26,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GTA{\c&HFFFFFF&\fscx100\fscy100} 6 TOOK
+Dialogue: 0,0:00:19.26,0:00:19.74,C,,0,0,0,,GTA {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}6{\c&HFFFFFF&\fscx100\fscy100} TOOK
+Dialogue: 0,0:00:19.74,0:00:19.98,C,,0,0,0,,GTA 6 {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}TOOK{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.98,0:00:20.34,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}EIGHT{\c&HFFFFFF&\fscx100\fscy100} AWARDS THAT
+Dialogue: 0,0:00:20.34,0:00:20.70,C,,0,0,0,,EIGHT {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AWARDS{\c&HFFFFFF&\fscx100\fscy100} THAT
+Dialogue: 0,0:00:20.70,0:00:20.96,C,,0,0,0,,EIGHT AWARDS {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THAT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.96,0:00:21.38,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}NIGHT,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.38,0:00:21.88,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}INCLUDING{\c&HFFFFFF&\fscx100\fscy100} GAME OF
+Dialogue: 0,0:00:21.88,0:00:22.20,C,,0,0,0,,INCLUDING {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GAME{\c&HFFFFFF&\fscx100\fscy100} OF
+Dialogue: 0,0:00:22.20,0:00:22.36,C,,0,0,0,,INCLUDING GAME {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}OF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.36,0:00:22.48,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THE{\c&HFFFFFF&\fscx100\fscy100} YEAR.
+Dialogue: 0,0:00:22.48,0:00:23.10,C,,0,0,0,,THE {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}YEAR.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.10,0:00:23.46,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SO{\c&HFFFFFF&\fscx100\fscy100} DID THE
+Dialogue: 0,0:00:23.46,0:00:24.20,C,,0,0,0,,SO {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DID{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:24.20,0:00:24.34,C,,0,0,0,,SO DID {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.34,0:00:24.56,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JURY{\c&HFFFFFF&\fscx100\fscy100} GET IT
+Dialogue: 0,0:00:24.56,0:00:24.78,C,,0,0,0,,JURY {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GET{\c&HFFFFFF&\fscx100\fscy100} IT
+Dialogue: 0,0:00:24.78,0:00:24.88,C,,0,0,0,,JURY GET {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.88,0:00:25.54,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}RIGHT?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.54,0:00:25.84,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}ONE{\c&HFFFFFF&\fscx100\fscy100} WORD ONLY,
+Dialogue: 0,0:00:25.84,0:00:26.06,C,,0,0,0,,ONE {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}WORD{\c&HFFFFFF&\fscx100\fscy100} ONLY,
+Dialogue: 0,0:00:26.06,0:00:26.88,C,,0,0,0,,ONE WORD {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}ONLY,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.88,0:00:27.32,C,,0,0,0,,{\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LUCIA{\c&HFFFFFF&\fscx100\fscy100} OR JASON?
+Dialogue: 0,0:00:27.32,0:00:28.02,C,,0,0,0,,LUCIA {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}OR{\c&HFFFFFF&\fscx100\fscy100} JASON?
+Dialogue: 0,0:00:28.02,0:00:28.64,C,,0,0,0,,LUCIA OR {\c&H2AD8FF&\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JASON?{\c&HFFFFFF&\fscx100\fscy100}
