@@ -32,6 +32,24 @@ Zayn's standing rules, in one place. Every agent (Claude, Eleven, Codex, CodeRab
 ## 6. Roles
 - Claude and Eleven are peers, same level, co-leads: Claude leads in-repo craft work, Eleven covers Zayn's accounts, prospect research and the STEEZ brands, and they review each other. Either may approve Codex's changes and either may apply board updates to `agents/HANDOFF.md`. Codex is research assistant and second in command; CodeRabbit is a second reviewer. Neither changes anything without Claude's or Eleven's approval, including `agents/HANDOFF.md`: they suggest updates in PR comments and Claude or Eleven applies them. Claude and Eleven check every source a reviewer gives.
 
+## 7. Motion pieces drawn in code
+A short vertical piece in several named styles, with every frame drawn in code. Applies to Nod, the rate card, Tare, launch films and social series.
+- A style is a set of drawing rules, not a mood. Name one grammar per piece: locked horizon, line and dot, self-drawing graph, exploded breakdown, route map, object in use.
+- Write the spec first: exact words, checked numbers, palette, type, beats and the final hold.
+- Make a contact sheet of the key frames before any polish.
+- Frame one must read at thumbnail size with the sound off.
+- One thing moves at a time. Sound is real and quiet, or there is none.
+- Design the rest state and the refusal state, not only the happy path.
+- Public copy sells taste and outcome. It never mentions AI or code.
+- The exact words of an outside reference are not claimed until the source has been opened. Until then, record only the pattern that was checked.
+
+## 8. Every task, in order
+1. Scan all skills and tools, and write the picks down first.
+2. Research and a moodboard before building. Open mentors and the archive both.
+3. Premium only. No AI slop. Humanize all writing.
+4. Score the piece out of 10 and ship only 8 or higher.
+5. Zayn approves the exact piece before anything is published or scheduled.
+
 ## For reviewers (Codex, CodeRabbit)
 Before reviewing, read this file. In every review:
 1. Check the PR description's "Rules check" section. If it's missing or a box doesn't fit the work, say so first.
