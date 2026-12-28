@@ -1,1 +1,10 @@
 concepts/ata3/render.log
+
+# Private material lives in the private repo. Never add these here.
+/brand/refs/
+/brand/motion-refs/
+/prospects/
+/founder/
+/business/
+/brand/idea-tests/
+/private/
