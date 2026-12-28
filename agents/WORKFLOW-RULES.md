@@ -3,7 +3,7 @@
 Zayn's standing rules, in one place. Every agent (Claude, Eleven, Codex, CodeRabbit) reads this before starting or reviewing any work, and reviewers flag any PR that skips a rule. We are a premium studio: no AI slop, ever.
 
 ## 1. The bar
-- Work must stand next to our mentors and match or beat them: **PXDX** (daily study, `brand/learning/pxdx.md`), **Motto**, **.raw**, **Artemii Lebedev**, Holographik, Qclay, Kalypso, Nuevo.Tokyo and the rest in `brand/refs/README.md`.
+- Work must stand next to our mentors and match or beat them: **PXDX** (daily study, `brand/learning/pxdx.md`), **Motto**, **.raw**, **Artemii Lebedev**, Holographik, Qclay, Nuevo.Tokyo and the rest in `brand/refs/README.md`.
 - PXDX bar for every product (`brand/learning/pxdx.md`, "The bar for the next project"): one signature move, spring physics not plain fades, at most one pure-text slide, a hero no other product has used (`brand/learning/hero-ledger.md`), a colour set chosen first, designed sound in reels.
 - Tiny UI details pass on every screen (`brand/learning/ui-details.md`).
 - Steal like an artist, never copy (`brand/learning/steal-like-an-artist.md`). Each product gets its own look; nothing may look like another of our products.

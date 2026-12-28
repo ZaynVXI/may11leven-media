@@ -18,8 +18,8 @@ No product gets a pixel until its folder has a `RESEARCH.md` written from the st
 - Some sites block our workspace (searchsystem.co, interfacelineage.com, interfaceingame.com, qclay.design, behance.net, wearemotto.com). Use web search results, Zayn's screenshots, or the built-in browser on his computer when linked.
 
 ## 2. Zayn's references (always)
-- `brand/refs/`: Motto, .raw, Holographik, Qclay, Kalypso, Lebedev, Satto, Obys, Nuevo, the inspiration-site screenshots. Pick the three closest to this product.
-- `brand/learning/`: the matching study notes (qclay.md, kalypso.md, raw-site.md, obys.md, design-styles.md and others).
+- `brand/refs/`: Motto, .raw, Holographik, Qclay, Lebedev, Satto, Obys, Nuevo, the inspiration-site screenshots. Pick the three closest to this product.
+- `brand/learning/`: the matching study notes (qclay.md, raw-site.md, obys.md, design-styles.md and others).
 
 ## 3. Decide the look and feel
 - **Feeling:** three words the product must make its user feel (e.g. calm, in control, proud).
