@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tare, precision scales (concept)</title>
+<meta name="description" content="A concept website for a precision scale that shows its number only once it has stopped moving. Concept, not a client.">
+<style>
+@font-face{font-family:"Inter Tight";src:url("fonts/InterTight[wght].ttf");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Plex Mono";src:url("fonts/IBMPlexMono-Medium.ttf");font-weight:500;font-display:swap}
+:root{--bone:#ECEAE4;--ink:#141213;--ash:#6f6b64;--led:#C8E85A;--pad:clamp(20px,3.4vw,48px)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bone);color:var(--ink);font-family:"Inter Tight",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden}
+img,canvas{display:block;height:auto}
+.mono{font:500 12px/1 "Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--bone);padding:8px 12px;z-index:50}.skip:focus{left:8px}
+header.bar{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;padding:var(--pad) var(--pad) 0;color:#fff;mix-blend-mode:difference;pointer-events:none;white-space:nowrap}
+header.bar>*{pointer-events:auto}
+/* plate */
+.plate{position:relative;min-height:100svh;overflow:hidden;background:url(img/stone_t.jpg) center/cover}
+.plate.dark{background:url(img/stone_d.jpg) center/cover;color:var(--bone)}
+.gl,.gh{position:absolute;background:rgba(20,18,19,.45);transform-origin:0 0}
+.gl{top:0;bottom:0;width:1px;transform:scaleY(0)}.gh{left:0;right:0;height:1px;transform:scaleX(0)}
+.dt{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--ink);transform:translate(-6px,-6px) scale(0)}
+.dark .gl,.dark .gh{background:rgba(255,255,255,.5)}.dark .dt{background:#fff}
+.drawn .gl{transform:scaleY(1);transition:transform 1.1s cubic-bezier(.2,0,0,1)}
+.drawn .gh{transform:scaleX(1);transition:transform 1.1s cubic-bezier(.2,0,0,1) .15s}
+.drawn .dt{transform:translate(-6px,-6px) scale(1);transition:transform .4s cubic-bezier(.2,0,0,1) .9s}
+.shadow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.5),transparent);filter:blur(12px)}
+.obj img{width:100%;position:relative}
+/* hero */
+.hero .obj{position:absolute;left:56%;top:-4vh;width:min(70vw,980px);margin-left:calc(min(70vw,980px)/-2)}
+.pull{opacity:.55;transform:scale(1.04);filter:blur(12px);transition:opacity .7s cubic-bezier(.2,0,0,1),transform .7s cubic-bezier(.2,0,0,1),filter .7s cubic-bezier(.2,0,0,1)}
+.drawn .pull{opacity:1;transform:none;filter:none}
+.hero .reading{position:absolute;left:var(--pad);bottom:max(64px,8vh);z-index:2}
+.num{font:600 clamp(72px,11.5vw,168px)/.9 "Inter Tight";letter-spacing:-.045em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.num small{font:500 clamp(18px,2.4vw,34px) "Plex Mono";letter-spacing:0;margin-left:.2em}
+.led{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--led);margin-right:10px;vertical-align:1px}
+.mark{position:absolute;right:calc(var(--pad)*.5);bottom:-.2em;font:700 clamp(140px,23vw,360px)/.8 "Inter Tight";letter-spacing:-.045em;pointer-events:none;user-select:none}
+.tag{position:absolute;left:var(--pad);bottom:var(--pad)}
+/* take apart */
+.apart{position:relative;height:100svh;overflow:hidden;background:url(img/stone_t.jpg) center/cover}
+.apart canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);width:min(96vw,1200px);height:auto}
+.apart .cap{position:absolute;left:var(--pad);top:calc(var(--pad)*3.4);max-width:min(40ch,80vw)}
+.apart h2{font:600 clamp(40px,6vw,88px)/.95 "Inter Tight";letter-spacing:-.04em;margin-top:18px}
+.apart ol{position:absolute;right:var(--pad);bottom:var(--pad);list-style:none;display:grid;gap:10px;min-width:min(300px,60vw)}
+.apart li{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(20,18,19,.4);padding-top:10px;opacity:.6;transition:opacity .3s}
+.apart li.on{opacity:1}
+/* label */
+.label{padding:calc(var(--pad)*2.5) var(--pad);display:grid;grid-template-columns:1fr minmax(300px,440px);gap:var(--pad);align-items:end;min-height:100svh}
+.label .big{font:600 clamp(48px,9vw,150px)/.9 "Inter Tight";letter-spacing:-.045em;align-self:center}
+.card{background:var(--bone);color:var(--ink);padding:30px;border-radius:4px;position:relative}
+.card h3{font:600 clamp(32px,4vw,56px)/.95 "Inter Tight";letter-spacing:-.04em;margin:20px 0 6px}
+table{border-collapse:collapse;width:100%;margin-top:18px}
+td{border-top:1px solid #bdb9b0;padding:12px 0;font:500 13px/1.2 "Plex Mono";letter-spacing:.04em;text-transform:uppercase}
+td:last-child{text-align:right}
+tr{opacity:0;transform:translateY(8px);transition:opacity .45s cubic-bezier(.2,0,0,1),transform .45s cubic-bezier(.2,0,0,1)}
+.in tr{opacity:1;transform:none}
+.in tr:nth-child(2){transition-delay:.12s}.in tr:nth-child(3){transition-delay:.24s}.in tr:nth-child(4){transition-delay:.36s}.in tr:nth-child(5){transition-delay:.48s}
+/* reading */
+.read{padding:calc(var(--pad)*3) var(--pad) calc(var(--pad)*2);min-height:100svh;display:grid;align-content:space-between;gap:48px}
+.read .num{font-size:clamp(96px,22vw,340px)}
+.read p{font:600 clamp(26px,3.6vw,52px)/1.04 "Inter Tight";letter-spacing:-.035em;max-width:20ch}
+/* reserve */
+.reserve{padding:calc(var(--pad)*2) var(--pad);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end;min-height:60svh;background:var(--ink);color:var(--bone)}
+.reserve h2{font:600 clamp(48px,9vw,140px)/.9 "Inter Tight";letter-spacing:-.045em}
+.btn{display:inline-flex;gap:14px;align-items:center;background:var(--bone);color:var(--ink);padding:20px 28px;font:600 22px/1 "Inter Tight";text-decoration:none;border-radius:999px;transition:background .2s}
+.btn:hover{background:var(--led)}
+.btn:focus-visible{outline-color:var(--bone)}
+.btn:active{transform:scale(.97)}
+footer{padding:20px var(--pad);display:flex;justify-content:space-between;gap:20px;background:var(--ink);color:#9d9890;border-top:1px solid #35322f}
+@media (max-width:760px){
+ .label{grid-template-columns:1fr}
+ .hero .obj{left:50%;top:4vh;width:132vw;margin-left:-66vw}
+ header.bar span:last-child{display:none}
+ .apart .cap{top:calc(var(--pad)*4)}
+ .num{font-size:clamp(64px,19vw,120px)}
+ .mark{font-size:34vw;right:0;bottom:-.25em}
+ .hero .reading{bottom:22vh}
+ .gl.hide-m{display:none}
+ .apart canvas{width:130vw}
+ .apart ol{left:var(--pad);right:var(--pad)}
+}
+@media (prefers-reduced-motion:reduce){
+ .pull{opacity:1;transform:none;filter:none;transition:none}
+ .gl,.gh{transform:none;transition:none}.dt{transform:translate(-6px,-6px);transition:none}
+ tr{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><span class="mono">Tare, precision scales</span><span class="mono">Concept, not a client</span></header>
+
+<main id="main">
+<section class="plate hero" id="hero" aria-labelledby="h1">
+ <div class="gl" style="left:calc(var(--pad)*6)"></div><div class="gl hide-m" style="left:calc(100% - var(--pad)*6)"></div>
+ <div class="gh" style="top:24%"></div><div class="gh" style="top:66%"></div>
+ <i class="dt" style="left:calc(var(--pad)*6);top:24%"></i><i class="dt" style="left:calc(100% - var(--pad)*6);top:24%"></i><i class="dt" style="left:calc(var(--pad)*6);top:66%"></i><i class="dt" style="left:calc(100% - var(--pad)*6);top:66%"></i>
+ <div class="obj pull"><div class="shadow" style="left:12%;width:78%;top:68%;height:11%"></div><img src="img/hero.webp" width="1600" height="1100" alt="A black precision scale with a brushed steel pan, shown from above on a concrete surface."></div>
+ <div class="reading">
+  <h1 id="h1" class="sr">Tare. Weight, settled.</h1>
+  <div class="num" id="heroNum" aria-hidden="true">205.43<small>g</small></div>
+  <p class="sr" id="heroSr">Reading: 205.43 grams, stable.</p>
+  <div class="mono" style="margin-top:16px"><span class="led"></span>Stable &middot; Net &middot; 0.01 g</div>
+ </div>
+ <div class="mark" aria-hidden="true">Tare</div>
+</section>
+
+<section class="apart" id="apart" aria-label="The scale taken apart as you scroll">
+ <div class="cap"><div class="mono">Specimen 02 &middot; Parts</div><h2>Four parts.<br>One number.</h2></div>
+ <canvas id="seq" width="880" height="660" role="img" aria-label="The scale lifts apart into its pan, load cell, circuit board and base."></canvas>
+ <ol class="mono" id="parts"><li class="on"><span>01 Pan</span><span>Brushed steel</span></li><li><span>02 Load cell</span><span>Measures the push</span></li><li><span>03 Board</span><span>Reads 40 times a second</span></li><li><span>04 Base</span><span>Holds still</span></li></ol>
+</section>
+
+<section class="plate dark label" id="label" aria-labelledby="lh">
+ <div class="big" id="lh">Weight,<br>settled.</div>
+ <div class="card" id="card"><div class="mono" style="color:#6a655d">Specimen label</div><h3>Tare Lab</h3>
+  <table><tr><td>Model</td><td>Lab</td></tr><tr><td>Resolution</td><td>0.01 g</td></tr><tr><td>Capacity</td><td>600 g</td></tr><tr><td>Reads when</td><td>Still</td></tr><tr><td>Pan</td><td>Brushed steel</td></tr></table>
+  <p class="mono" style="margin-top:22px;color:#6a655d">Concept, not a client. Specifications are invented.</p></div>
+</section>
+
+<section class="plate read" id="read" aria-labelledby="rp">
+ <div class="mono"><span class="led"></span>Specimen 03 &middot; Reading</div>
+ <div class="num" id="liveNum" aria-hidden="true">12.34<small>g</small></div>
+ <span class="sr" id="liveSr">Reading: 12.34 grams, stable.</span>
+ <p id="rp">It tells you the number once it has stopped moving.</p>
+</section>
+
+<section class="reserve" aria-labelledby="rv">
+ <h2 id="rv">Ask for<br>a first look.</h2>
+ <a class="btn" href="mailto:hello@may11levenlabs.com?subject=Tare%20concept">hello@may11levenlabs.com <span aria-hidden="true">&rarr;</span></a>
+</section>
+</main>
+<footer class="mono"><span>May11Leven Labs</span><span>Concept, not a client</span></footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var $=function(s){return document.querySelector(s)};
+/* 1 plate draws in, object pulls into focus */
+requestAnimationFrame(function(){document.querySelector('#hero').classList.add('drawn')});
+/* guides draw on each plate when it enters */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('drawn','in');io.unobserve(e.target)}})},{threshold:.25});
+['#label','#read'].forEach(function(s){io.observe($(s))});
+var cardIO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){$('#card').classList.add('in');cardIO.disconnect()}})},{threshold:.4});cardIO.observe($('#card'));
+
+/* 2 scroll image sequence (canvas) */
+var FRAMES=16,phone=matchMedia('(max-width:760px)').matches,imgs=[],loaded=[],cv=$('#seq'),cx=cv.getContext('2d'),cur=0;
+function src(i){return 'frames/'+(phone?'p':'d')+String(i).padStart(2,'0')+'.webp'}
+function draw(i){var im=imgs[i];if(!im||!im.complete||!im.naturalWidth){
+  for(var d=1;d<FRAMES;d++){var a=imgs[i-d],b=imgs[i+d];if(a&&a.complete&&a.naturalWidth){im=a;break}if(b&&b.complete&&b.naturalWidth){im=b;break}}}
+  if(!im||!im.naturalWidth)return;
+  if(cv.width!==im.naturalWidth){cv.width=im.naturalWidth;cv.height=im.naturalHeight}
+  cx.clearRect(0,0,cv.width,cv.height);cx.drawImage(im,0,0)}
+function load(i){var im=new Image();im.decoding='async';im.onload=function(){if(i===cur)draw(cur)};im.src=src(i);imgs[i]=im}
+for(var i=0;i<FRAMES;i+=8)load(i);load(FRAMES-1);
+setTimeout(function(){for(var i=0;i<FRAMES;i++)if(!imgs[i])load(i)},300);
+draw(0);
+var partsLi=document.querySelectorAll('#parts li');
+function parts(p){var k=Math.min(3,Math.floor(p*4));partsLi.forEach(function(li,j){li.classList.toggle('on',j===k)})}
+if(!reduce&&window.gsap&&window.ScrollTrigger){
+ gsap.registerPlugin(ScrollTrigger);
+ var o={f:0};
+ gsap.to(o,{f:FRAMES-1,snap:'f',ease:'none',scrollTrigger:{trigger:'#apart',start:'top top',end:'+=260%',scrub:.4,pin:true,onUpdate:function(s){parts(s.progress)}},onUpdate:function(){cur=Math.round(o.f);draw(cur)}});
+}else{cur=FRAMES-1;draw(cur);parts(.99)}
+
+/* 3 numbers that settle: flicker while scrolling, lock when still */
+function Settler(el,sr,value,unit,digits){
+ var box=el,timer=null,locked=true,lastY=scrollY,lastT=performance.now(),raf=null,shown=value;
+ box.style.minWidth=(String(value).length+1)+'ch';
+ function fmt(v){return v.toFixed(digits)+'<small>'+unit+'</small>'}
+ function set(v){box.innerHTML=fmt(v)}
+ function lockIn(){var from=shown,t0=performance.now();(function step(t){var k=Math.min(1,(t-t0)/500),e=1-Math.pow(1-k,3);set(from+(value-from)*e);if(k<1){raf=requestAnimationFrame(step)}else{locked=true;set(value);sr.textContent='Reading: '+value.toFixed(digits)+' grams, stable.'}})(t0)}
+ function onScroll(){
+  if(reduce)return;var now=performance.now(),dy=Math.abs(scrollY-lastY),dt=Math.max(1,now-lastT),v=dy/dt;lastY=scrollY;lastT=now;
+  var r=box.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+  cancelAnimationFrame(raf);locked=false;
+  var amp=Math.min(1,v/2.2)*value*.35;shown=value+(Math.random()-.5)*2*amp;set(shown);
+  clearTimeout(timer);timer=setTimeout(lockIn,120);
+ }
+ addEventListener('scroll',onScroll,{passive:true});
+ set(value);
+}
+Settler($('#heroNum'),$('#heroSr'),205.43,'g',2);
+Settler($('#liveNum'),$('#liveSr'),12.34,'g',2);
+})();
+</script>
+</body>
+</html>
