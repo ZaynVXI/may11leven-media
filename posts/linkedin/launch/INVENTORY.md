@@ -9,9 +9,9 @@
 - Not used: Blender (the hero is the 11 mark on a grid, and the work pages use existing Blender renders); GIMP (no photo finishing needed); Figma (pages built in HTML, copied to the brand file afterwards)
 
 ## References and steal list
-- Motto workbook covers: a hairline grid on a dark field with one big numeral. We take the grid as structure, in Infrared on Ink.
-- Obys, Kopetzki "How we help": numbered service cards, one in the accent colour. We take the numbered index for the seven services.
-- .raw: one idea per page, lots of air. We take the restraint.
+- a reference studio workbook covers: a hairline grid on a dark field with one big numeral. We take the grid as structure, in Infrared on Ink.
+- a reference studio, Kopetzki "How we help": numbered service cards, one in the accent colour. We take the numbered index for the seven services.
+- a reference studio: one idea per page, lots of air. We take the restraint.
 
 ## Judgement brief
 1. Idea: most businesses are better than they look; we close the gap.

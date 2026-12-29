@@ -48,7 +48,7 @@
 ## Differentiation
 **Key differentiators:**
 - One studio for brand, web, apps, 3D and AI, so the system holds together.
-- Global-studio craft (benchmarked against Motto, Obys, .raw, Lebedev), delivered remotely to clients anywhere, with extra know-how for emerging markets (Africa, the Gulf).
+- Global-studio craft (benchmarked against the reference studios), delivered remotely to clients anywhere, with extra know-how for emerging markets (Africa, the Gulf).
 - Problem first: every project names the business problem and how we'll measure it.
 - Real tools for real operations: M-Pesa, WhatsApp, cheap phones and slow connections are design inputs, not afterthoughts.
 **How we do it differently:** Research, then a system, then real screens and devices, then proof.
@@ -109,7 +109,7 @@
 **Value themes:**
 | Theme | Proof |
 |---|---|
-| Craft at a global level | Concept work benchmarked against Motto, Obys, .raw (Kusi House, ata, Imisozi) |
+| Craft at a global level | Concept work benchmarked against the reference studios (Kusi House, ata, Imisozi) |
 | Problem first | Commission calculator, Field Study research |
 | Built for our markets | M-Pesa deposits, WhatsApp arrival pages, cheap-phone performance |
 
@@ -125,7 +125,7 @@
 | 2026-11-17 | Digital product concepts (apps, sites, AI tools) are allowed if labelled "concept"; no invented physical products or fake real-world brands | Founder decision after Qclay study | Working demos, social, LinkedIn | active |
 | 2026-11-17 | Automation package renamed from "After hours" to "After hours" to avoid looking copied from Qclay | Founder decision | site, decks, captions, proposals | active |
 | 2026-11-17 | May11Leven is a global company: target leads worldwide, never only Africa | Founder decision | all marketing, prospecting, positioning | active |
-| 2026-11-14 | Presentation can't rescue a thin product: show rich sites with real devices and recorded interactions, like Obys | Zayn's review of Kusi House posts; Obys Kopetzki study | social, web, case studies | active |
+| 2026-11-14 | Presentation can't rescue a thin product: show rich sites with real devices and recorded interactions, like a reference studio | Zayn's review of Kusi House posts; a reference studio Kopetzki study | social, web, case studies | active |
 | 2026-11-13 | Trust is the top objection: concept-only posts don't convert owners | Simulated panels: 0/10 buy across check, check-v2, flagship-01; "trust" was the top reason each time | all posts, offers | watch (simulated) |
 | 2026-11-13 | Quality over quantity: never post to stay active | Zayn's standing rule | social | active |
 

@@ -15,8 +15,8 @@
 - Refero styles: Wise "deep moss green with lime accents", Mercury "alpine banking at blue hour", Brex "white concrete, single ember accent". Lesson: serious money products own one material mood and one accent.
 - Awwwards jury pages (Aston Currency Management, SOTD; Mercury): money sites score highest on clarity and calm motion, not decoration.
 - Qclay Aura (brand/refs/qclay/17-aura-glass.jpg): data written as a sentence, one large word as label, blurred colour seen through glass.
-- Holographik: each project keeps its own colour world.
-- .raw: air, one focal point.
+- a reference studio: each project keeps its own colour world.
+- a reference studio: air, one focal point.
 - Trends sweep (brand/learning/trends.md): glassmorphism with solid zones behind text; hyper-local colour.
 - Limits: Mobbin needs a paid plan and Awwwards visuals don't load here; screen-level study used the references above.
 
@@ -28,7 +28,7 @@
 
 **Steal list:**
 1. Qclay: sentence-as-data, transformed into school language ("Term 1 is covered.").
-2. Holographik: colour world per child, not per brand.
+2. a reference studio: colour world per child, not per brand.
 3. Wise/Refero: one material mood plus one accent.
 
 **Avoid list:** piggy banks, cartoon kids, pencils and books, purple gradients, loan language, round numbers, faces.
