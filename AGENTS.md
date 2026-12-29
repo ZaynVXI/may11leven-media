@@ -1,7 +1,7 @@
 # May11Leven Labs — agent operating instructions
 
 ## Before each task
-**First, read `agents/WORKFLOW-RULES.md`**: Zayn's standing rules (the PXDX/Motto/.raw/Lebedev bar, research on the shared design sites, picking every skill and tool the task needs, the humanize rules, brand and posting rules).
+**First, read `agents/WORKFLOW-RULES.md`**: Zayn's standing rules (the reference-studio bar, research on the shared design sites, picking every skill and tool the task needs, the humanize rules, brand and posting rules).
 0. Read `agents/HANDOFF.md` (the shared task board between Claude, Eleven and ChatGPT). Claude and Eleven update it when finishing. Also check the GitHub issue "Eleven <-> Claude channel" (#50): Eleven and Claude brief, question and review each other there directly, without Zayn relaying. Reply there, signed with your name. Codex doesn't edit it (or any file) itself: it lists the handoff update it suggests in its PR comment, and Claude or Eleven applies it.
 1. Read `brand/skills/README.md` and consult `brand/skills/manifest.json`.
 2. Use the shared skill-library router at `.agents/skills/may11leven-skill-library/SKILL.md` to select relevant skills.
@@ -23,5 +23,5 @@
 ## Review guidelines
 (Codex reads this section when reviewing pull requests.)
 - Read `agents/WORKFLOW-RULES.md` first and review against it. Start every review by checking the PR description's "Rules check" section; if it's missing or doesn't fit the work, say so first.
-- Remind Claude of any rule the work skips: below the PXDX, Motto, .raw or Lebedev bar; no research on the shared design sites; one tool or skill used where others clearly fit (Figma, Blender, GIMP and the rest); a hero or look reused from another product; AI slop or AI tells in writing or images (see `brand/learning/design-principles-human.md` and `brand/tools/may11leven-human-touch/README.md`); brand or posting rules broken.
+- Remind Claude of any rule the work skips: below the reference-studio bar; no research on the shared design sites; one tool or skill used where others clearly fit (Figma, Blender, GIMP and the rest); a hero or look reused from another product; AI slop or AI tells in writing or images (see `brand/learning/design-principles-human.md` and `brand/tools/may11leven-human-touch/README.md`); brand or posting rules broken.
 - Flag any claim its cited sources don't support. Suggest, don't rewrite; Claude decides.

@@ -1,4 +1,4 @@
-"""Hero v2b: silhouette hand (Zayn's note on the PXDX style) in front of a Lamu-door arch of warm light.
+"""Hero v2b: silhouette hand (Zayn's note on the a reference studio style) in front of a Lamu-door arch of warm light.
 Hand and phone cut from the free Unsplash photo (David Monje, UjFMiozp51E) with GrabCut, then turned to a silhouette."""
 import asyncio,sys,os,numpy as np,cv2
 from playwright.async_api import async_playwright

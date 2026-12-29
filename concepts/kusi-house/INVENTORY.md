@@ -11,9 +11,9 @@
 - Skipped: logo-identity (the mark exists), merch-packaging (not now)
 
 ## References
-- Obys Kopetzki (presentation system, rich pages, one motif, devices, page wall): brand/learning/obys.md
-- .raw site (one object per chapter, photos in headlines): brand/learning/raw-site.md
-- Lebedev (flat window over a photo from the client's world), Motto (one line, one system), Holographik (identity from the client's material)
+- a reference studio Kopetzki (presentation system, rich pages, one motif, devices, page wall): brand/learning/a reference studio.md
+- a reference studio site (one object per chapter, photos in headlines): brand/learning/raw-site.md
+- a reference studio (flat window over a photo from the client's world), a reference studio (one line, one system), a reference studio (identity from the client's material)
 - Hotel bar: award-winning direct-booking sites (flagship-01.md sources)
 
 ## Libraries and systems
@@ -39,5 +39,5 @@
 ## Done when
 - 9 pages built, sail motif on every page, real content
 - Figma master matches the build
-- Devices rendered at the Obys bar, interactions recorded
-- Side-by-side with Obys Kopetzki and Motto: we'd post it next to them
+- Devices rendered at the a reference studio bar, interactions recorded
+- Side-by-side with a reference studio Kopetzki and a reference studio: we'd post it next to them

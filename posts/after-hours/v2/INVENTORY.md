@@ -1,6 +1,6 @@
 # After hours v2: full carousel (concept)
 
-8 slides, PXDX structure (brand/learning/prototype-posts.md, Rosie case study), our own style:
+8 slides, a reference studio structure (brand/learning/prototype-posts.md, Rosie case study), our own style:
 1. Hero loop `s1-hero.mp4` (8 s, seamless): the Kusi House chat on a phone held at dusk. Cover still `s1-cover.jpg` (no labels, no headline).
 2. Manifesto `s2.jpg`: what it does, then the assistant's first line in grey, the sail mark and the message pill.
 3. Split `s3.jpg`: the guest's question at 21:47 over the night roof; the quote card and a "Quote sent" pill below.

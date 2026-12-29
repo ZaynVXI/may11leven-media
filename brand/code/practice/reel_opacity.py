@@ -1,4 +1,4 @@
-# Practice reel: hierarchy by opacity (after Holographik's values list). Never posted.
+# Practice reel: hierarchy by opacity (after a reference studio's values list). Never posted.
 import numpy as np, subprocess, wave, os, sys
 from PIL import Image, ImageDraw, ImageFont
 W,H,FPS,DUR=1080,1920,30,8.0

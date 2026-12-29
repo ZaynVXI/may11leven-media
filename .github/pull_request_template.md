@@ -3,7 +3,7 @@
 
 ## Rules check (`agents/WORKFLOW-RULES.md`)
 - [ ] Read the workflow rules before starting
-- [ ] Bar: compared against PXDX, Motto, .raw, Lebedev (name the refs used)
+- [ ] Bar: compared against the reference studios (name the refs used)
 - [ ] Research: references and shared design sites looked at (list them)
 - [ ] Skills and tools: picked per task (list them, e.g. Figma, Blender, GIMP, design thinking)
 - [ ] Humanize: no AI imagery or AI tells; read design-principles-human.md

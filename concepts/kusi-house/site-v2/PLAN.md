@@ -1,10 +1,10 @@
 # Kusi House site v2: the plan
 
-Bar: Obys (Kopetzki) and .raw. Brief: brand/ideas/flagship-01.md. Notes: brand/learning/obys.md, raw-site.md.
+Bar: a reference studio (Kopetzki) and a reference studio. Brief: brand/ideas/flagship-01.md. Notes: brand/learning/a reference studio.md, raw-site.md.
 
 ## One motif: the lateen sail
 - The mark's curved edge becomes the system: image masks with one curved edge, section ends that sweep like a sail, a progress bar that fills like a sail, numbered cards with a sail notch.
-- Never stripes, never stone objects (those belong to Obys and .raw).
+- Never stripes, never stone objects (those belong to the reference studios).
 
 ## Pages (9)
 1. Home: hero, the four facts as big numbers, three ways to stay, the arrival strip, rooms, the house, close.

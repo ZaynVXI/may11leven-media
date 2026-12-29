@@ -1,4 +1,4 @@
-"""May11Leven minimal-mode kit (Holographik lessons): one grotesk, mono data labels,
+"""May11Leven minimal-mode kit (a reference studio lessons): one grotesk, mono data labels,
 opacity hierarchy, tick rings, dots/lines, rounded cards, one accent per post."""
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import math, numpy as np

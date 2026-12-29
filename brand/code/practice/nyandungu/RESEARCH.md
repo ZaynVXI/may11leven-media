@@ -10,20 +10,20 @@ Category studied:
 - Orbix trends: bento grids add noise to a page with one message; skip.
 
 Zayn's references used:
-- holographik-13: a price ladder, one selected value in a blue block, the rest fading with distance. The list of numbers is the image.
-- lebedev-14 (Haven): one ink plus the photo's colour; the place carries the palette.
-- satto-07: index list with one inverted row, nothing else decorates.
-- motto/workbook-02: the structure is the cover.
-- nuevo-03: the number is the image.
+- a reference studio-13: a price ladder, one selected value in a blue block, the rest fading with distance. The list of numbers is the image.
+- a reference studio-14 (Haven): one ink plus the photo's colour; the place carries the palette.
+- a reference studio-07: index list with one inverted row, nothing else decorates.
+- a reference studio/workbook-02: the structure is the cover.
+- a reference studio-03: the number is the image.
 
 Visual language: Warm editorial turned cool (real photo of the place, one ink, a list as hero). Different from the last piece (Mita: an LCD utility app with an owned accent block).
 Colour/material source: the sky over Nyandungu (#C3D2DC family, ground #E8EDF0) and the reeds (#586B3E, darkened to #3E4E2A for the selected row; ink #1B2416).
 Type: Hanken Grotesk, one weight (Regular), tabular numerals. The serif was cut after the cream + serif check.
 
 Steal list:
-1. Holographik: the price list is the hero, one value lifted, the rest set back by tone. Ours: tone means status (available full ink, reserved and sold set back, sold also struck through).
-2. Lebedev: colour from the place, not from a palette. Ours: the wetland sky and reeds.
-3. Satto: one inverted row, nothing else. Ours: the inverted row drives the detail strip (deposit, balance, per m²).
+1. a reference studio: the price list is the hero, one value lifted, the rest set back by tone. Ours: tone means status (available full ink, reserved and sold set back, sold also struck through).
+2. a reference studio: colour from the place, not from a palette. Ours: the wetland sky and reeds.
+3. a reference studio: one inverted row, nothing else. Ours: the inverted row drives the detail strip (deposit, balance, per m²).
 
 Avoid list: "From X, call us" pricing; status pills in three colours; glass tags on the hero photo; render-of-the-building heroes; two equal CTAs.
 Photo: Protais Benjamin Mugenzi, Unsplash (free licence), Nyandungu wetland, Kigali.
